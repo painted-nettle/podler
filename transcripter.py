@@ -127,15 +127,20 @@ language_instructions = {"de": None,
                          "it": None,
                          "zh": "以下是中文播客的逐字稿。请使用规范的中文标点符号，包括逗号、句号、问号和感叹号。每句话都应有适当的标点。"}
 
-to_transcribe = (
-    p for p in Path("pods").rglob("*")
+pods_root = Path("pods")
+
+to_transcribe = [
+    p for p in pods_root.rglob("*")
     if p.is_file()
     and p.suffix.lower() in audio_extensions
-)
+    and "segs" not in p.relative_to(pods_root).parts[:-1]
+]
+
 
 for ep in to_transcribe:
     print(f"Transcribing: {ep}", flush=True)
     print("Model device:", model.device, flush=True)
+
     if not ep.stem.startswith("."):
         result = transcribe_ep(ep)
         save_timestamps(ep, result)

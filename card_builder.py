@@ -17,7 +17,7 @@ def build_word_segment_pairs(manifest_fn, stops_fn, nlp_fn):
 
     segments = json.loads(manifest_fn.read_text(encoding="utf-8"))
 
-    for segment in segments:
+    for segment in tqdm(segments, position=1, desc="Processing segments...", leave=False):
         context = segment["text"].strip()
         audio_filename = segment["file"]
         doc = nlp_fn(context)
@@ -104,9 +104,9 @@ def translate(lemma_fn, sentence_fn, pos_fn, source_fn, target_fn) -> str:
         return response.message.content.strip()
 
 
-def build_card(cards_dir_fn, conjugator_fn, audio_filename_fn, gender_fn, lemma_fn, surface_fn, pos_fn, sentence_fn,
-               translation_fn, irreg_verbs_fn, date_fn, token_id_fn):
-    plural = pluralizefr.pluralize(lemma_fn) if pos_fn == "noun" else ""
+def build_card(code_fn, cards_dir_fn, conjugator_fn, audio_filename_fn, gender_fn, lemma_fn, surface_fn, pos_fn,
+               sentence_fn, translation_fn, irreg_verbs_fn, date_fn, token_id_fn):
+    plural = pluralizefr.pluralize(lemma_fn) if pos_fn == "noun" and code_fn != "zh" else ""
     regularity = "irreg" if lemma_fn in irreg_verbs_fn else ""
     if pos_fn == "verb":
         try:
@@ -190,19 +190,18 @@ cache.execute("""
 cache.commit()
 
 date = datetime.today().strftime("%Y::%m::%d")
-lang_codes = (l for l in Path("pods").glob("*") if l.is_dir())
+lang_codes = [l for l in Path("pods").glob("*") if l.is_dir()]
+to_process = list(lang_codes)
 conjugator = Conjugator()
 for code in lang_codes:
-    if code.stem == "zh":
-        continue
-    if code.stem in ["fr"]:
-        irreg_verbs = pd.read_csv(f'linguistic_resources/{code.stem}_irregular_verbs.csv')
-        irreg_verbs = set(irreg_verbs["verb"])
-        stops = pd.read_csv(f'linguistic_resources/{code.stem}_stops.csv', sep=";")
-        stops = set(stops["token"])
+    print(f"Processing {code}...")
+    irreg_verbs = pd.read_csv(f'linguistic_resources/{code.stem}_irregular_verbs.csv')
+    irreg_verbs = set(irreg_verbs["verb"])
+    stops = pd.read_csv(f'linguistic_resources/{code.stem}_stops.csv', sep=";")
+    stops = set(stops["token"])
     lang = spacy_models[code.stem][0]
     nlp = spacy.load(spacy_models[code.stem][1])
-    pods = (p for p in code.glob("*") if p.is_dir())
+    pods = [p for p in code.glob("*") if p.is_dir()]
     for p in pods:
         cards_dir = p / "cards"
         cards_dir.mkdir(parents=True, exist_ok=True)
@@ -213,12 +212,13 @@ for code in lang_codes:
         manifest_fn = p / "segs" / "segments.json"
         word_segment_pairs = build_word_segment_pairs(manifest_fn, stops, nlp)
 
-        for pair in tqdm(word_segment_pairs):
+        for pair in tqdm(word_segment_pairs, position=0, desc=f"Building word-segment pairs for {p.stem}"):
             audio_filename, gender, lemma, surface, pos_tag, context, token_id = pair
             translation = translate_cached(lemma, context, pos_tag, lang, "English")
             pos = pos_dict.get(pos_tag, "other")
 
             build_card(
+                code.stem,
                 cards_dir,
                 conjugator,
                 audio_filename,
