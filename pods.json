@@ -1,0 +1,27 @@
+{
+    "Chinese": {
+        "code": "zh",
+        "podcasts": {
+            "NHK": "https://www3.nhk.or.jp/rj/podcast/rss/chinese.xml",
+            "早安，台灣": "https://www.rti.org.tw/programpodcasturl?id=789"
+        }
+    },
+    "French": {
+        "code": "fr",
+        "podcasts": {
+            "Journal en français facile": "https://www.rfi.fr/fr/podcasts/journal-français-facile/podcast"
+        }
+    },
+    "German": {
+        "code": "de",
+        "podcasts": {
+            "Langsam Gesprochene Nachrichten": "https://rss.dw.com/xml/DKpodcast_lgn_de"
+        }
+    },
+    "Italian": {
+        "code": "it",
+        "podcasts": {
+            "Easy Italian News": "https://easyitaliannews.com/feed/"
+        }
+    }
+}

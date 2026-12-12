@@ -1,0 +1,65 @@
+import certifi
+from datetime import datetime
+import json
+import os
+from pathlib import Path
+import re
+import shutil
+from urllib.parse import urlparse
+
+import feedparser as fp
+import pinyin
+import requests as rq
+from tqdm import tqdm
+
+os.environ.setdefault("SSL_CERT_FILE", certifi.where())
+
+shutil.rmtree("pods", ignore_errors=True)
+
+
+def get_audio(iso_639_code_fn, pod_fn, first_word_fn, url_fn):
+    result = fp.parse(url_fn)
+    if not result.entries:
+        raise ValueError(f"No entries in RSS for {url_fn}")
+    entry = result.entries[0]
+    if not entry.enclosures:
+        raise ValueError(f"No enclosures found in {url_fn}")
+    url = entry.enclosures[0].href
+    extension = Path(urlparse(url).path).suffix.lower()
+    date_parsed = entry.get("published_parsed") or entry.get("updated_parsed")
+    if date_parsed:
+        date = datetime(*date_parsed[:6]).strftime("%Y%m%d")
+    else:
+        date = "unknown"
+    output_dir = Path("pods") / iso_639_code_fn / first_word_fn
+    output_dir.mkdir(parents=True, exist_ok=True)
+    output_path = output_dir / f"{date}_{pod_fn}{extension}"
+    temp_path = output_path.with_suffix(".part")
+    try:
+        with rq.get(url, stream=True, timeout=(10, 60)) as response:
+            response.raise_for_status()
+
+            with temp_path.open("wb") as f:
+                for chunk in response.iter_content(chunk_size=65536):
+                    if chunk:
+                        f.write(chunk)
+
+        temp_path.replace(output_path)
+
+    finally:
+        temp_path.unlink(missing_ok=True)
+
+
+with open("pods.json", "r", encoding="utf-8") as file:
+    langs_and_pods = json.load(file)
+
+for lang in langs_and_pods.keys():
+    iso_639_code = langs_and_pods[lang]["code"]
+    pods = langs_and_pods[lang]["podcasts"]
+    for pod, url in tqdm(pods.items(), desc=f"Downloading {lang} pods..."):
+        first_word = pinyin.get(pod, format="strip", delimiter="")
+        first_word = re.split(r"[\s，。！？、：；]+", first_word)[0].lower()
+        try:
+            get_audio(iso_639_code, pod, first_word, url)
+        except (rq.RequestException, ValueError, IndexError, AttributeError) as e:
+            tqdm.write(f"Failed to download {pod}: {e}")
