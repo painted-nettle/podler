@@ -1,0 +1,723 @@
+[
+  {
+    "id": "1",
+    "text": "Bonjour à toutes et à tous, RFIA Paris, 17h.",
+    "file": "1_Bonjour à toutes et à tous, RFIA Paris, 17h.mp3",
+    "start": 8.1,
+    "end": 11.76
+  },
+  {
+    "id": "2",
+    "text": "Le journal, en français facile.",
+    "file": "2_Le journal, en français facile.mp3",
+    "start": 13.6,
+    "end": 16.4
+  },
+  {
+    "id": "3",
+    "text": "Adrien Delgrange.",
+    "file": "3_Adrien Delgrange.mp3",
+    "start": 16.88,
+    "end": 17.84
+  },
+  {
+    "id": "4",
+    "text": "Il est 16h en temps universel, nous sommes le vendredi 11 décembre, voici les titres.",
+    "file": "4_Il est 16h en temps universel, nous sommes le vend.mp3",
+    "start": 17.98,
+    "end": 23.28
+  },
+  {
+    "id": "5",
+    "text": "Israël a ouvert une nouvelle page de son histoire politique.",
+    "file": "5_Israël a ouvert une nouvelle page de son histoire .mp3",
+    "start": 24.04,
+    "end": 28.42
+  },
+  {
+    "id": "6",
+    "text": "Hier soir, Gadi Aizenkot a remplacé Benyamin Netanyahou à la tête du gouvernement.",
+    "file": "6_Hier soir, Gadi Aizenkot a remplacé Benyamin Netan.mp3",
+    "start": 28.42,
+    "end": 34.02
+  },
+  {
+    "id": "7",
+    "text": "Nous verrons dans ce journal avec Nicolas Falaise les réactions à l'international.",
+    "file": "7_Nous verrons dans ce journal avec Nicolas Falaise .mp3",
+    "start": 34.34,
+    "end": 39.12
+  },
+  {
+    "id": "8",
+    "text": "C'est une journée particulièrement meurtrière en Ukraine.",
+    "file": "8_C'est une journée particulièrement meurtrière en U.mp3",
+    "start": 39.52,
+    "end": 43.28
+  },
+  {
+    "id": "9",
+    "text": "Au moins 25 morts, 25 victimes de bombardements russes à Zaporizhia et à Kiev.",
+    "file": "9_Au moins 25 morts, 25 victimes de bombardements ru.mp3",
+    "start": 43.58,
+    "end": 49.86
+  },
+  {
+    "id": "10",
+    "text": "Reportage en Inde, à New Delhi, où les chantiers de construction sont à l'arrêt.",
+    "file": "10_Reportage en Inde, à New Delhi, où les chantiers d.mp3",
+    "start": 50.64,
+    "end": 55.9
+  },
+  {
+    "id": "11",
+    "text": "Manière pour les autorités d'empêcher l'augmentation de la pollution.",
+    "file": "11_Manière pour les autorités d'empêcher l'augmentati.mp3",
+    "start": 55.9,
+    "end": 60.06
+  },
+  {
+    "id": "12",
+    "text": "Dans l'actualité française, pour faire passer des textes de loi à l'Assemblée nationale, sans le vote des députés, le Premier ministre français utilise le 49-3.",
+    "file": "12_Dans l'actualité française, pour faire passer des .mp3",
+    "start": 60.4,
+    "end": 71.26
+  },
+  {
+    "id": "13",
+    "text": "Et puis enfin, nous serons en Chine, car la grande muraille de Chine s'affaisse.",
+    "file": "13_Et puis enfin, nous serons en Chine, car la grande.mp3",
+    "start": 71.6,
+    "end": 77.2
+  },
+  {
+    "id": "14",
+    "text": "Elle s'enfonce de quelques centimètres tous les ans.",
+    "file": "14_Elle s'enfonce de quelques centimètres tous les an.mp3",
+    "start": 77.46,
+    "end": 80.72
+  },
+  {
+    "id": "15",
+    "text": "Voilà pour les titres.",
+    "file": "15_Voilà pour les titres.mp3",
+    "start": 80.9,
+    "end": 81.8
+  },
+  {
+    "id": "16",
+    "text": "Soyez les bienvenus.",
+    "file": "16_Soyez les bienvenus.mp3",
+    "start": 82.06,
+    "end": 83.02
+  },
+  {
+    "id": "17",
+    "text": "Benyamin Netanyahou a donc quitté le pouvoir en Israël après plusieurs années de domination politique.",
+    "file": "17_Benyamin Netanyahou a donc quitté le pouvoir en Is.mp3",
+    "start": 85.24000000000001,
+    "end": 92.9
+  },
+  {
+    "id": "18",
+    "text": "Au lendemain de la victoire de Gadi Heisenkot, le nouveau Premier ministre promet de réconcilier.",
+    "file": "18_Au lendemain de la victoire de Gadi Heisenkot, le .mp3",
+    "start": 93.24,
+    "end": 100.66
+  },
+  {
+    "id": "19",
+    "text": "Un pays profondément divisé, mais aussi son idée de restaurer l'image d'Israël à l'international.",
+    "file": "19_Un pays profondément divisé, mais aussi son idée d.mp3",
+    "start": 100.84,
+    "end": 108.38
+  },
+  {
+    "id": "20",
+    "text": "Le résultat d'hier soir a été observé à travers la planète.",
+    "file": "20_Le résultat d'hier soir a été observé à travers la.mp3",
+    "start": 108.38,
+    "end": 112.22
+  },
+  {
+    "id": "21",
+    "text": "Nicolas Falaise, bonjour.",
+    "file": "21_Nicolas Falaise, bonjour.mp3",
+    "start": 112.42,
+    "end": 113.92
+  },
+  {
+    "id": "22",
+    "text": "Bonjour.",
+    "file": "22_Bonjour.mp3",
+    "start": 114.2,
+    "end": 114.48
+  },
+  {
+    "id": "23",
+    "text": "Quelles sont les réactions dans le monde à l'arrivée d'un nouveau Premier ministre en Israël ?",
+    "file": "23_Quelles sont les réactions dans le monde à l'arriv.mp3",
+    "start": 114.94,
+    "end": 119.94
+  },
+  {
+    "id": "24",
+    "text": "Je pense qu'il sera excellent.",
+    "file": "24_Je pense qu'il sera excellent.mp3",
+    "start": 119.94,
+    "end": 122.0
+  },
+  {
+    "id": "25",
+    "text": "Ça, c'est le pronostic de Donald Trump à propos de Gadi Heisenkot.",
+    "file": "25_Ça, c'est le pronostic de Donald Trump à propos de.mp3",
+    "start": 122.26,
+    "end": 126.18
+  },
+  {
+    "id": "26",
+    "text": "Rappelons que le président des États-Unis et Benyamin Netanyahou, l'ancien Premier ministre israélien, ont longtemps été très proches, jusqu'à se lancer ensemble dans deux guerres contre l'Iran.",
+    "file": "26_Rappelons que le président des États-Unis et Benya.mp3",
+    "start": 126.18,
+    "end": 137.94
+  },
+  {
+    "id": "27",
+    "text": "Et puis le lien s'est distendu entre Benyamin Netanyahou et Donald Trump.",
+    "file": "27_Et puis le lien s'est distendu entre Benyamin Neta.mp3",
+    "start": 138.12,
+    "end": 142.56
+  },
+  {
+    "id": "28",
+    "text": "L'avenir de la relation entre Israël et les États-Unis, c'est un enjeu important pour Gadi Heisenkot, car le soutien traditionnel de la société américaine et de ses élus à Israël a largement diminué ces dernières années quand Benyamin Netanyahou était au pouvoir.",
+    "file": "28_L'avenir de la relation entre Israël et les États-.mp3",
+    "start": 142.56,
+    "end": 159.64
+  },
+  {
+    "id": "29",
+    "text": "D'autres réactions, notamment en Europe ?",
+    "file": "29_D'autres réactions, notamment en Europe.mp3",
+    "start": 159.92,
+    "end": 162.32
+  },
+  {
+    "id": "30",
+    "text": "Oui, on lit beaucoup le mot « nouveau » dans les réactions européennes.",
+    "file": "30_Oui, on lit beaucoup le mot « nouveau » dans les r.mp3",
+    "start": 162.32,
+    "end": 166.22
+  },
+  {
+    "id": "31",
+    "text": "Volonté de repartir sur de nouvelles bases pour la présidente de la Commission européenne, Ursula von der Leyen.",
+    "file": "31_Volonté de repartir sur de nouvelles bases pour la.mp3",
+    "start": 166.62,
+    "end": 173.16
+  },
+  {
+    "id": "32",
+    "text": "L'heure d'un nouveau chapitre de la relation entre la France et Israël, selon Emmanuel Macron.",
+    "file": "32_L'heure d'un nouveau chapitre de la relation entre.mp3",
+    "start": 173.54,
+    "end": 178.7
+  },
+  {
+    "id": "33",
+    "text": "Nouveau chapitre, dit-on aussi à Berlin.",
+    "file": "33_Nouveau chapitre, dit-on aussi à Berlin.mp3",
+    "start": 179.16,
+    "end": 181.14
+  },
+  {
+    "id": "34",
+    "text": "Nouvelle phase dans la réaction du Royaume-Uni et puis même tonalité en Espagne.",
+    "file": "34_Nouvelle phase dans la réaction du Royaume-Uni et .mp3",
+    "start": 181.34,
+    "end": 186.58
+  },
+  {
+    "id": "35",
+    "text": "Un choix de mots qui en dit long sur le bilan international du précédent gouvernement israélien.",
+    "file": "35_Un choix de mots qui en dit long sur le bilan inte.mp3",
+    "start": 186.74,
+    "end": 192.16
+  },
+  {
+    "id": "36",
+    "text": "Et là encore, c'est un défi pour le nouveau Premier ministre Gadi Heisenkot.",
+    "file": "36_Et là encore, c'est un défi pour le nouveau Premie.mp3",
+    "start": 192.32,
+    "end": 196.56
+  },
+  {
+    "id": "37",
+    "text": "Quels seront ses actes à Gaza et en Cisjordanie pour montrer qu'il incarne un vrai changement ?",
+    "file": "37_Quels seront ses actes à Gaza et en Cisjordanie po.mp3",
+    "start": 197.04,
+    "end": 202.54
+  },
+  {
+    "id": "38",
+    "text": "Beaucoup d'autres réactions, enfin Nicolas, ailleurs sur la planète ?",
+    "file": "38_Beaucoup d'autres réactions, enfin Nicolas, ailleu.mp3",
+    "start": 202.54,
+    "end": 206.94
+  },
+  {
+    "id": "39",
+    "text": "Oui, avec des messages très neutres à Pékin et à Moscou, où l'on félicite le nouveau gouvernement.",
+    "file": "39_Oui, avec des messages très neutres à Pékin et à M.mp3",
+    "start": 206.94,
+    "end": 212.3
+  },
+  {
+    "id": "40",
+    "text": "La Russie assure qu'elle continuera de plaider pour la paix et la stabilité dans la région.",
+    "file": "40_La Russie assure qu'elle continuera de plaider pou.mp3",
+    "start": 212.66,
+    "end": 217.36
+  },
+  {
+    "id": "41",
+    "text": "Aucune attente en Iran ou un responsable de la République islamique se félicite de la défaite de Benyamin Netanyahou, qu'il appelle le boucher de Gaza.",
+    "file": "41_Aucune attente en Iran ou un responsable de la Rép.mp3",
+    "start": 217.36,
+    "end": 227.46
+  },
+  {
+    "id": "42",
+    "text": "Merci Nicolas.",
+    "file": "42_Merci Nicolas.mp3",
+    "start": 227.64,
+    "end": 228.46
+  },
+  {
+    "id": "43",
+    "text": "Nicolas Falaise dans votre journal En France, c'est facile.",
+    "file": "43_Nicolas Falaise dans votre journal En France, c'es.mp3",
+    "start": 228.62,
+    "end": 232.02
+  },
+  {
+    "id": "44",
+    "text": "Près de cinq ans après le début de l'invasion russe en Ukraine.",
+    "file": "44_Près de cinq ans après le début de l'invasion russ.mp3",
+    "start": 232.02,
+    "end": 237.4
+  },
+  {
+    "id": "45",
+    "text": "L'Ukraine reste sous les bombes.",
+    "file": "45_L'Ukraine reste sous les bombes.mp3",
+    "start": 237.68,
+    "end": 239.9
+  },
+  {
+    "id": "46",
+    "text": "Les attaques sont quasi quotidiennes.",
+    "file": "46_Les attaques sont quasi quotidiennes.mp3",
+    "start": 240.06,
+    "end": 242.4
+  },
+  {
+    "id": "47",
+    "text": "Malgré les tentatives de négociations, la guerre se poursuit et les frappes russes continuent.",
+    "file": "47_Malgré les tentatives de négociations, la guerre s.mp3",
+    "start": 242.54,
+    "end": 247.92
+  },
+  {
+    "id": "48",
+    "text": "Rien qu'aujourd'hui, un bombardement russe sur un bus, un bus municipal à Zaporizhia, grande ville du sud du pays, a fait au moins 20 morts et 11 blessés.",
+    "file": "48_Rien qu'aujourd'hui, un bombardement russe sur un .mp3",
+    "start": 247.92,
+    "end": 257.8
+  },
+  {
+    "id": "49",
+    "text": "Le président ukrainien dénonce une frappe russe absolument insensée et délibérée.",
+    "file": "49_Le président ukrainien dénonce une frappe russe ab.mp3",
+    "start": 257.96,
+    "end": 264.28
+  },
+  {
+    "id": "50",
+    "text": "Le journal En France est facile.",
+    "file": "50_Le journal En France est facile.mp3",
+    "start": 264.98,
+    "end": 267.4
+  },
+  {
+    "id": "51",
+    "text": "À New Delhi, capitale de l'Inde, quand la pollution de l'air empêche les constructions.",
+    "file": "51_À New Delhi, capitale de l'Inde, quand la pollutio.mp3",
+    "start": 268.28,
+    "end": 275.84
+  },
+  {
+    "id": "52",
+    "text": "Tous les chantiers de construction et de démolition d'immeubles sont bloqués pour une période de dix jours.",
+    "file": "52_Tous les chantiers de construction et de démolitio.mp3",
+    "start": 275.84,
+    "end": 281.4
+  },
+  {
+    "id": "53",
+    "text": "Et ce, au nom de la santé publique, les autorités ont pris cette décision radicale.",
+    "file": "53_Et ce, au nom de la santé publique, les autorités .mp3",
+    "start": 281.54,
+    "end": 287.24
+  },
+  {
+    "id": "54",
+    "text": "Car si l'air de New Delhi est pollué en temps normal, l'hiver, la pollution de l'air augmente encore.",
+    "file": "54_Car si l'air de New Delhi est pollué en temps norm.mp3",
+    "start": 287.28,
+    "end": 294.6
+  },
+  {
+    "id": "55",
+    "text": "Alors pour éviter que des poussières de ciment ou de béton viennent polluer l'air, tous les chantiers sont à l'arrêt.",
+    "file": "55_Alors pour éviter que des poussières de ciment ou .mp3",
+    "start": 294.76,
+    "end": 302.2
+  },
+  {
+    "id": "56",
+    "text": "Sauf que pour les ouvriers du bâtiment, c'est une période où ils ne travaillent pas.",
+    "file": "56_Sauf que pour les ouvriers du bâtiment, c'est une .mp3",
+    "start": 302.2,
+    "end": 307.06
+  },
+  {
+    "id": "57",
+    "text": "Reportage RFI à New Delhi, Abdoulaye Rali.",
+    "file": "57_Reportage RFI à New Delhi, Abdoulaye Rali.mp3",
+    "start": 307.38,
+    "end": 310.32
+  },
+  {
+    "id": "58",
+    "text": "Cet ouvrier subit de plein fouet l'arrêt des chantiers.",
+    "file": "58_Cet ouvrier subit de plein fouet l'arrêt des chant.mp3",
+    "start": 314.16,
+    "end": 317.46
+  },
+  {
+    "id": "59",
+    "text": "Comme lui, selon les syndicats, un million de travailleurs du bâtiment sont au repos forcé.",
+    "file": "59_Comme lui, selon les syndicats, un million de trav.mp3",
+    "start": 317.7,
+    "end": 322.6
+  },
+  {
+    "id": "60",
+    "text": "Alors, ils se regroupent dans les marchés d'embauche en plein air, désemparés comme Hadjab.",
+    "file": "60_Alors, ils se regroupent dans les marchés d'embauc.mp3",
+    "start": 322.84,
+    "end": 328.02
+  },
+  {
+    "id": "61",
+    "text": "On vit dans une grande angoisse. Avant, je travaillais dans Limachal Pradesh.",
+    "file": "61_On vit dans une grande angoisse. Avant, je travail.mp3",
+    "start": 329.0,
+    "end": 332.62
+  },
+  {
+    "id": "62",
+    "text": "Là-bas non plus, je n'avais aucune couverture sociale, rien du tout.",
+    "file": "62_Là-bas non plus, je n'avais aucune couverture soci.mp3",
+    "start": 333.02,
+    "end": 335.98
+  },
+  {
+    "id": "63",
+    "text": "Six semaines d'interdiction totale sans salaire garanti.",
+    "file": "63_Six semaines d'interdiction totale sans salaire ga.mp3",
+    "start": 337.12,
+    "end": 339.9
+  },
+  {
+    "id": "64",
+    "text": "Le professeur Shukla, du Conseil d'aide sociale des travailleurs du bâtiment, recrète le peu d'égards pour ces ouvriers.",
+    "file": "64_Le professeur Shukla, du Conseil d'aide sociale de.mp3",
+    "start": 340.16,
+    "end": 346.52
+  },
+  {
+    "id": "65",
+    "text": "Ils vont forcément souffrir. Certains vont rentrer, ne reviendront pas.",
+    "file": "65_Ils vont forcément souffrir. Certains vont rentrer.mp3",
+    "start": 348.78,
+    "end": 352.74
+  },
+  {
+    "id": "66",
+    "text": "Il y a des travaux qui créent de la pollution, mais dans 90% des cas, le secteur de la construction ne crée aucune pollution de forte intensité.",
+    "file": "66_Il y a des travaux qui créent de la pollution, mai.mp3",
+    "start": 352.74,
+    "end": 361.46
+  },
+  {
+    "id": "67",
+    "text": "Pour les autorités de Delhi, ce choix est assumé et sera strictement surveillé, insiste la ministre en chef, Rekha Gupta.",
+    "file": "67_Pour les autorités de Delhi, ce choix est assumé e.mp3",
+    "start": 363.48,
+    "end": 370.94
+  },
+  {
+    "id": "68",
+    "text": "Toutes ces mesures sont indispensables pour réduire la poussière.",
+    "file": "68_Toutes ces mesures sont indispensables pour réduir.mp3",
+    "start": 373.32,
+    "end": 376.88
+  },
+  {
+    "id": "69",
+    "text": "Et la construction ne sera pas seulement stoppée, elle sera placée sous la surveillance de caméras pilotées par intelligence artificielle.",
+    "file": "69_Et la construction ne sera pas seulement stoppée, .mp3",
+    "start": 376.88,
+    "end": 384.24
+  },
+  {
+    "id": "70",
+    "text": "Fermeture des chantiers jusqu'au 20 janvier, ce plan anti-pollution impose aussi 50% de télétravail et bloque les véhicules polluants aux frontières de cette mégapole de plus de 30 millions d'habitants.",
+    "file": "70_Fermeture des chantiers jusqu'au 20 janvier, ce pl.mp3",
+    "start": 386.52000000000004,
+    "end": 398.24
+  },
+  {
+    "id": "71",
+    "text": "Abdoula Hérali, Nudeli et Refine.",
+    "file": "71_Abdoula Hérali, Nudeli et Refine.mp3",
+    "start": 398.36,
+    "end": 400.4
+  },
+  {
+    "id": "72",
+    "text": "17h06 à Paris, dans l'actualité française.",
+    "file": "72_17h06 à Paris, dans l'actualité française.mp3",
+    "start": 402.84000000000003,
+    "end": 406.46
+  },
+  {
+    "id": "73",
+    "text": "À l'Assemblée nationale, le Premier ministre Sébastien Lecornu a ce qu'on appelle dégainé, sorti une fois de plus le 49.3, article de la Constitution qui permet de faire passer des lois sans vote.",
+    "file": "73_À l'Assemblée nationale, le Premier ministre Sébas.mp3",
+    "start": 406.46,
+    "end": 421.64
+  },
+  {
+    "id": "74",
+    "text": "Cette fois-ci, ce 49.3 s'applique pour faire passer le budget de la France.",
+    "file": "74_Cette fois-ci, ce 49.3 s'applique pour faire passe.mp3",
+    "start": 422.06,
+    "end": 428.22
+  },
+  {
+    "id": "75",
+    "text": "À chaque fois qu'il est déclenché, alors il remet en jeu son gouvernement.",
+    "file": "75_À chaque fois qu'il est déclenché, alors il remet .mp3",
+    "start": 428.22,
+    "end": 433.42
+  },
+  {
+    "id": "76",
+    "text": "On apprend à l'instant que le Rassemblement national n'a pas de raison de censurer, de faire tomber le gouvernement.",
+    "file": "76_On apprend à l'instant que le Rassemblement nation.mp3",
+    "start": 433.74,
+    "end": 441.6
+  },
+  {
+    "id": "77",
+    "text": "Alors que Vincent Bolloré est jugé en ce moment à Paris pour corruption au Togo, nous apprenons que Vincent Bolloré est appelé à comparaître en Guinée.",
+    "file": "77_Alors que Vincent Bolloré est jugé en ce moment à .mp3",
+    "start": 442.08,
+    "end": 454.86
+  },
+  {
+    "id": "78",
+    "text": "L'homme d'affaires français, mais aussi l'ex-président guinéen Alpha Condé sont appelés à se présenter le 22 mars prochain devant la justice guinéenne.",
+    "file": "78_L'homme d'affaires français, mais aussi l'ex-prési.mp3",
+    "start": 454.86,
+    "end": 464.94
+  },
+  {
+    "id": "79",
+    "text": "La justice guinéenne cherche à comprendre les éventuels liens entre l'attribution en 2011 du terminal du port de Conakry à Vincent Bolloré et un éventuel soutien financier en échange à Alpha Condé.",
+    "file": "79_La justice guinéenne cherche à comprendre les éven.mp3",
+    "start": 465.16,
+    "end": 480.06
+  },
+  {
+    "id": "80",
+    "text": "En Chine, à présent, la Grande Muraille, un colosse au pied d'argile.",
+    "file": "80_En Chine, à présent, la Grande Muraille, un coloss.mp3",
+    "start": 480.76,
+    "end": 485.8
+  },
+  {
+    "id": "81",
+    "text": "La Grande Muraille de Chine est l'un des monuments les plus impressionnants jamais construits par l'homme.",
+    "file": "81_La Grande Muraille de Chine est l'un des monuments.mp3",
+    "start": 485.96,
+    "end": 490.2
+  },
+  {
+    "id": "82",
+    "text": "Construite sur plusieurs siècles pour protéger le territoire chinois, elle serpente sur plus de 21 000 kilomètres à travers montagnes, plaines et déserts, hautes en moyenne de 6 à 7 mètres pour une largeur de 5 mètres.",
+    "file": "82_Construite sur plusieurs siècles pour protéger le .mp3",
+    "start": 490.86,
+    "end": 504.46
+  },
+  {
+    "id": "83",
+    "text": "Mais derrière sa grandeur se cache une certaine fragilité.",
+    "file": "83_Mais derrière sa grandeur se cache une certaine fr.mp3",
+    "start": 504.46,
+    "end": 508.42
+  },
+  {
+    "id": "84",
+    "text": "Une étude scientifique révèle que certaines parties de ce monument s'affaissent, s'enfoncent un peu plus dans le sol.",
+    "file": "84_Une étude scientifique révèle que certaines partie.mp3",
+    "start": 508.66,
+    "end": 516.3
+  },
+  {
+    "id": "85",
+    "text": "Les précisions en Chine de Cléa Broderst.",
+    "file": "85_Les précisions en Chine de Cléa Broderst.mp3",
+    "start": 516.38,
+    "end": 518.98
+  },
+  {
+    "id": "86",
+    "text": "Construite pour protéger la Chine de ses ennemis, la Grande Muraille doit aujourd'hui faire face à un nouveau danger.",
+    "file": "86_Construite pour protéger la Chine de ses ennemis, .mp3",
+    "start": 519.48,
+    "end": 526.28
+  },
+  {
+    "id": "87",
+    "text": "Et cette fois, la menace vient du sous-sol.",
+    "file": "87_Et cette fois, la menace vient du sous-sol.mp3",
+    "start": 526.5,
+    "end": 529.38
+  },
+  {
+    "id": "88",
+    "text": "Pendant trois ans et demi, des chercheurs chinois ont étudié la muraille grâce à des images satellites dans la région de Shenmue.",
+    "file": "88_Pendant trois ans et demi, des chercheurs chinois .mp3",
+    "start": 529.38,
+    "end": 537.44
+  },
+  {
+    "id": "89",
+    "text": "Dans cette région, le mur s'étend sur 185 kilomètres.",
+    "file": "89_Dans cette région, le mur s'étend sur 185 kilomètr.mp3",
+    "start": 537.88,
+    "end": 542.22
+  },
+  {
+    "id": "90",
+    "text": "À plusieurs endroits, il s'enfonce dans le sol.",
+    "file": "90_À plusieurs endroits, il s'enfonce dans le sol.mp3",
+    "start": 542.42,
+    "end": 545.14
+  },
+  {
+    "id": "91",
+    "text": "Une des tours s'est même enfoncée de près de 6 centimètres.",
+    "file": "91_Une des tours s'est même enfoncée de près de 6 cen.mp3",
+    "start": 545.46,
+    "end": 548.42
+  },
+  {
+    "id": "92",
+    "text": "La raison, les mines de charbon.",
+    "file": "92_La raison, les mines de charbon.mp3",
+    "start": 548.86,
+    "end": 550.66
+  },
+  {
+    "id": "93",
+    "text": "En creusant depuis des dizaines d'années, elles ont créé de grands espaces vides sous terre.",
+    "file": "93_En creusant depuis des dizaines d'années, elles on.mp3",
+    "start": 550.86,
+    "end": 555.88
+  },
+  {
+    "id": "94",
+    "text": "Et lorsque ces espaces s'effondrent, le sol s'enfonce.",
+    "file": "94_Et lorsque ces espaces s'effondrent, le sol s'enfo.mp3",
+    "start": 555.88,
+    "end": 559.6
+  },
+  {
+    "id": "95",
+    "text": "Le problème, c'est que le terrain ne s'enfonce pas partout à la même vitesse.",
+    "file": "95_Le problème, c'est que le terrain ne s'enfonce pas.mp3",
+    "start": 559.78,
+    "end": 563.58
+  },
+  {
+    "id": "96",
+    "text": "Les murs construits en partie avec de la terre risquent donc de se fissurer et de s'écrouler.",
+    "file": "96_Les murs construits en partie avec de la terre ris.mp3",
+    "start": 563.82,
+    "end": 568.82
+  },
+  {
+    "id": "97",
+    "text": "Les scientifiques voudraient interdire l'ouverture de nouvelles mines à proximité du monument.",
+    "file": "97_Les scientifiques voudraient interdire l'ouverture.mp3",
+    "start": 569.12,
+    "end": 573.56
+  },
+  {
+    "id": "98",
+    "text": "Un vrai défi pour la Chine qui dépend encore beaucoup du charbon.",
+    "file": "98_Un vrai défi pour la Chine qui dépend encore beauc.mp3",
+    "start": 573.86,
+    "end": 577.42
+  },
+  {
+    "id": "99",
+    "text": "Cléa Broderst, Pékin, RFI.",
+    "file": "99_Cléa Broderst, Pékin, RFI.mp3",
+    "start": 577.82,
+    "end": 580.08
+  },
+  {
+    "id": "100",
+    "text": "Ainsi se referme ce journal.",
+    "file": "100_Ainsi se referme ce journal.mp3",
+    "start": 580.2,
+    "end": 581.82
+  },
+  {
+    "id": "101",
+    "text": "Où que vous soyez sur la planète, merci de l'avoir écouté.",
+    "file": "101_Où que vous soyez sur la planète, merci de l'avoir.mp3",
+    "start": 581.84,
+    "end": 584.52
+  },
+  {
+    "id": "102",
+    "text": "Il a été réalisé ce soir par Hélène Avril, rédaction en chef Christine Muraté.",
+    "file": "102_Il a été réalisé ce soir par Hélène Avril, rédacti.mp3",
+    "start": 584.52,
+    "end": 590.26
+  },
+  {
+    "id": "103",
+    "text": "Je vous retrouve lundi derrière ce micro pour un nouveau journal en français facile.",
+    "file": "103_Je vous retrouve lundi derrière ce micro pour un n.mp3",
+    "start": 590.42,
+    "end": 594.74
+  }
+]

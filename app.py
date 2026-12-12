@@ -3,18 +3,21 @@ from __future__ import annotations
 import html
 import json
 import os
-import re
 import secrets
 import shutil
 import tempfile
 from pathlib import Path
 from typing import Any
-from urllib.parse import quote
 
 import genanki
 import streamlit as st
+import streamlit.components.v1 as components
 
 st.set_page_config(page_title="Podcast Anki Cards", page_icon="🎧", layout="wide")
+transcript_component = components.declare_component(
+    "podcast_transcript",
+    path=str(Path(__file__).parent / "transcript_component"),
+)
 
 AUDIO_SUFFIXES = {".mp3", ".m4a", ".wav", ".flac", ".ogg"}
 LANG_DECKS = {
@@ -53,16 +56,23 @@ def load_json(path: Path, fallback: Any = None) -> Any:
 def card_records(podcast_dir: Path) -> list[dict[str, Any]]:
     cards_dir = podcast_dir / "cards"
     records = []
-    for path in sorted(cards_dir.glob("*.txt")):
+    def card_order(path: Path) -> tuple[int, str]:
+        try:
+            return int(path.name.split("_", 1)[0]), path.name
+        except ValueError:
+            return 2**31, path.name
+
+    for path in sorted(cards_dir.glob("*.txt"), key=card_order):
         try:
             parts = path.read_text(encoding="utf-8").strip().split("\t")
-            if len(parts) != 10:
+            if len(parts) not in (10, 11):
                 continue
-            word, meaning, pos, gender, plural, regularity, conjugations, audio_file, sentence, date = parts
+            word, meaning, pos, gender, plural, regularity, conjugations, audio_file, sentence, date = parts[:10]
+            surface = parts[10] if len(parts) == 11 else word
             records.append({
                 "path": path, "word": word, "meaning": meaning, "pos": pos, "gender": gender,
                 "plural": plural, "regularity": regularity, "conjugations": conjugations,
-                "audio_file": audio_file, "sentence": sentence, "date": date,
+                "audio_file": audio_file, "sentence": sentence, "date": date, "surface": surface,
             })
         except OSError:
             continue
@@ -72,16 +82,6 @@ def card_records(podcast_dir: Path) -> list[dict[str, Any]]:
 def find_audio(podcast_dir: Path) -> Path | None:
     return next((p for p in sorted(podcast_dir.iterdir())
                  if p.is_file() and p.suffix.lower() in AUDIO_SUFFIXES), None)
-
-
-def sentence_word_spans(sentence: str, candidate_words: set[str]) -> list[tuple[str, str | None]]:
-    # Keep punctuation and whitespace intact so the visible transcript remains readable.
-    pieces = re.findall(r"\w+|[^\w]+", sentence, flags=re.UNICODE)
-    spans = []
-    for piece in pieces:
-        key = piece.casefold()
-        spans.append((piece, key if key in candidate_words else None))
-    return spans
 
 
 def signature_for_files(paths: list[Path]) -> tuple[tuple[str, int, int], ...]:
@@ -110,20 +110,21 @@ def make_package(podcast_dir: Path, language_code: str, podcast_title: str) -> b
     seg_dir = podcast_dir / "segs"
     media_files = [p for p in seg_dir.iterdir() if p.is_file() and p.suffix.lower() in AUDIO_SUFFIXES]
     model = genanki.Model(
-        int.from_bytes(b"langcard01", "big"), "Basic language + conjugation",
+        1624306246154, "Basic language + conjugation",
         fields=FIELDS, templates=TEMPLATES, css=CSS,
     )
     deck = genanki.Deck(secrets.randbelow((1 << 62) - 1) + 1, LANG_DECKS[language_code])
     for path in selected_files:
         parts = path.read_text(encoding="utf-8").strip().split("\t")
-        if len(parts) != 10:
-            raise ValueError(f"Card file has {len(parts)} fields instead of 10: {path.name}")
-        word, meaning, pos, gender, plural, regularity, conjugations, audio_filename, sentence, date = parts
+        if len(parts) not in (10, 11):
+            raise ValueError(f"Card file has {len(parts)} fields instead of 10 or 11: {path.name}")
+        word, meaning, pos, gender, plural, regularity, conjugations, audio_filename, sentence, date = parts[:10]
+        surface = parts[10] if len(parts) == 11 else word
         sound = seg_dir / audio_filename
         if not sound.is_file():
             raise FileNotFoundError(f"Audio clip for {word!r} is missing: {sound.name}")
-        styled_word = f'<b><span style="color:green">{html.escape(word)}</span></b>'
-        sentence = sentence.replace(word, styled_word, 1)
+        styled_word = f'<b><span style="color:green">{html.escape(surface)}</span></b>'
+        sentence = sentence.replace(surface, styled_word, 1)
         note = genanki.Note(
             model=model,
             fields=[word, meaning, pos, gender, plural, regularity, conjugations,
@@ -181,6 +182,11 @@ lang_code, podcast_dir = podcasts[choice]
 records = card_records(podcast_dir)
 selected_dir = podcast_dir / "cards" / "selected"
 selected_dir.mkdir(parents=True, exist_ok=True)
+# Keep the selected copies current when card_builder.py has regenerated their source files.
+for selected_file in selected_dir.glob("*.txt"):
+    source_file = podcast_dir / "cards" / selected_file.name
+    if source_file.is_file() and source_file.read_bytes() != selected_file.read_bytes():
+        shutil.copy2(source_file, selected_file)
 selected_names = {p.name for p in selected_dir.glob("*.txt") if p.is_file()}
 
 segments = load_json(podcast_dir / "segs" / "segments.json", [])
@@ -231,63 +237,58 @@ if selected_paths:
 else:
     st.info("Select a word in the transcript to make the Anki download available.")
 
-active_filename = st.query_params.get("card", "")
-active_record = next((r for r in records if r["path"].name == active_filename), None)
-if active_record:
-    st.markdown("### Selected word")
-    st.markdown(f"**{active_record['word']}** — {active_record['meaning']}  \n{active_record['pos']}" +
-                (f" · {active_record['gender']}" if active_record["gender"] else ""))
-    is_selected = active_record["path"].name in selected_names
-    if st.button("Remove from selected" if is_selected else "Add to selected",
-                 key=f"toggle:{podcast_dir.name}:{active_record['path'].name}",
-                 use_container_width=True):
-        if is_selected:
-            (selected_dir / active_record["path"].name).unlink(missing_ok=True)
-        else:
-            add_selection(active_record, selected_dir)
-        st.rerun()
-
 if not segments:
     st.warning("No segment manifest found. Run `transcripter.py` first to create `segs/segments.json`.")
 else:
     st.markdown("### Transcript")
-    st.caption("Vocabulary words are clickable. Select a word to see its meaning, then add or remove its card.")
-    transcript_parts = []
-    linked_names: set[str] = set()
-    podcast_query = quote(f"{lang_code}/{podcast_dir.name}", safe="")
+    st.caption("Tap a marked word to inspect it. Word taps do not reload the page; save staged card changes when you are ready.")
+    card_payload = []
+    records_by_audio: dict[str, list[dict[str, Any]]] = {}
+    for record in records:
+        card_payload.append({
+            "filename": record["path"].name,
+            "word": record["word"],
+            "surface": record["surface"],
+            "meaning": record["meaning"],
+            "pos": record["pos"],
+            "gender": record["gender"],
+        })
+        records_by_audio.setdefault(record["audio_file"], []).append(record)
+
+    transcript_payload = []
     for segment in segments:
         audio_name = segment.get("file", "")
         text = str(segment.get("text", "")).strip()
         if not text:
             continue
-        matches = by_audio.get(audio_name, [])
-        word_map: dict[str, list[dict[str, Any]]] = {}
-        for record in matches:
-            word_map.setdefault(record["word"].casefold(), []).append(record)
-        markup = []
-        for piece, key in sentence_word_spans(text, set(word_map)):
-            escaped = html.escape(piece)
-            if key and word_map.get(key):
-                record = word_map[key][0]
-                linked_names.add(record["path"].name)
-                filename = quote(record["path"].name, safe="")
-                href = f"?pod={podcast_query}&card={filename}"
-                color = "#15803d" if record["path"].name in selected_names else "#1d4ed8"
-                markup.append(f'<a href="{href}" style="color:{color};text-decoration:underline;text-underline-offset:3px">{escaped}</a>')
-            else:
-                markup.append(escaped)
-        transcript_parts.append("".join(markup))
-    st.markdown(
-        '<div style="font-size:1.15rem;line-height:2.1;overflow-wrap:anywhere">' +
-        ("" if lang_code == "zh" else " ").join(transcript_parts) + "</div>",
-        unsafe_allow_html=True,
-    )
+        transcript_payload.append({
+            "text": text,
+            "cards": [
+                {"filename": record["path"].name, "word": record["word"],
+                 "surface": record["surface"], "meaning": record["meaning"],
+                 "pos": record["pos"], "gender": record["gender"]}
+                for record in records_by_audio.get(audio_name, [])
+            ],
+        })
 
-unlinked_records = [r for r in records if r["path"].name not in linked_names]
-if unlinked_records:
-    with st.expander(f"Other cards whose lemma is not written exactly in the transcript ({len(unlinked_records)})"):
-        for record in unlinked_records:
-            filename = quote(record["path"].name, safe="")
-            href = f"?pod={podcast_query}&card={filename}"
-            st.markdown(f'<a href="{href}">{html.escape(record["word"])}</a> — {html.escape(record["meaning"])}',
-                        unsafe_allow_html=True)
+    component_event = transcript_component(
+        segments=transcript_payload,
+        cards=card_payload,
+        selected=sorted(selected_names),
+        language=lang_code,
+        key=f"transcript:{lang_code}:{podcast_dir.name}",
+        default=None,
+    )
+    if isinstance(component_event, dict) and component_event.get("action") == "save":
+        nonce = component_event.get("nonce")
+        if nonce and nonce != st.session_state.get("last_selection_nonce"):
+            valid_names = {record["path"].name for record in records}
+            requested = set(component_event.get("selected", [])) & valid_names
+            currently_selected = {p.name for p in selected_dir.glob("*.txt") if p.is_file()}
+            for filename in currently_selected - requested:
+                (selected_dir / filename).unlink(missing_ok=True)
+            record_by_name = {record["path"].name: record for record in records}
+            for filename in requested - currently_selected:
+                add_selection(record_by_name[filename], selected_dir)
+            st.session_state["last_selection_nonce"] = nonce
+            st.rerun()

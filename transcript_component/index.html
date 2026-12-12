@@ -1,0 +1,174 @@
+<!doctype html>
+<html>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<style>
+  :root { color-scheme: light dark; }
+  body { margin: 0; padding: 8px 2px 12px; font: 17px/2.05 system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; color: #242424; }
+  #transcript { overflow-wrap: anywhere; }
+  .word { display: inline; border: 0; border-radius: 3px; padding: 0; margin: 0; background: transparent; color: #1d4ed8; font: inherit; line-height: inherit; text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: 3px; cursor: pointer; touch-action: manipulation; }
+  .word.selected { color: #15803d; font-weight: 600; }
+  .word.active { background: #dbeafe; outline: 2px solid #dbeafe; }
+  #card-panel { display: none; margin: 14px 0; padding: 12px 14px; border: 1px solid #cbd5e1; border-radius: 10px; line-height: 1.5; }
+  #card-panel.visible { display: block; }
+  #card-title { font-size: 1.1rem; font-weight: 700; }
+  #card-meta { color: #555; margin: 4px 0 10px; }
+  button.action { border: 0; border-radius: 8px; padding: 10px 14px; min-height: 42px; background: #2563eb; color: #fff; font: inherit; font-size: 0.95rem; cursor: pointer; touch-action: manipulation; }
+  button.action.secondary { background: #475569; }
+  #save-row { position: sticky; bottom: 0; padding: 10px 0 4px; background: Canvas; border-top: 1px solid #d1d5db; display: flex; align-items: center; gap: 12px; z-index: 3; line-height: 1.3; }
+  #save-status { font-size: 0.88rem; color: #555; }
+  details { margin-top: 12px; line-height: 1.5; }
+  .other-card { display: inline-block; margin: 5px 8px 5px 0; border: 1px solid #cbd5e1; border-radius: 7px; padding: 6px 9px; background: transparent; color: inherit; cursor: pointer; }
+  .other-card.selected { border-color: #15803d; color: #15803d; }
+  @media (prefers-color-scheme: dark) {
+    body { color: #e5e7eb; }
+    #card-panel { border-color: #475569; }
+    #card-meta, #save-status { color: #cbd5e1; }
+    .word.active { background: #1e3a8a; outline-color: #1e3a8a; }
+    #save-row { border-color: #475569; }
+  }
+</style>
+</head>
+<body>
+  <div id="transcript"></div>
+  <section id="card-panel" aria-live="polite">
+    <div id="card-title"></div>
+    <div id="card-meta"></div>
+    <button id="toggle-card" class="action" type="button"></button>
+  </section>
+  <details id="other-cards" style="display:none">
+    <summary>Cards not matched to an exact transcript form</summary>
+    <div id="other-list"></div>
+  </details>
+  <div id="save-row">
+    <button id="save-selection" class="action secondary" type="button">Save selected cards</button>
+    <span id="save-status"></span>
+  </div>
+<script>
+(() => {
+  const post = (type, extra = {}) => parent.postMessage({isStreamlitMessage: true, type, ...extra}, "*");
+  const transcript = document.getElementById("transcript");
+  const panel = document.getElementById("card-panel");
+  const title = document.getElementById("card-title");
+  const meta = document.getElementById("card-meta");
+  const toggle = document.getElementById("toggle-card");
+  const save = document.getElementById("save-selection");
+  const status = document.getElementById("save-status");
+  const otherDetails = document.getElementById("other-cards");
+  const otherList = document.getElementById("other-list");
+  let cards = new Map();
+  let selected = new Set();
+  let active = null;
+
+  const escapeHtml = value => String(value).replace(/[&<>"']/g, ch => ({"&":"&amp;","<":"&lt;",">":"&gt;","\"":"&quot;","'":"&#39;"}[ch]));
+  const escapeRegex = value => value.replace(/[.*+?^${}()|[\]\\]/g, "\\$&");
+  const isWordChar = value => Boolean(value) && /[\p{L}\p{N}_]/u.test(value);
+  const norm = value => String(value).toLowerCase();
+
+  function spansFor(text, segmentCards, linked) {
+    const bySurface = new Map();
+    segmentCards.forEach(card => {
+      const form = norm(card.surface || card.word);
+      if (!form) return;
+      if (!bySurface.has(form)) bySurface.set(form, []);
+      bySurface.get(form).push(card);
+    });
+    const forms = [...bySurface.keys()].sort((a, b) => b.length - a.length);
+    if (!forms.length) return escapeHtml(text);
+    const regex = new RegExp(forms.map(escapeRegex).join("|"), "giu");
+    let html = "", cursor = 0;
+    const occurrences = new Map();
+    for (const match of text.matchAll(regex)) {
+      const raw = match[0], form = norm(raw), start = match.index, end = start + raw.length;
+      const cjk = /[\u3400-\u9fff]/u.test(form);
+      if (!cjk && (isWordChar(text[start - 1] || "") || isWordChar(text[end] || ""))) continue;
+      html += escapeHtml(text.slice(cursor, start));
+      const candidates = bySurface.get(form);
+      const offset = occurrences.get(form) || 0;
+      const card = candidates[Math.min(offset, candidates.length - 1)];
+      occurrences.set(form, offset + 1);
+      linked.add(card.filename);
+      html += `<button type="button" class="word${selected.has(card.filename) ? " selected" : ""}" data-card="${escapeHtml(card.filename)}" aria-label="${escapeHtml(raw)}: ${escapeHtml(card.meaning)}">${escapeHtml(raw)}</button>`;
+      cursor = end;
+    }
+    return html + escapeHtml(text.slice(cursor));
+  }
+
+  function updateWordStyles() {
+    transcript.querySelectorAll(".word").forEach(button => {
+      const filename = button.dataset.card;
+      button.classList.toggle("selected", selected.has(filename));
+      button.classList.toggle("active", active === filename);
+    });
+    otherList.querySelectorAll(".other-card").forEach(button => {
+      button.classList.toggle("selected", selected.has(button.dataset.card));
+    });
+  }
+
+  function showCard(filename, sourceButton = null) {
+    const card = cards.get(filename);
+    if (!card) return;
+    active = filename;
+    title.textContent = `${card.surface || card.word} · ${card.meaning}`;
+    meta.textContent = `${card.word} (lemma) · ${card.pos}${card.gender ? ` · ${card.gender}` : ""}`;
+    toggle.textContent = selected.has(filename) ? "Remove from selected" : "Add to selected";
+    panel.classList.add("visible");
+    if (sourceButton) sourceButton.insertAdjacentElement("afterend", panel);
+    else if (!panel.isConnected) transcript.insertAdjacentElement("afterend", panel);
+    updateWordStyles();
+    post("streamlit:setFrameHeight", {height: document.documentElement.scrollHeight});
+  }
+
+  function render(args) {
+    const previousActive = active;
+    cards = new Map((args.cards || []).map(card => [card.filename, card]));
+    selected = new Set(args.selected || []);
+    active = cards.has(previousActive) ? previousActive : null;
+    const linked = new Set();
+    const paragraphs = (args.segments || []).map(segment => {
+      const segmentCards = segment.cards || [];
+      return spansFor(String(segment.text || ""), segmentCards, linked);
+    });
+    transcript.innerHTML = paragraphs.join(args.language === "zh" ? "" : " ");
+    const unlinked = (args.cards || []).filter(card => !linked.has(card.filename));
+    otherDetails.style.display = unlinked.length ? "block" : "none";
+    otherList.innerHTML = unlinked.map(card =>
+      `<button type="button" class="other-card${selected.has(card.filename) ? " selected" : ""}" data-card="${escapeHtml(card.filename)}">${escapeHtml(card.surface || card.word)} — ${escapeHtml(card.meaning)}</button>`
+    ).join("");
+    if (active && cards.has(active)) showCard(active);
+    else panel.classList.remove("visible");
+    status.textContent = `${selected.size} card${selected.size === 1 ? "" : "s"} selected`;
+    post("streamlit:setFrameHeight", {height: document.documentElement.scrollHeight});
+  }
+
+  document.addEventListener("click", event => {
+    const wordButton = event.target.closest(".word, .other-card");
+    if (wordButton) {
+      showCard(wordButton.dataset.card, wordButton);
+      return;
+    }
+    if (event.target === toggle && active) {
+      if (selected.has(active)) selected.delete(active);
+      else selected.add(active);
+      toggle.textContent = selected.has(active) ? "Remove from selected" : "Add to selected";
+      status.textContent = `${selected.size} card${selected.size === 1 ? "" : "s"} selected (unsaved)`;
+      updateWordStyles();
+      return;
+    }
+    if (event.target === save) {
+      const nonce = `${Date.now()}-${Math.random().toString(36).slice(2)}`;
+      status.textContent = "Saving selection…";
+      post("streamlit:setComponentValue", {value: {action: "save", selected: [...selected], nonce}, dataType: "json"});
+    }
+  });
+
+  window.addEventListener("message", event => {
+    if (event.data && event.data.type === "streamlit:render") render(event.data.args || {});
+  });
+  post("streamlit:componentReady", {apiVersion: 1});
+  post("streamlit:setFrameHeight", {height: document.documentElement.scrollHeight});
+})();
+</script>
+</body>
+</html>

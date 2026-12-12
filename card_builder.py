@@ -33,6 +33,7 @@ def build_word_segment_pairs(manifest_fn, stops_fn, nlp_fn):
                     audio_filename,
                     gender,
                     token.lemma_,
+                    token.text,
                     token.pos_,
                     context,
                     token_id,
@@ -103,8 +104,8 @@ def translate(lemma_fn, sentence_fn, pos_fn, source_fn, target_fn) -> str:
         return response.message.content.strip()
 
 
-def build_card(cards_dir_fn, conjugator_fn, audio_filename_fn, gender_fn, lemma_fn, pos_fn, sentence_fn, translation_fn,
-               irreg_verbs_fn, date_fn, token_id_fn):
+def build_card(cards_dir_fn, conjugator_fn, audio_filename_fn, gender_fn, lemma_fn, surface_fn, pos_fn, sentence_fn,
+               translation_fn, irreg_verbs_fn, date_fn, token_id_fn):
     plural = pluralizefr.pluralize(lemma_fn) if pos_fn == "noun" else ""
     regularity = "irreg" if lemma_fn in irreg_verbs_fn else ""
     if pos_fn == "verb":
@@ -126,7 +127,8 @@ def build_card(cards_dir_fn, conjugator_fn, audio_filename_fn, gender_fn, lemma_
         conjugations,
         audio_filename_fn,
         sentence_fn,
-        date_fn
+        date_fn,
+        surface_fn
     )
 
     audio_id = Path(audio_filename_fn).stem.split("_", 1)[0]
@@ -212,7 +214,7 @@ for code in lang_codes:
         word_segment_pairs = build_word_segment_pairs(manifest_fn, stops, nlp)
 
         for pair in tqdm(word_segment_pairs):
-            audio_filename, gender, lemma, pos_tag, context, token_id = pair
+            audio_filename, gender, lemma, surface, pos_tag, context, token_id = pair
             translation = translate_cached(lemma, context, pos_tag, lang, "English")
             pos = pos_dict.get(pos_tag, "other")
 
@@ -222,6 +224,7 @@ for code in lang_codes:
                 audio_filename,
                 gender,
                 lemma,
+                surface,
                 pos,
                 context,
                 translation,
