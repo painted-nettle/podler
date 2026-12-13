@@ -1,1 +1,1 @@
-greca	greek	noun	f	grecas			41_L'abito, disegnato dalla stilista greca Cristina S.mp3	L'abito, disegnato dalla stilista greca Cristina Stambolian, è in seta nera, aderente e con una profonda scollatura.	2026::12::12	greca
+greca	greek	noun	f	grecas			41_L'abito, disegnato dalla stilista greca Cristina S.mp3	L'abito, disegnato dalla stilista greca Cristina Stambolian, è in seta nera, aderente e con una profonda scollatura.	2026::12::13	greca

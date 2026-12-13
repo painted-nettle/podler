@@ -41,7 +41,7 @@ WORD TYPE: <i>{{Word type}}</i><br>
 {{#Pronounciation}}{{Pronounciation}}{{/Pronounciation}}<br><font size="1">{{Tags}}</font>""",
 }]
 
-st.set_page_config(page_title="Podcast Anki Cards", page_icon="🎧", layout="wide")
+st.set_page_config(page_title="Podler", page_icon="🎧", layout="wide")
 transcript_component = components.declare_component(
     "podcast_transcript_player",
     path=str(APP_DIR / "transcript_component"),
@@ -232,23 +232,26 @@ def package_signature(podcast_dir: Path, selected_names: set[str]) -> tuple[tupl
     return tuple(signature)
 
 
-st.title("🎧 Podcast Anki Cards")
-st.caption("Listen to the full episode, read its transcript, collect vocabulary, and download an Anki package.")
+st.title("🎧 Podler")
+st.caption("Play the pod, read the transcript, collect vocabulary, and download an Anki package.")
 
 if not PODS_ROOT.is_dir():
     st.error(f"Podcast data folder not found: `{PODS_ROOT}`. Set `PODS_DIR` or put `pods` beside this app.")
     st.stop()
 
+labels = []
 podcasts = []
 for language_dir in sorted(p for p in PODS_ROOT.iterdir() if p.is_dir()):
     for podcast_dir in sorted(p for p in language_dir.iterdir() if p.is_dir()):
         if (podcast_dir / "cards").is_dir() or (podcast_dir / "segs" / "segments.json").is_file():
+            date, podcast_name = [f.stem for f in podcast_dir.glob("*") if f.is_file() and f.suffix == ".mp3"][0].split("_")
+            labels.append((podcast_name, date))
             podcasts.append((language_dir.name, podcast_dir))
 if not podcasts:
     st.warning("No processed podcasts found.")
     st.stop()
 
-labels = [f"{language.upper()} · {podcast.name}" for language, podcast in podcasts]
+labels = [f"{language} · {podcast_name}" for language, podcast_name in labels]
 choice = st.selectbox("Podcast", range(len(podcasts)), format_func=lambda i: labels[i])
 language, podcast_dir = podcasts[choice]
 records = read_cards(podcast_dir)

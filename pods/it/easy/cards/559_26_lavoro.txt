@@ -1,1 +1,1 @@
-lavoro	work	noun	m	lavoros			26_Gli autori accusavano le aziende di IA di aver rub.mp3	Gli autori accusavano le aziende di IA di aver rubato il loro lavoro per addestrare i modelli.	2026::12::12	lavoro
+lavoro	work	noun	m	lavoros			26_Gli autori accusavano le aziende di IA di aver rub.mp3	Gli autori accusavano le aziende di IA di aver rubato il loro lavoro per addestrare i modelli.	2026::12::13	lavoro

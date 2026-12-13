@@ -1,1 +1,1 @@
-incendio	fire	noun	m	incendios			32_L'evento sarebbe caduto a un anno esatto dall'ince.mp3	L'evento sarebbe caduto a un anno esatto dall'incendio del bar Le Costellation, la tragedia che ha segnato il capodanno 2026.	2026::12::12	incendio
+incendio	fire	noun	m	incendios			32_L'evento sarebbe caduto a un anno esatto dall'ince.mp3	L'evento sarebbe caduto a un anno esatto dall'incendio del bar Le Costellation, la tragedia che ha segnato il capodanno 2026.	2026::12::13	incendio

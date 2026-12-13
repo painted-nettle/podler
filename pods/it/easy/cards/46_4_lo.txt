@@ -1,1 +1,1 @@
-lo	it	pronoun	m				4_Alcuni operai lo hanno trovato a terra poco dopo l.mp3	Alcuni operai lo hanno trovato a terra poco dopo le 23 e hanno subito chiamato l'ambulanza, ma in ospedale è arrivato già deceduto.	2026::12::12	lo
+lo	it	pronoun	m				4_Alcuni operai lo hanno trovato a terra poco dopo l.mp3	Alcuni operai lo hanno trovato a terra poco dopo le 23 e hanno subito chiamato l'ambulanza, ma in ospedale è arrivato già deceduto.	2026::12::13	lo

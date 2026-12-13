@@ -1,0 +1,1 @@
+augmenter	increases	verb				augmente, augmentes, augmente, augmentons, augmentez, augmentent	54_Car si l'air de New Delhi est pollué en temps norm.mp3	Car si l'air de New Delhi est pollué en temps normal, l'hiver, la pollution de l'air augmente encore.	2026::12::13	augmente

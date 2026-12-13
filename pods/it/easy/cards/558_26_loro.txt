@@ -1,1 +1,1 @@
-loro	their	determiner					26_Gli autori accusavano le aziende di IA di aver rub.mp3	Gli autori accusavano le aziende di IA di aver rubato il loro lavoro per addestrare i modelli.	2026::12::12	loro
+loro	their	determiner					26_Gli autori accusavano le aziende di IA di aver rub.mp3	Gli autori accusavano le aziende di IA di aver rubato il loro lavoro per addestrare i modelli.	2026::12::13	loro

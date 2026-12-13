@@ -1,1 +1,1 @@
-Italia	italy	proper noun					20_Il progetto rientra nel programma internazionale A.mp3	Il progetto rientra nel programma internazionale Artemis e rappresenta l'intesa più importante mai siglata tra Italia e Stati Uniti nel settore spaziale.	2026::12::12	Italia
+Italia	italy	proper noun					20_Il progetto rientra nel programma internazionale A.mp3	Il progetto rientra nel programma internazionale Artemis e rappresenta l'intesa più importante mai siglata tra Italia e Stati Uniti nel settore spaziale.	2026::12::13	Italia
