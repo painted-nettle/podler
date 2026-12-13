@@ -194,43 +194,44 @@ lang_codes = [l for l in Path("pods").glob("*") if l.is_dir()]
 to_process = list(lang_codes)
 conjugator = Conjugator()
 for code in lang_codes:
-    print(f"Processing {code}...")
-    irreg_verbs = pd.read_csv(f'linguistic_resources/{code.stem}_irregular_verbs.csv')
-    irreg_verbs = set(irreg_verbs["verb"])
-    stops = pd.read_csv(f'linguistic_resources/{code.stem}_stops.csv', sep=";")
-    stops = set(stops["token"])
-    lang = spacy_models[code.stem][0]
-    nlp = spacy.load(spacy_models[code.stem][1])
-    pods = [p for p in code.glob("*") if p.is_dir()]
-    for p in pods:
-        cards_dir = p / "cards"
-        cards_dir.mkdir(parents=True, exist_ok=True)
-        try:
-            ep = next((f for f in p.glob("*") if f.is_file() and f.suffix.lower() in audio_extensions))
-        except StopIteration:
-            continue
-        manifest_fn = p / "segs" / "segments.json"
-        word_segment_pairs = build_word_segment_pairs(manifest_fn, stops, nlp)
+    if not code.stem == "zh":
+        print(f"Processing {code}...")
+        irreg_verbs = pd.read_csv(f'linguistic_resources/{code.stem}_irregular_verbs.csv')
+        irreg_verbs = set(irreg_verbs["verb"])
+        stops = pd.read_csv(f'linguistic_resources/{code.stem}_stops.csv', sep=";")
+        stops = set(stops["token"])
+        lang = spacy_models[code.stem][0]
+        nlp = spacy.load(spacy_models[code.stem][1])
+        pods = [p for p in code.glob("*") if p.is_dir()]
+        for p in pods:
+            cards_dir = p / "cards"
+            cards_dir.mkdir(parents=True, exist_ok=True)
+            try:
+                ep = next((f for f in p.glob("*") if f.is_file() and f.suffix.lower() in audio_extensions))
+            except StopIteration:
+                continue
+            manifest_fn = p / "segs" / "segments.json"
+            word_segment_pairs = build_word_segment_pairs(manifest_fn, stops, nlp)
 
-        for pair in tqdm(word_segment_pairs, position=0, desc=f"Building word-segment pairs for {p.stem}"):
-            audio_filename, gender, lemma, surface, pos_tag, context, token_id = pair
-            translation = translate_cached(lemma, context, pos_tag, lang, "English")
-            pos = pos_dict.get(pos_tag, "other")
+            for pair in tqdm(word_segment_pairs, position=0, desc=f"Building word-segment pairs for {p.stem}"):
+                audio_filename, gender, lemma, surface, pos_tag, context, token_id = pair
+                translation = translate_cached(lemma, context, pos_tag, lang, "English")
+                pos = pos_dict.get(pos_tag, "other")
 
-            build_card(
-                code.stem,
-                cards_dir,
-                conjugator,
-                audio_filename,
-                gender,
-                lemma,
-                surface,
-                pos,
-                context,
-                translation,
-                irreg_verbs,
-                date,
-                token_id,
-            )
-        selected_dir = cards_dir / "selected"
-        selected_dir.mkdir(parents=True, exist_ok=True)
+                build_card(
+                    code.stem,
+                    cards_dir,
+                    conjugator,
+                    audio_filename,
+                    gender,
+                    lemma,
+                    surface,
+                    pos,
+                    context,
+                    translation,
+                    irreg_verbs,
+                    date,
+                    token_id,
+                )
+            selected_dir = cards_dir / "selected"
+            selected_dir.mkdir(parents=True, exist_ok=True)

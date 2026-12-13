@@ -1,173 +1,423 @@
 <!doctype html>
-<html>
+<html lang="en">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <style>
-  :root { color-scheme: light dark; }
-  body { margin: 0; padding: 8px 2px 12px; font: 17px/2.05 system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; color: #242424; }
-  #transcript { overflow-wrap: anywhere; }
-  .word { display: inline; border: 0; border-radius: 3px; padding: 0; margin: 0; background: transparent; color: #1d4ed8; font: inherit; line-height: inherit; text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: 3px; cursor: pointer; touch-action: manipulation; }
-  .word.selected { color: #15803d; font-weight: 600; }
-  .word.active { background: #dbeafe; outline: 2px solid #dbeafe; }
-  #card-panel { display: none; margin: 14px 0; padding: 12px 14px; border: 1px solid #cbd5e1; border-radius: 10px; line-height: 1.5; }
-  #card-panel.visible { display: block; }
-  #card-title { font-size: 1.1rem; font-weight: 700; }
-  #card-meta { color: #555; margin: 4px 0 10px; }
-  button.action { border: 0; border-radius: 8px; padding: 10px 14px; min-height: 42px; background: #2563eb; color: #fff; font: inherit; font-size: 0.95rem; cursor: pointer; touch-action: manipulation; }
-  button.action.secondary { background: #475569; }
-  #save-row { position: sticky; bottom: 0; padding: 10px 0 4px; background: Canvas; border-top: 1px solid #d1d5db; display: flex; align-items: center; gap: 12px; z-index: 3; line-height: 1.3; }
-  #save-status { font-size: 0.88rem; color: #555; }
-  details { margin-top: 12px; line-height: 1.5; }
-  .other-card { display: inline-block; margin: 5px 8px 5px 0; border: 1px solid #cbd5e1; border-radius: 7px; padding: 6px 9px; background: transparent; color: inherit; cursor: pointer; }
-  .other-card.selected { border-color: #15803d; color: #15803d; }
-  @media (prefers-color-scheme: dark) {
-    body { color: #e5e7eb; }
-    #card-panel { border-color: #475569; }
-    #card-meta, #save-status { color: #cbd5e1; }
-    .word.active { background: #1e3a8a; outline-color: #1e3a8a; }
-    #save-row { border-color: #475569; }
+  :root { color-scheme: light dark; --surface:#fff; --text:#172033; --muted:#64748b; --line:#dbe2ea; --blue:#1d4ed8; --blue-soft:#dbeafe; --green:#15803d; --current:#fef3c7; }
+  * { box-sizing:border-box; }
+  body { margin:0; padding:8px 4px 16px; color:var(--text); font:16px/1.5 system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif; }
+  #scroll-panel { height:85vh; overflow-y:auto; overscroll-behavior:contain; touch-action:none; scrollbar-gutter:stable; }
+  #player { position:sticky; top:0; z-index:5; border:1px solid var(--line); border-radius:13px; padding:11px 13px 10px; background:var(--surface); box-shadow:0 2px 8px #0f172a0a; }
+  #player-heading { display:flex; align-items:center; justify-content:space-between; gap:12px; margin-bottom:7px; }
+  #episode-title { font-weight:700; }
+  #language { color:var(--muted); font-size:.84rem; margin-left:8px; }
+  #follow-label { display:flex; align-items:center; gap:5px; color:var(--muted); font-size:.83rem; white-space:nowrap; }
+  audio { width:100%; height:40px; display:block; }
+  #heading { display:flex; align-items:baseline; justify-content:space-between; gap:10px; margin:17px 0 3px; }
+  h2 { font-size:1.28rem; margin:0; }
+  #time { color:var(--muted); font-size:.88rem; }
+  #hint { color:var(--muted); font-size:.9rem; margin:3px 0 10px; }
+  #transcript { font-size:clamp(1.13rem,2.8vw,1.32rem); line-height:2.12; overflow-wrap:anywhere; touch-action:none; -webkit-user-select:none; user-select:none; -webkit-touch-callout:none; }
+  .sentence { border-radius:4px; cursor:pointer; transition:background-color .15s ease; }
+  .sentence.current { background:var(--current); box-shadow:0 0 0 2px var(--current); }
+  .word { display:inline; margin:0; padding:0; border:0; border-radius:3px; background:transparent; color:var(--text); font:inherit; line-height:inherit; text-decoration:none; cursor:pointer; touch-action:none; -webkit-user-select:none; user-select:none; -webkit-touch-callout:none; }
+  .word.selected { color:var(--green); font-weight:650; }
+  .word.active { background:var(--blue-soft); outline:2px solid var(--blue-soft); }
+  #popover { position:fixed; display:none; z-index:20; width:min(340px,calc(100vw - 24px)); max-height:min(48vh,340px); overflow:auto; padding:14px 16px; border:1px solid var(--line); border-radius:13px; background:var(--surface); color:var(--text); box-shadow:0 8px 28px #0f172a30; }
+  #popover.open { display:block; }
+  #pop-close { position:absolute; top:5px; right:10px; border:0; background:transparent; color:var(--muted); font-size:1.55rem; cursor:pointer; }
+  #pop-title { padding-right:30px; font-size:1.08rem; font-weight:750; }
+  #pop-meta { margin:4px 0 10px; color:var(--muted); font-size:.9rem; }
+  #gesture-hint { margin-top:10px; padding:9px 11px; border-radius:8px; background:#f1f5f9; color:#334155; font-size:.9rem; text-align:center; }
+  #gesture-hint.down { background:#dcfce7; color:#166534; }
+  #gesture-hint.up { background:#fee2e2; color:#991b1b; }
+  #gesture-hint.right { background:#dbeafe; color:#1e40af; }
+  #unmatched { margin:18px 0; color:var(--muted); }
+  summary { cursor:pointer; }
+  #other-list { touch-action:none; }
+  .other-word { margin:6px 6px 0 0; border:1px solid var(--line); border-radius:7px; padding:6px 9px; background:transparent; color:var(--text); cursor:pointer; touch-action:none; -webkit-user-select:none; user-select:none; -webkit-touch-callout:none; }
+  .other-word.selected { color:var(--green); border-color:var(--green); }
+  @media(prefers-color-scheme:dark) {
+    :root { --surface:#172033; --text:#e5e7eb; --muted:#a7b2c2; --line:#334155; --blue:#93c5fd; --blue-soft:#1e3a8a; --green:#4ade80; --current:#713f12; }
+    #player { box-shadow:none; }
   }
 </style>
 </head>
 <body>
-  <div id="transcript"></div>
-  <section id="card-panel" aria-live="polite">
-    <div id="card-title"></div>
-    <div id="card-meta"></div>
-    <button id="toggle-card" class="action" type="button"></button>
+  <main id="scroll-panel">
+  <section id="player">
+    <div id="player-heading">
+      <div><span id="episode-title"></span><span id="language"></span></div>
+      <label id="follow-label"><input id="follow" type="checkbox"> Follow</label>
+    </div>
+    <audio id="audio" controls preload="metadata"></audio>
   </section>
-  <details id="other-cards" style="display:none">
-    <summary>Cards not matched to an exact transcript form</summary>
-    <div id="other-list"></div>
-  </details>
-  <div id="save-row">
-    <button id="save-selection" class="action secondary" type="button">Save selected cards</button>
-    <span id="save-status"></span>
-  </div>
+  <div id="heading"><h2>Transcript</h2><span id="time"></span></div>
+  <p id="hint">Swipe the transcript with one finger to scroll. Hold a word still for its meaning; then drag down to add its lemma, right to use the spoken form, or up to remove it.</p>
+  <div id="transcript" lang=""></div>
+  <details id="unmatched" hidden><summary>Cards whose forms are not matched in the transcript</summary><div id="other-list"></div></details>
+  </main>
+  <aside id="popover" aria-live="polite">
+    <button id="pop-close" type="button" aria-label="Close word details">×</button>
+    <div id="pop-title"></div>
+    <div id="pop-meta"></div>
+    <div id="gesture-hint">↓ Drag down to add · ↑ drag up to remove</div>
+  </aside>
 <script>
 (() => {
-  const post = (type, extra = {}) => parent.postMessage({isStreamlitMessage: true, type, ...extra}, "*");
-  const transcript = document.getElementById("transcript");
-  const panel = document.getElementById("card-panel");
-  const title = document.getElementById("card-title");
-  const meta = document.getElementById("card-meta");
-  const toggle = document.getElementById("toggle-card");
-  const save = document.getElementById("save-selection");
-  const status = document.getElementById("save-status");
-  const otherDetails = document.getElementById("other-cards");
-  const otherList = document.getElementById("other-list");
-  let cards = new Map();
-  let selected = new Set();
-  let active = null;
+  const post = (type, extra={}) => parent.postMessage({isStreamlitMessage:true,type,...extra}, "*");
+  const $ = id => document.getElementById(id);
+  const audio = $("audio"), transcript = $("transcript"), popover = $("popover");
+  const title = $("pop-title"), meta = $("pop-meta"), gestureHint = $("gesture-hint");
+  const selectedSet = new Set();
+  let cardsByName = new Map(), currentArgs = null, activeFilename = null, activeAnchor = null;
+  let activeSegmentIndex = -1, longPressTimer = null, longPressTarget = null;
+  let gesture = null, suppressClickTarget = null, episodeKey = null;
+  const selectedTokenFrontSet = new Set();
+  let suppressClicksUntil=0, momentumFrame=null;
+  const HOLD_MS=500, MOVE_CANCEL_PX=12, SWIPE_ACTION_PX=48;
 
   const escapeHtml = value => String(value).replace(/[&<>"']/g, ch => ({"&":"&amp;","<":"&lt;",">":"&gt;","\"":"&quot;","'":"&#39;"}[ch]));
   const escapeRegex = value => value.replace(/[.*+?^${}()|[\]\\]/g, "\\$&");
-  const isWordChar = value => Boolean(value) && /[\p{L}\p{N}_]/u.test(value);
-  const norm = value => String(value).toLowerCase();
+  const norm = value => String(value || "").toLowerCase();
+  const wordChar = value => Boolean(value) && /[\p{L}\p{N}_]/u.test(value);
+  const cjk = value => /[\u3400-\u9fff]/u.test(value);
+  const timeString = value => { const n=Math.max(0,Math.floor(Number(value)||0)); return `${String(Math.floor(n/60)).padStart(2,"0")}:${String(n%60).padStart(2,"0")}`; };
 
-  function spansFor(text, segmentCards, linked) {
-    const bySurface = new Map();
-    segmentCards.forEach(card => {
-      const form = norm(card.surface || card.word);
-      if (!form) return;
-      if (!bySurface.has(form)) bySurface.set(form, []);
-      bySurface.get(form).push(card);
-    });
-    const forms = [...bySurface.keys()].sort((a, b) => b.length - a.length);
-    if (!forms.length) return escapeHtml(text);
-    const regex = new RegExp(forms.map(escapeRegex).join("|"), "giu");
-    let html = "", cursor = 0;
-    const occurrences = new Map();
-    for (const match of text.matchAll(regex)) {
-      const raw = match[0], form = norm(raw), start = match.index, end = start + raw.length;
-      const cjk = /[\u3400-\u9fff]/u.test(form);
-      if (!cjk && (isWordChar(text[start - 1] || "") || isWordChar(text[end] || ""))) continue;
-      html += escapeHtml(text.slice(cursor, start));
-      const candidates = bySurface.get(form);
-      const offset = occurrences.get(form) || 0;
-      const card = candidates[Math.min(offset, candidates.length - 1)];
-      occurrences.set(form, offset + 1);
-      linked.add(card.filename);
-      html += `<button type="button" class="word${selected.has(card.filename) ? " selected" : ""}" data-card="${escapeHtml(card.filename)}" aria-label="${escapeHtml(raw)}: ${escapeHtml(card.meaning)}">${escapeHtml(raw)}</button>`;
-      cursor = end;
-    }
-    return html + escapeHtml(text.slice(cursor));
-  }
-
-  function updateWordStyles() {
+  function updateWordClasses() {
     transcript.querySelectorAll(".word").forEach(button => {
-      const filename = button.dataset.card;
-      button.classList.toggle("selected", selected.has(filename));
-      button.classList.toggle("active", active === filename);
+      button.classList.toggle("selected", selectedSet.has(button.dataset.card));
+      button.classList.toggle("active", activeFilename === button.dataset.card);
     });
-    otherList.querySelectorAll(".other-card").forEach(button => {
-      button.classList.toggle("selected", selected.has(button.dataset.card));
-    });
+    document.querySelectorAll(".other-word").forEach(button => button.classList.toggle("selected", selectedSet.has(button.dataset.card)));
   }
 
-  function showCard(filename, sourceButton = null) {
-    const card = cards.get(filename);
-    if (!card) return;
-    active = filename;
-    title.textContent = `${card.surface || card.word} · ${card.meaning}`;
-    meta.textContent = `${card.word} (lemma) · ${card.pos}${card.gender ? ` · ${card.gender}` : ""}`;
-    toggle.textContent = selected.has(filename) ? "Remove from selected" : "Add to selected";
-    panel.classList.add("visible");
-    if (sourceButton) sourceButton.insertAdjacentElement("afterend", panel);
-    else if (!panel.isConnected) transcript.insertAdjacentElement("afterend", panel);
-    updateWordStyles();
-    post("streamlit:setFrameHeight", {height: document.documentElement.scrollHeight});
+  function placePopover(anchor=activeAnchor) {
+    if (!anchor || !anchor.isConnected || !popover.classList.contains("open")) return;
+    const margin=12, rect=anchor.getBoundingClientRect();
+    const width=Math.min(340,window.innerWidth-margin*2);
+    popover.style.width=`${width}px`;
+    popover.style.left=`${Math.max(margin,Math.min(rect.left,window.innerWidth-width-margin))}px`;
+    const height=popover.offsetHeight;
+    const top=rect.top-height-8;
+    popover.style.top=`${Math.max(margin,Math.min(top,window.innerHeight-height-margin))}px`;
+  }
+
+  function updatePopover() {
+    const card=cardsByName.get(activeFilename);
+    if (!card) { popover.classList.remove("open"); return; }
+    title.textContent=`${card.surface||card.word} — ${card.meaning}`;
+    meta.textContent=card.surface && card.surface!==card.word ? `${card.word} (lemma) · ${card.pos}${card.gender?` · ${card.gender}`:""}` : `${card.pos}${card.gender?` · ${card.gender}`:""}`;
+    if(selectedTokenFrontSet.has(card.filename)) gestureHint.textContent="Selected with spoken form · ↓ switch to lemma · → keep spoken form · ↑ remove";
+    else if(selectedSet.has(card.filename)) gestureHint.textContent="Selected with lemma · → use spoken form · ↑ remove";
+    else gestureHint.textContent="↓ add lemma · → add spoken form · ↑ remove";
+    gestureHint.classList.remove("down","up","right");
+    popover.classList.add("open");
+    placePopover();
+    updateWordClasses();
+  }
+
+  function showCard(filename, anchor) {
+    if (!cardsByName.has(filename)) return;
+    activeFilename=filename;
+    activeAnchor=anchor;
+    updatePopover();
+  }
+
+  function scrollComponentBy(deltaY) {
+    $("scroll-panel").scrollTop+=deltaY;
+  }
+
+  function startScrollMomentum(velocity) {
+    if(momentumFrame!==null) cancelAnimationFrame(momentumFrame);
+    let speed=Math.max(-1.8,Math.min(1.8,velocity));
+    let lastTime=performance.now();
+    const step=now=>{
+      const elapsed=Math.min(32,now-lastTime);
+      lastTime=now;
+      const panel=$("scroll-panel"), before=panel.scrollTop;
+      scrollComponentBy(speed*elapsed);
+      if(panel.scrollTop===before){ momentumFrame=null; return; }
+      speed*=Math.pow(0.95,elapsed/16.67);
+      if(Math.abs(speed)<0.025){ momentumFrame=null; return; }
+      momentumFrame=requestAnimationFrame(step);
+    };
+    if(Math.abs(speed)>=0.025) momentumFrame=requestAnimationFrame(step);
+    else momentumFrame=null;
+  }
+
+  function resizePanel() {
+    let viewportHeight=window.innerHeight;
+    try { viewportHeight=window.parent.innerHeight||viewportHeight; } catch {}
+    const height=Math.max(360,Math.min(820,viewportHeight*0.9));
+    $("scroll-panel").style.height=`${height}px`;
+    post("streamlit:setFrameHeight",{height:Math.ceil(height+24)});
+  }
+
+  function textMarkup(text, sentenceCards, linked) {
+    const bySurface=new Map();
+    for (const card of sentenceCards||[]) {
+      const surface=norm(card.surface||card.word);
+      if (!surface) continue;
+      if (!bySurface.has(surface)) bySurface.set(surface,[]);
+      bySurface.get(surface).push(card);
+    }
+    const forms=[...bySurface.keys()].sort((a,b)=>b.length-a.length);
+    if (!forms.length) return escapeHtml(text);
+    const matcher=new RegExp(forms.map(escapeRegex).join("|"),"giu");
+    const occurrence=new Map();
+    let html="",cursor=0;
+    for (const match of text.matchAll(matcher)) {
+      const raw=match[0], form=norm(raw), start=match.index, end=start+raw.length;
+      if (!cjk(form) && (wordChar(text[start-1]||"")||wordChar(text[end]||""))) continue;
+      html+=escapeHtml(text.slice(cursor,start));
+      const choices=bySurface.get(form), n=occurrence.get(form)||0;
+      const card=choices[Math.min(n,choices.length-1)];
+      occurrence.set(form,n+1);
+      linked.add(card.filename);
+      html+=`<button type="button" class="word${selectedSet.has(card.filename)?" selected":""}" data-card="${escapeHtml(card.filename)}" aria-label="${escapeHtml(raw)}">${escapeHtml(raw)}</button>`;
+      cursor=end;
+    }
+    return html+escapeHtml(text.slice(cursor));
+  }
+
+  function updateActiveSentence() {
+    if (!currentArgs) return;
+    const t=audio.currentTime||0, segments=currentArgs.segments||[];
+    let low=0, high=segments.length-1, found=-1;
+    while (low<=high) {
+      const mid=(low+high)>>1, seg=segments[mid];
+      if (t<Number(seg.start||0)) high=mid-1;
+      else if (t>Number(seg.end||0)) low=mid+1;
+      else { found=mid; break; }
+    }
+    if (found===activeSegmentIndex) return;
+    transcript.querySelectorAll(".sentence.current").forEach(node=>node.classList.remove("current"));
+    activeSegmentIndex=found;
+    if (found>=0) {
+      const el=transcript.querySelector(`[data-index="${found}"]`), seg=segments[found];
+      el?.classList.add("current");
+      $("time").textContent=`${timeString(seg.start)}–${timeString(seg.end)}`;
+      if ($("follow").checked) el?.scrollIntoView({behavior:"smooth",block:"center"});
+    } else $("time").textContent="";
+  }
+
+  function renderTranscript(args) {
+    transcript.replaceChildren();
+    transcript.lang=args.language||"";
+    const linked=new Set(), segments=args.segments||[];
+    segments.forEach((segment,index)=>{
+      const span=document.createElement("span");
+      span.className="sentence";
+      span.dataset.index=String(index);
+      span.dataset.start=String(segment.start||0);
+      span.dataset.end=String(segment.end||0);
+      span.title=`Tap to seek to ${timeString(segment.start)}`;
+      span.innerHTML=textMarkup(String(segment.text||""),segment.cards||[],linked);
+      transcript.append(span);
+      if(index<segments.length-1) transcript.append(document.createTextNode(args.language==="zh"?"":" "));
+    });
+    const unmatched=(args.cards||[]).filter(card=>!linked.has(card.filename));
+    $("unmatched").hidden=unmatched.length===0;
+    const other=$("other-list"); other.replaceChildren();
+    unmatched.forEach(card=>{
+      const button=document.createElement("button"); button.type="button";
+      button.className=`other-word${selectedSet.has(card.filename)?" selected":""}`;
+      button.dataset.card=card.filename;
+      button.textContent=`${card.surface||card.word} — ${card.meaning}`;
+      other.append(button);
+    });
+    activeSegmentIndex=-1;
+    updateWordClasses();
+    updateActiveSentence();
+    resizePanel();
+  }
+
+  function emitSelection() {
+    const nonce=`${Date.now()}-${Math.random().toString(36).slice(2)}`;
+    post("streamlit:setComponentValue",{value:{action:"selection",selected:[...selectedSet],selected_token_front:[...selectedTokenFrontSet],nonce},dataType:"json"});
   }
 
   function render(args) {
-    const previousActive = active;
-    cards = new Map((args.cards || []).map(card => [card.filename, card]));
-    selected = new Set(args.selected || []);
-    active = cards.has(previousActive) ? previousActive : null;
-    const linked = new Set();
-    const paragraphs = (args.segments || []).map(segment => {
-      const segmentCards = segment.cards || [];
-      return spansFor(String(segment.text || ""), segmentCards, linked);
-    });
-    transcript.innerHTML = paragraphs.join(args.language === "zh" ? "" : " ");
-    const unlinked = (args.cards || []).filter(card => !linked.has(card.filename));
-    otherDetails.style.display = unlinked.length ? "block" : "none";
-    otherList.innerHTML = unlinked.map(card =>
-      `<button type="button" class="other-card${selected.has(card.filename) ? " selected" : ""}" data-card="${escapeHtml(card.filename)}">${escapeHtml(card.surface || card.word)} — ${escapeHtml(card.meaning)}</button>`
-    ).join("");
-    if (active && cards.has(active)) showCard(active);
-    else panel.classList.remove("visible");
-    status.textContent = `${selected.size} card${selected.size === 1 ? "" : "s"} selected`;
-    post("streamlit:setFrameHeight", {height: document.documentElement.scrollHeight});
+    const nextKey=args.episode_key||"";
+    const changed=episodeKey!==nextKey;
+    currentArgs=args;
+    cardsByName=new Map((args.cards||[]).map(card=>[card.filename,card]));
+    selectedSet.clear(); (args.selected||[]).forEach(name=>selectedSet.add(name));
+    selectedTokenFrontSet.clear(); (args.selected_token_front||[]).forEach(name=>selectedTokenFrontSet.add(name));
+    $("episode-title").textContent=args.episode_title||"Podcast";
+    $("language").textContent=(args.language||"").toUpperCase();
+    if (changed) {
+      episodeKey=nextKey;
+      activeFilename=null; activeAnchor=null; popover.classList.remove("open");
+      $("scroll-panel").scrollTop=0;
+      renderTranscript(args);
+      const oldKey=`podcast-audio:${nextKey}`;
+      const saved=JSON.parse(sessionStorage.getItem(oldKey)||"null");
+      const previousSrc=audio.dataset.src||"";
+      if (previousSrc!==args.audio_url) {
+        audio.dataset.src=args.audio_url;
+        audio.src=args.audio_url;
+        audio.load();
+        audio.addEventListener("loadedmetadata",function restore(){
+          audio.removeEventListener("loadedmetadata",restore);
+          if(saved && Number.isFinite(saved.time)) audio.currentTime=Math.min(saved.time,audio.duration||saved.time);
+          if(saved && saved.playing) audio.play().catch(()=>{});
+        });
+      }
+    } else {
+      // A component value update reruns Python. Keep the existing audio element and
+      // transcript DOM so selection changes do not restart playback or lose scroll.
+      updateWordClasses();
+      if(activeFilename) updatePopover();
+    }
+    updateActiveSentence();
   }
 
-  document.addEventListener("click", event => {
-    const wordButton = event.target.closest(".word, .other-card");
-    if (wordButton) {
-      showCard(wordButton.dataset.card, wordButton);
-      return;
-    }
-    if (event.target === toggle && active) {
-      if (selected.has(active)) selected.delete(active);
-      else selected.add(active);
-      toggle.textContent = selected.has(active) ? "Remove from selected" : "Add to selected";
-      status.textContent = `${selected.size} card${selected.size === 1 ? "" : "s"} selected (unsaved)`;
-      updateWordStyles();
-      return;
-    }
-    if (event.target === save) {
-      const nonce = `${Date.now()}-${Math.random().toString(36).slice(2)}`;
-      status.textContent = "Saving selection…";
-      post("streamlit:setComponentValue", {value: {action: "save", selected: [...selected], nonce}, dataType: "json"});
-    }
+  transcript.addEventListener("click",event=>{
+    if(Date.now()<suppressClicksUntil){ event.preventDefault(); event.stopPropagation(); return; }
+    const word=event.target.closest(".word");
+    if(word && (suppressClickTarget===word || longPressTarget===word)){ suppressClickTarget=null; longPressTarget=null; event.preventDefault(); event.stopPropagation(); return; }
+    const sentence=event.target.closest(".sentence");
+    if(!sentence) return;
+    const wasPlaying=!audio.paused;
+    audio.currentTime=Number(sentence.dataset.start||0);
+    updateActiveSentence();
+    if(wasPlaying) audio.play().catch(()=>{});
+  });
+  $("other-list").addEventListener("click",event=>{
+    if(Date.now()<suppressClicksUntil){ event.preventDefault(); event.stopPropagation(); return; }
+    const button=event.target.closest(".other-word");
+    if(button && (suppressClickTarget===button || longPressTarget===button)){ suppressClickTarget=null; longPressTarget=null; event.preventDefault(); event.stopPropagation(); }
   });
 
-  window.addEventListener("message", event => {
-    if (event.data && event.data.type === "streamlit:render") render(event.data.args || {});
+  const beginHold=event=>{
+    if(event.target.closest("#player")) return;
+    if(event.button!==undefined && event.button!==0) return;
+    if(momentumFrame!==null){ cancelAnimationFrame(momentumFrame); momentumFrame=null; }
+    clearTimeout(longPressTimer); longPressTarget=null; gesture=null;
+    const word=event.target.closest(".word,.other-word");
+    gesture={target:word,pointerId:event.pointerId,startX:event.clientX,startY:event.clientY,lastY:event.clientY,lastTime:performance.now(),velocity:0,activated:false,mode:word?"pending":"scroll",moved:false,preview:""};
+    try { event.target.setPointerCapture(event.pointerId); } catch {}
+    if(!word) return;
+    longPressTimer=setTimeout(()=>{
+      if(!gesture || gesture.target!==word) return;
+      gesture.activated=true;
+      longPressTarget=word;
+      showCard(word.dataset.card,word);
+      if(navigator.vibrate) navigator.vibrate(12);
+    },HOLD_MS);
+  };
+  const moveHold=event=>{
+    if(!gesture || (gesture.pointerId!==undefined && event.pointerId!==gesture.pointerId)) return;
+    const dy=event.clientY-gesture.startY, dx=event.clientX-gesture.startX;
+    if(gesture.mode==="scroll") {
+      const step=gesture.lastY-event.clientY;
+      if(Math.abs(step)>0) {
+        scrollComponentBy(step);
+        gesture.moved=true;
+        event.preventDefault();
+      }
+      const now=performance.now(), elapsed=Math.max(1,now-gesture.lastTime);
+      gesture.velocity=gesture.velocity*0.55+(step/elapsed)*0.45;
+      gesture.lastTime=now;
+      gesture.lastY=event.clientY;
+      return;
+    }
+    if(!gesture.activated) {
+      if(Math.hypot(dx,dy)>MOVE_CANCEL_PX){
+        clearTimeout(longPressTimer);
+        gesture.mode="scroll";
+        gesture.moved=true;
+        const step=gesture.lastY-event.clientY;
+        if(Math.abs(step)>0) scrollComponentBy(step);
+        const now=performance.now(), elapsed=Math.max(1,now-gesture.lastTime);
+        gesture.velocity=gesture.velocity*0.55+(step/elapsed)*0.45;
+        gesture.lastTime=now;
+        gesture.lastY=event.clientY;
+        suppressClicksUntil=Date.now()+700;
+        event.preventDefault();
+      }
+      return;
+    }
+    event.preventDefault();
+    const direction=dy>=SWIPE_ACTION_PX && Math.abs(dy)>Math.abs(dx)?"down":
+      dy<=-SWIPE_ACTION_PX && Math.abs(dy)>Math.abs(dx)?"up":
+      dx>=SWIPE_ACTION_PX && Math.abs(dx)>Math.abs(dy)?"right":"";
+    gesture.preview=direction;
+    gestureHint.classList.toggle("down",direction==="down");
+    gestureHint.classList.toggle("up",direction==="up");
+    gestureHint.classList.toggle("right",direction==="right");
+    if(direction==="down") gestureHint.textContent="Release to add lemma";
+    else if(direction==="up") gestureHint.textContent="Release to remove from selected";
+    else if(direction==="right") gestureHint.textContent="Release to add spoken form";
+    else gestureHint.textContent="↓ add lemma · → add spoken form · ↑ remove";
+  };
+  const endHold=event=>{
+    if(!gesture || (gesture.pointerId!==undefined && event.pointerId!==gesture.pointerId)) { clearTimeout(longPressTimer); return; }
+    clearTimeout(longPressTimer);
+    const finished=gesture;
+    gesture=null;
+    if(finished.mode==="scroll") {
+      if(finished.moved) {
+        suppressClicksUntil=Date.now()+700;
+        startScrollMomentum(finished.velocity);
+      }
+      return;
+    }
+    if(!finished.activated) return;
+    suppressClickTarget=finished.target;
+    let changed=false;
+    if(event.type==="pointerup" && finished.preview==="down") {
+      selectedSet.add(finished.target.dataset.card);
+      selectedTokenFrontSet.delete(finished.target.dataset.card);
+      changed=true;
+    } else if(event.type==="pointerup" && finished.preview==="right") {
+      selectedSet.add(finished.target.dataset.card);
+      selectedTokenFrontSet.add(finished.target.dataset.card);
+      changed=true;
+    } else if(event.type==="pointerup" && finished.preview==="up") {
+      selectedSet.delete(finished.target.dataset.card);
+      selectedTokenFrontSet.delete(finished.target.dataset.card);
+      changed=true;
+    }
+    activeFilename=null;
+    activeAnchor=null;
+    popover.classList.remove("open");
+    gestureHint.classList.remove("down","up","right");
+    updateWordClasses();
+    if(changed) emitSelection();
+  };
+  const scrollPanel=$("scroll-panel");
+  scrollPanel.addEventListener("pointerdown",beginHold);
+  scrollPanel.addEventListener("pointermove",moveHold);
+  scrollPanel.addEventListener("pointerup",endHold);
+  scrollPanel.addEventListener("pointercancel",endHold);
+  scrollPanel.addEventListener("contextmenu",event=>{ if(event.target.closest(".sentence,.other-word")) event.preventDefault(); });
+  $("pop-close").addEventListener("click",()=>{ activeFilename=null; activeAnchor=null; popover.classList.remove("open"); updateWordClasses(); });
+  window.addEventListener("resize",()=>{ resizePanel(); placePopover(); });
+  try { window.parent.addEventListener("resize",()=>{ resizePanel(); placePopover(); }); } catch {}
+  window.addEventListener("scroll",()=>placePopover(),true);
+  audio.addEventListener("timeupdate",()=>{
+    if(episodeKey) sessionStorage.setItem(`podcast-audio:${episodeKey}`,JSON.stringify({time:audio.currentTime,playing:!audio.paused}));
+    updateActiveSentence();
   });
-  post("streamlit:componentReady", {apiVersion: 1});
-  post("streamlit:setFrameHeight", {height: document.documentElement.scrollHeight});
+  audio.addEventListener("play",()=>{
+    if(episodeKey) sessionStorage.setItem(`podcast-audio:${episodeKey}`,JSON.stringify({time:audio.currentTime,playing:true}));
+  });
+  audio.addEventListener("pause",()=>{
+    if(episodeKey) sessionStorage.setItem(`podcast-audio:${episodeKey}`,JSON.stringify({time:audio.currentTime,playing:false}));
+  });
+  audio.addEventListener("seeked",updateActiveSentence);
+  audio.addEventListener("loadedmetadata",updateActiveSentence);
+  $("follow").addEventListener("change",()=>{ if($("follow").checked) updateActiveSentence(); });
+
+  window.addEventListener("message",event=>{
+    if(event.data && event.data.type==="streamlit:render") render(event.data.args||{});
+  });
+  post("streamlit:componentReady",{apiVersion:1});
+  resizePanel();
 })();
 </script>
 </body>
