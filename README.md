@@ -1,25 +1,44 @@
-# Local Streamlit Podcast Anki App
+# Podcast Anki app (Streamlit)
 
-This version runs locally with Streamlit. The transcript/player is a custom browser component: tapping sentence text seeks the episode, and pressing and holding a word opens its meaning popover. Releasing closes the popover. One-finger movement scrolls the transcript with a longer, more pronounced glide unless a word has been held still long enough to activate its popover; then drag down and release to add the lemma, drag right and release to add the spoken token as the Anki card's first field, or drag up and release to remove the card. The audio player stays pinned at the top of the larger scrollable transcript panel.
+This directory is the complete Streamlit app, laid out for deployment from the root of a GitHub repository. It includes a synchronized episode audio player and transcript, long-press word meanings, gestures for selecting or removing cards, clearing selected cards, and creating/downloading an Anki `.apkg` file.
 
-## Files and data
+## Repository layout
 
-Extract this folder into your project. Put your processed data either in `streamlit_local_version/pods/` or set `PODS_DIR` to the location of your existing `pods` directory. The expected podcast layout remains:
+Keep these paths at the repository root:
+
+```text
+.streamlit/config.toml
+app.py
+requirements.txt
+static/
+transcript_component/index.html
+pods/
+```
+
+The Streamlit config enables static file serving. The app copies the chosen podcast audio from `pods/` into `static/episode_media/` and the browser plays it from that HTTP-served cache. The cache is generated at runtime and ignored by Git.
+
+## Podcast files
+
+Put processed podcast folders under `pods/`, preserving the existing hierarchy. For example:
 
 ```text
 pods/
   fr/
     podcast-folder/
       episode.mp3
+      episode.txt
+      episode.json
       segs/segments.json
       segs/*.mp3
       cards/*.txt
       cards/selected/
 ```
 
-Run `downloader.py`, `transcripter.py`, and `card_builder.py` on your computer as before. The app reads both older ten-field card files and newer eleven-field files containing the spoken surface form.
+Run `downloader.py`, `transcripter.py`, and `card_builder.py` before using the app. It accepts both older ten-field card files and newer eleven-field files containing the spoken surface form. The app creates `cards/selected/` as needed and writes the generated `.apkg` to a temporary file for download.
 
-## Install and run
+For data stored somewhere other than `pods/`, set `PODS_DIR` to its absolute path in the app environment.
+
+## Run locally
 
 From this directory:
 
@@ -30,30 +49,22 @@ python -m pip install -r requirements.txt
 streamlit run app.py
 ```
 
-Then open <http://localhost:8501> on your computer. The requirements pin PyArrow below version 26, avoiding the NumPy 1.x import conflict.
+Open <http://localhost:8501>. To use a phone or tablet on the same Wi-Fi, run `streamlit run app.py --server.address 0.0.0.0` and open `http://<computer-IP>:8501` on that device.
 
-To use it from another device on the same Wi-Fi, start Streamlit with:
+## Deploy on Streamlit Community Cloud
 
-```bash
-streamlit run app.py --server.address 0.0.0.0
-```
+1. Copy these files and folders into the root of your GitHub repository. Do not put the app inside an extra `streamlit_community_cloud/` subfolder.
+2. Commit and push the repository, including `.streamlit/config.toml`, `static/`, and the required `pods/` data.
+3. In Community Cloud, create or update the app and set the app file to `app.py` at the repository root.
+4. Community Cloud installs dependencies from `requirements.txt`.
 
-Open `http://<computer-IP>:8501` on your phone or tablet. Keep access on a trusted network or private VPN; the app has no login screen.
+The audio must be present in the deployed repository under `pods/` for the app to copy and serve it. Ensure the repository includes the matching episode audio, transcript timestamp JSON, segment manifest, and card text files. GitHub does not automatically make a repository directory available to the browser as a media URL; the app's static cache provides that URL. Keep in mind that large media files may exceed GitHub or Community Cloud limits; in that case, host the audio on a media/object-storage service that supports byte-range requests and point the app to that URL in a later configuration change.
 
-If your `pods` folder is elsewhere, set its path before starting:
+## Interaction
 
-```bash
-PODS_DIR="/absolute/path/to/pods" streamlit run app.py
-```
-
-The app serves the current episode from the local `static/episode_media` cache so the browser component can seek the audio while keeping it synchronized with transcript sentence timestamps. It replaces that cached copy when you switch episodes.
-
-## Included features
-
-- One full-episode audio player with timestamp-based sentence highlighting and optional follow scrolling.
-- Click sentence text to seek to its start; ordinary word clicks seek to the containing sentence.
-- Long-press a marked word for its translation; drag down and release to add its lemma, drag right and release to use the spoken token as the Anki card's first field, or drag up and release to remove it. The popover closes on release. Swipe with one finger to scroll the larger transcript panel, which glides after release; the audio player remains pinned at the top. Available words are plain text; selected words appear green.
-- Clear all selected cards for the current podcast.
-- Create and download an `.apkg` file using the existing Anki fields and sentence audio clips.
-
-The current card pipeline skips Chinese, and deck names are configured for French, German, and Italian.
+- Tap a sentence to seek the episode audio to its timestamp.
+- Long-press a selectable word to open its meaning; release closes the popover.
+- After the hold opens the popover, drag down and release to add the lemma, drag right and release to add the spoken token as the card word, or drag up and release to remove it.
+- Scroll the transcript with one finger. The audio player remains pinned above the transcript.
+- Use the clear-selected control to remove all selected cards for the current podcast.
+- Generate and download the `.apkg` from the app.
