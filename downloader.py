@@ -14,10 +14,11 @@ from tqdm import tqdm
 
 os.environ.setdefault("SSL_CERT_FILE", certifi.where())
 
-shutil.rmtree("pods", ignore_errors=True)
+# shutil.rmtree("pods", ignore_errors=True)
 
 
 def get_audio(iso_639_code_fn, pod_fn, first_word_fn, url_fn):
+    print(f'Getting pod for {pod_fn}...')
     result = fp.parse(url_fn)
     if not result.entries:
         raise ValueError(f"No entries in RSS for {url_fn}")
@@ -32,22 +33,27 @@ def get_audio(iso_639_code_fn, pod_fn, first_word_fn, url_fn):
     else:
         date = "unknown"
     output_dir = Path("pods") / iso_639_code_fn / first_word_fn
-    output_dir.mkdir(parents=True, exist_ok=True)
-    output_path = output_dir / f"{date}_{pod_fn}{extension}"
-    temp_path = output_path.with_suffix(".part")
-    try:
-        with rq.get(url, stream=True, timeout=(10, 60)) as response:
-            response.raise_for_status()
+    latest_date = datetime.strptime([f.stem for f in output_dir.glob("*.mp3")][0].split("_")[0], "%Y%m%d")
+    if datetime.strptime(date, "%Y%m%d") > latest_date:
+        shutil.rmtree(output_dir)
+        output_dir.mkdir(parents=True, exist_ok=True)
+        output_path = output_dir / f"{date}_{pod_fn}{extension}"
+        temp_path = output_path.with_suffix(".part")
+        try:
+            with rq.get(url, stream=True, timeout=(10, 60)) as response:
+                response.raise_for_status()
 
-            with temp_path.open("wb") as f:
-                for chunk in response.iter_content(chunk_size=65536):
-                    if chunk:
-                        f.write(chunk)
+                with temp_path.open("wb") as f:
+                    for chunk in response.iter_content(chunk_size=65536):
+                        if chunk:
+                            f.write(chunk)
 
-        temp_path.replace(output_path)
+            temp_path.replace(output_path)
 
-    finally:
-        temp_path.unlink(missing_ok=True)
+        finally:
+            temp_path.unlink(missing_ok=True)
+    else:
+        print(f"No new episodes for {pod_fn}. Skipping...")
 
 
 with open("pods.json", "r", encoding="utf-8") as file:
@@ -56,7 +62,7 @@ with open("pods.json", "r", encoding="utf-8") as file:
 for lang in langs_and_pods.keys():
     iso_639_code = langs_and_pods[lang]["code"]
     pods = langs_and_pods[lang]["podcasts"]
-    for pod, url in tqdm(pods.items(), desc=f"Downloading {lang} pods..."):
+    for pod, url in pods.items():
         first_word = pinyin.get(pod, format="strip", delimiter="")
         first_word = re.split(r"[\s，。！？、：；]+", first_word)[0].lower()
         try:
