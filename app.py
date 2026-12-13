@@ -1,6 +1,5 @@
 from __future__ import annotations
 
-import hashlib
 import html
 import json
 import os
@@ -16,8 +15,6 @@ import streamlit.components.v1 as components
 
 APP_DIR = Path(__file__).resolve().parent
 PODS_ROOT = Path(os.environ.get("PODS_DIR", "pods")).expanduser().resolve()
-STATIC_DIR = APP_DIR / "static"
-MEDIA_DIR = STATIC_DIR / "episode_media"
 AUDIO_SUFFIXES = {".mp3", ".m4a", ".wav", ".flac", ".ogg"}
 LANG_DECKS = {
     "fr": "[FR] French::[FR] French vocabulary",
@@ -164,25 +161,6 @@ def write_selected(
     return requested
 
 
-def prepare_audio_asset(audio_path: Path) -> str:
-    STATIC_DIR.mkdir(parents=True, exist_ok=True)
-    MEDIA_DIR.mkdir(parents=True, exist_ok=True)
-    stat = audio_path.stat()
-    identity = hashlib.sha256(
-        f"{audio_path.resolve()}:{stat.st_size}:{stat.st_mtime_ns}".encode("utf-8")
-    ).hexdigest()[:16]
-    filename = f"episode_{identity}{audio_path.suffix.lower()}"
-    target = MEDIA_DIR / filename
-    if not target.is_file():
-        shutil.copy2(audio_path, target)
-    # This app is intended for one local listener; keeping only the current asset
-    # avoids duplicating every episode into the static directory over time.
-    for stale in MEDIA_DIR.glob("episode_*.*"):
-        if stale != target and stale.is_file():
-            stale.unlink(missing_ok=True)
-    return f"/app/static/episode_media/{filename}"
-
-
 def package_bytes(podcast_dir: Path, language: str) -> bytes:
     if language not in LANG_DECKS:
         raise ValueError(f"Anki export is not configured for language code {language!r}.")
@@ -282,7 +260,11 @@ source_audio = find_audio(podcast_dir)
 if source_audio is None:
     st.error("No episode audio file found directly inside this podcast folder.")
     st.stop()
-audio_url = prepare_audio_asset(source_audio)
+audio_formats = {
+    ".mp3": "audio/mp3", ".m4a": "audio/mp4", ".wav": "audio/wav",
+    ".flac": "audio/flac", ".ogg": "audio/ogg",
+}
+st.audio(source_audio, format=audio_formats[source_audio.suffix.lower()])
 
 cards_by_audio: dict[str, list[dict[str, str]]] = {}
 for record in records:
@@ -308,9 +290,7 @@ for item in manifest:
 actions_placeholder = st.empty()
 component_value = transcript_component(
     episode_key=f"{language}:{podcast_dir.name}",
-    episode_title=podcast_dir.name,
     language=language,
-    audio_url=audio_url,
     segments=segments_payload,
     cards=[
         {"filename": record["filename"], "word": record["word"],

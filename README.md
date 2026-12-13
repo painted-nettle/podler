@@ -1,21 +1,19 @@
 # Podcast Anki app (Streamlit)
 
-This directory is the complete Streamlit app, laid out for deployment from the root of a GitHub repository. It includes a synchronized episode audio player and transcript, long-press word meanings, gestures for selecting or removing cards, clearing selected cards, and creating/downloading an Anki `.apkg` file.
+This directory is the complete Streamlit app, laid out for deployment from the root of a GitHub repository. It includes one native Streamlit episode audio player, a timestamp-synchronized transcript, long-press word meanings, gestures for selecting or removing cards, clearing selected cards, and creating/downloading an Anki `.apkg` file.
 
 ## Repository layout
 
 Keep these paths at the repository root:
 
 ```text
-.streamlit/config.toml
 app.py
 requirements.txt
-static/
 transcript_component/index.html
 pods/
 ```
 
-The Streamlit config enables static file serving. The app copies the chosen podcast audio from `pods/` into `static/episode_media/` and the browser plays it from that HTTP-served cache. The cache is generated at runtime and ignored by Git.
+The app passes the chosen episode file to Streamlit's built-in `st.audio` player. Streamlit serves the media through its own media endpoint, so the app does not copy audio into a `static/` directory or construct a separate audio URL. The transcript component connects to that player to highlight the current sentence and to seek when a sentence is tapped.
 
 ## Podcast files
 
@@ -54,17 +52,17 @@ Open <http://localhost:8501>. To use a phone or tablet on the same Wi-Fi, run `s
 ## Deploy on Streamlit Community Cloud
 
 1. Copy these files and folders into the root of your GitHub repository. Do not put the app inside an extra `streamlit_community_cloud/` subfolder.
-2. Commit and push the repository, including `.streamlit/config.toml`, `static/`, and the required `pods/` data.
+2. Commit and push the app files and the required `pods/` data.
 3. In Community Cloud, create or update the app and set the app file to `app.py` at the repository root.
 4. Community Cloud installs dependencies from `requirements.txt`.
 
-The audio must be present in the deployed repository under `pods/` for the app to copy and serve it. Ensure the repository includes the matching episode audio, transcript timestamp JSON, segment manifest, and card text files. GitHub does not automatically make a repository directory available to the browser as a media URL; the app's static cache provides that URL. Keep in mind that large media files may exceed GitHub or Community Cloud limits; in that case, host the audio on a media/object-storage service that supports byte-range requests and point the app to that URL in a later configuration change.
+The audio must be present in the deployed repository under `pods/`. Ensure the repository includes the matching episode audio, transcript timestamp JSON, segment manifest, and card text files. Streamlit's media endpoint handles the audio requests; the browser does not try to open the server's `pods/` path directly. Large audio files still consume server memory and may exceed GitHub or Community Cloud limits.
 
 ## Interaction
 
 - Tap a sentence to seek the episode audio to its timestamp.
 - Long-press a selectable word to open its meaning; release closes the popover.
 - After the hold opens the popover, drag down and release to add the lemma, drag right and release to add the spoken token as the card word, or drag up and release to remove it.
-- Scroll the transcript with one finger. The audio player remains pinned above the transcript.
+- Scroll the transcript independently; the audio player is displayed above it in the normal page flow.
 - Use the clear-selected control to remove all selected cards for the current podcast.
 - Generate and download the `.apkg` from the app.

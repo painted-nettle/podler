@@ -8,12 +8,6 @@
   * { box-sizing:border-box; }
   body { margin:0; padding:8px 4px 16px; color:var(--text); font:16px/1.5 system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif; }
   #scroll-panel { height:85vh; overflow-y:auto; overscroll-behavior:contain; touch-action:none; scrollbar-gutter:stable; }
-  #player { position:sticky; top:0; z-index:5; border:1px solid var(--line); border-radius:13px; padding:11px 13px 10px; background:var(--surface); box-shadow:0 2px 8px #0f172a0a; }
-  #player-heading { display:flex; align-items:center; justify-content:space-between; gap:12px; margin-bottom:7px; }
-  #episode-title { font-weight:700; }
-  #language { color:var(--muted); font-size:.84rem; margin-left:8px; }
-  #follow-label { display:flex; align-items:center; gap:5px; color:var(--muted); font-size:.83rem; white-space:nowrap; }
-  audio { width:100%; height:40px; display:block; }
   #heading { display:flex; align-items:baseline; justify-content:space-between; gap:10px; margin:17px 0 3px; }
   h2 { font-size:1.28rem; margin:0; }
   #time { color:var(--muted); font-size:.88rem; }
@@ -40,21 +34,13 @@
   .other-word.selected { color:var(--green); border-color:var(--green); }
   @media(prefers-color-scheme:dark) {
     :root { --surface:#172033; --text:#e5e7eb; --muted:#a7b2c2; --line:#334155; --blue:#93c5fd; --blue-soft:#1e3a8a; --green:#4ade80; --current:#713f12; }
-    #player { box-shadow:none; }
   }
 </style>
 </head>
 <body>
   <main id="scroll-panel">
-  <section id="player">
-    <div id="player-heading">
-      <div><span id="episode-title"></span><span id="language"></span></div>
-      <label id="follow-label"><input id="follow" type="checkbox"> Follow</label>
-    </div>
-    <audio id="audio" controls preload="metadata"></audio>
-  </section>
   <div id="heading"><h2>Transcript</h2><span id="time"></span></div>
-  <p id="hint">Swipe the transcript with one finger to scroll. Hold a word still for its meaning; then drag down to add its lemma, right to use the spoken form, or up to remove it.</p>
+  <p id="hint">Tap a sentence to seek the player above. Hold a word still for its meaning; then drag down to add its lemma, right to use the spoken form, or up to remove it.</p>
   <div id="transcript" lang=""></div>
   <details id="unmatched" hidden><summary>Cards whose forms are not matched in the transcript</summary><div id="other-list"></div></details>
   </main>
@@ -68,7 +54,8 @@
 (() => {
   const post = (type, extra={}) => parent.postMessage({isStreamlitMessage:true,type,...extra}, "*");
   const $ = id => document.getElementById(id);
-  const audio = $("audio"), transcript = $("transcript"), popover = $("popover");
+  let audio = null;
+  const transcript = $("transcript"), popover = $("popover");
   const title = $("pop-title"), meta = $("pop-meta"), gestureHint = $("gesture-hint");
   const selectedSet = new Set();
   let cardsByName = new Map(), currentArgs = null, activeFilename = null, activeAnchor = null;
@@ -76,6 +63,7 @@
   let gesture = null, suppressClickTarget = null, episodeKey = null;
   const selectedTokenFrontSet = new Set();
   let suppressClicksUntil=0, momentumFrame=null;
+  let audioObserver=null;
   const HOLD_MS=500, MOVE_CANCEL_PX=12, SWIPE_ACTION_PX=48;
 
   const escapeHtml = value => String(value).replace(/[&<>"']/g, ch => ({"&":"&amp;","<":"&lt;",">":"&gt;","\"":"&quot;","'":"&#39;"}[ch]));
@@ -183,7 +171,7 @@
   }
 
   function updateActiveSentence() {
-    if (!currentArgs) return;
+    if (!currentArgs || !audio) return;
     const t=audio.currentTime||0, segments=currentArgs.segments||[];
     let low=0, high=segments.length-1, found=-1;
     while (low<=high) {
@@ -199,8 +187,19 @@
       const el=transcript.querySelector(`[data-index="${found}"]`), seg=segments[found];
       el?.classList.add("current");
       $("time").textContent=`${timeString(seg.start)}–${timeString(seg.end)}`;
-      if ($("follow").checked) el?.scrollIntoView({behavior:"smooth",block:"center"});
     } else $("time").textContent="";
+  }
+
+  function bindHostAudio() {
+    let player=null;
+    try { player=window.parent.document.querySelector("audio"); } catch {}
+    if (!player || player===audio) return;
+    audio=player;
+    audio.addEventListener("timeupdate",updateActiveSentence);
+    audio.addEventListener("seeked",updateActiveSentence);
+    audio.addEventListener("loadedmetadata",updateActiveSentence);
+    audio.addEventListener("durationchange",updateActiveSentence);
+    updateActiveSentence();
   }
 
   function renderTranscript(args) {
@@ -246,32 +245,17 @@
     cardsByName=new Map((args.cards||[]).map(card=>[card.filename,card]));
     selectedSet.clear(); (args.selected||[]).forEach(name=>selectedSet.add(name));
     selectedTokenFrontSet.clear(); (args.selected_token_front||[]).forEach(name=>selectedTokenFrontSet.add(name));
-    $("episode-title").textContent=args.episode_title||"Podcast";
-    $("language").textContent=(args.language||"").toUpperCase();
     if (changed) {
       episodeKey=nextKey;
       activeFilename=null; activeAnchor=null; popover.classList.remove("open");
       $("scroll-panel").scrollTop=0;
       renderTranscript(args);
-      const oldKey=`podcast-audio:${nextKey}`;
-      const saved=JSON.parse(sessionStorage.getItem(oldKey)||"null");
-      const previousSrc=audio.dataset.src||"";
-      if (previousSrc!==args.audio_url) {
-        audio.dataset.src=args.audio_url;
-        audio.src=args.audio_url;
-        audio.load();
-        audio.addEventListener("loadedmetadata",function restore(){
-          audio.removeEventListener("loadedmetadata",restore);
-          if(saved && Number.isFinite(saved.time)) audio.currentTime=Math.min(saved.time,audio.duration||saved.time);
-          if(saved && saved.playing) audio.play().catch(()=>{});
-        });
-      }
     } else {
-      // A component value update reruns Python. Keep the existing audio element and
-      // transcript DOM so selection changes do not restart playback or lose scroll.
+      // A selection update reruns Python. Keep the transcript DOM and its scroll position.
       updateWordClasses();
       if(activeFilename) updatePopover();
     }
+    bindHostAudio();
     updateActiveSentence();
   }
 
@@ -281,6 +265,7 @@
     if(word && (suppressClickTarget===word || longPressTarget===word)){ suppressClickTarget=null; longPressTarget=null; event.preventDefault(); event.stopPropagation(); return; }
     const sentence=event.target.closest(".sentence");
     if(!sentence) return;
+    if(!audio) return;
     const wasPlaying=!audio.paused;
     audio.currentTime=Number(sentence.dataset.start||0);
     updateActiveSentence();
@@ -293,7 +278,6 @@
   });
 
   const beginHold=event=>{
-    if(event.target.closest("#player")) return;
     if(event.button!==undefined && event.button!==0) return;
     if(momentumFrame!==null){ cancelAnimationFrame(momentumFrame); momentumFrame=null; }
     clearTimeout(longPressTimer); longPressTarget=null; gesture=null;
@@ -399,19 +383,11 @@
   window.addEventListener("resize",()=>{ resizePanel(); placePopover(); });
   try { window.parent.addEventListener("resize",()=>{ resizePanel(); placePopover(); }); } catch {}
   window.addEventListener("scroll",()=>placePopover(),true);
-  audio.addEventListener("timeupdate",()=>{
-    if(episodeKey) sessionStorage.setItem(`podcast-audio:${episodeKey}`,JSON.stringify({time:audio.currentTime,playing:!audio.paused}));
-    updateActiveSentence();
-  });
-  audio.addEventListener("play",()=>{
-    if(episodeKey) sessionStorage.setItem(`podcast-audio:${episodeKey}`,JSON.stringify({time:audio.currentTime,playing:true}));
-  });
-  audio.addEventListener("pause",()=>{
-    if(episodeKey) sessionStorage.setItem(`podcast-audio:${episodeKey}`,JSON.stringify({time:audio.currentTime,playing:false}));
-  });
-  audio.addEventListener("seeked",updateActiveSentence);
-  audio.addEventListener("loadedmetadata",updateActiveSentence);
-  $("follow").addEventListener("change",()=>{ if($("follow").checked) updateActiveSentence(); });
+  bindHostAudio();
+  try {
+    audioObserver=new MutationObserver(bindHostAudio);
+    audioObserver.observe(window.parent.document.body,{childList:true,subtree:true});
+  } catch {}
 
   window.addEventListener("message",event=>{
     if(event.data && event.data.type==="streamlit:render") render(event.data.args||{});
