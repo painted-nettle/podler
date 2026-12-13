@@ -283,6 +283,10 @@ if source_audio is None:
     st.error("No episode audio file found directly inside this podcast folder.")
     st.stop()
 audio_url = prepare_audio_asset(source_audio)
+served_audio = MEDIA_DIR / Path(audio_url).split("/")[-1]
+st.write("Audio cache file exists:", served_audio.is_file())
+st.write("Audio cache path:", served_audio)
+st.markdown(f"[Open the audio URL directly]({audio_url})")
 
 cards_by_audio: dict[str, list[dict[str, str]]] = {}
 for record in records:
