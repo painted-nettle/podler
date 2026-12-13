@@ -16,7 +16,7 @@ import streamlit.components.v1 as components
 
 APP_DIR = Path(__file__).resolve().parent
 PODS_ROOT = Path(os.environ.get("PODS_DIR", "pods")).expanduser().resolve()
-STATIC_DIR = Path.cwd() / "static"
+STATIC_DIR = APP_DIR / "static"
 MEDIA_DIR = STATIC_DIR / "episode_media"
 AUDIO_SUFFIXES = {".mp3", ".m4a", ".wav", ".flac", ".ogg"}
 LANG_DECKS = {
