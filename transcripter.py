@@ -133,9 +133,9 @@ to_transcribe = [
     p for p in pods_root.rglob("*")
     if p.is_file()
     and p.suffix.lower() in audio_extensions
+    and not p.with_suffix(".json").exists()
     and "segs" not in p.relative_to(pods_root).parts[:-1]
 ]
-
 
 for ep in to_transcribe:
     print(f"Transcribing: {ep}", flush=True)
