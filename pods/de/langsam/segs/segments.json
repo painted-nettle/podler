@@ -1,317 +1,303 @@
 [
   {
     "id": "1",
-    "text": "DW Deutsch lernen mit Nachrichten Samstag, 12. Dezember 2026, 9 Uhr in Deutschland.",
-    "file": "1_DW Deutsch lernen mit Nachrichten Samstag, 12. Dez.mp3",
-    "start": 1.4799999999999995,
-    "end": 19.38
+    "text": "DW Deutsch lernen mit Nachrichten Montag, 14. Dezember 2026, 9 Uhr in Deutschland.",
+    "file": "1_DW Deutsch lernen mit Nachrichten Montag, 14. Deze.mp3",
+    "start": 1.6199999999999983,
+    "end": 16.64
   },
   {
     "id": "2",
-    "text": "Russland und die Ukraine zu Feiertagsfeuerpausen bereit.",
-    "file": "2_Russland und die Ukraine zu Feiertagsfeuerpausen b.mp3",
-    "start": 21.72,
-    "end": 28.42
+    "text": "Iran meldet Angriffe auf US-Militärbasis in Kuwait.",
+    "file": "2_Iran meldet Angriffe auf US-Militärbasis in Kuwait.mp3",
+    "start": 18.0,
+    "end": 24.3
   },
   {
     "id": "3",
-    "text": "Im Ukraine-Krieg zeichnet sich eine Waffenruhe an den Feiertagen ab.",
-    "file": "3_Im Ukraine-Krieg zeichnet sich eine Waffenruhe an .mp3",
-    "start": 30.0,
-    "end": 36.88
+    "text": "Der Iran hat nach eigenen Angaben eine US-Militärbasis im Golfstaat Kuwait angegriffen.",
+    "file": "3_Der Iran hat nach eigenen Angaben eine US-Militärb.mp3",
+    "start": 24.3,
+    "end": 36.24
   },
   {
     "id": "4",
-    "text": "Dazu haben sich die Regierungen in Moskau und Kiew bereit erklärt.",
-    "file": "4_Dazu haben sich die Regierungen in Moskau und Kiew.mp3",
-    "start": 38.2,
-    "end": 45.26
+    "text": "Mit Raketen und Drohnen seien Telekommunikationsanlagen auf dem Luftwaffenstützpunkt Ali al-Salem attackiert worden.",
+    "file": "4_Mit Raketen und Drohnen seien Telekommunikationsan.mp3",
+    "start": 37.1,
+    "end": 50.68
   },
   {
     "id": "5",
-    "text": "Die Feuerpausen sollen an neun Tagen rund um Neujahr und das orthodoxe Weihnachtsfest Anfang Januar gelten.",
-    "file": "5_Die Feuerpausen sollen an neun Tagen rund um Neuja.mp3",
-    "start": 45.62,
-    "end": 59.28
+    "text": "Das berichtet der regierungsnahe Sender Press-TV unter Berufung auf die Revolutionsgarden, die größten Streitkräfte der Islamischen Republik.",
+    "file": "5_Das berichtet der regierungsnahe Sender Press-TV u.mp3",
+    "start": 50.68,
+    "end": 68.12
   },
   {
     "id": "6",
-    "text": "Die Waffenruhe wurde von US-Präsident Donald Trump vermittelt und geht nach Angaben aus Moskau auf einen Vorschlag von Russlands Machthaber, Wladimir Putin, zurück.",
-    "file": "6_Die Waffenruhe wurde von US-Präsident Donald Trump.mp3",
-    "start": 60.0,
-    "end": 76.08
+    "text": "Später hieß es zur Begründung, der Iran habe auf einen US-Militärangriff auf eine Insel in der Straße von Hormuz reagiert.",
+    "file": "6_Später hieß es zur Begründung, der Iran habe auf e.mp3",
+    "start": 68.12,
+    "end": 84.48
   },
   {
     "id": "7",
-    "text": "Neben der Waffenruhe wurden auch Details eines Austauschs von Gefangenen vereinbart.",
-    "file": "7_Neben der Waffenruhe wurden auch Details eines Aus.mp3",
-    "start": 76.08,
-    "end": 85.24
+    "text": "Kuwait sprach von einer gefährlichen Eskalation und erklärte, feindliche Drohnen seien abgefangen worden.",
+    "file": "7_Kuwait sprach von einer gefährlichen Eskalation un.mp3",
+    "start": 85.16,
+    "end": 97.6
   },
   {
     "id": "8",
-    "text": "Der ukrainische Präsident Volodymyr Zelensky lobte die USA für die Vermittlung und lud Präsident Trump erneut zu einem Besuch nach Kiew ein.",
-    "file": "8_Der ukrainische Präsident Volodymyr Zelensky lobte.mp3",
-    "start": 85.6,
-    "end": 100.94
+    "text": "G20-Gipfel beginnt in Florida.",
+    "file": "8_G20-Gipfel beginnt in Florida.mp3",
+    "start": 98.12,
+    "end": 102.7
   },
   {
     "id": "9",
-    "text": "Hakenkreuzträger erschießt einen Menschen vor muslimischem Zentrum in den USA.",
-    "file": "9_Hakenkreuzträger erschießt einen Menschen vor musl.mp3",
-    "start": 103.4,
-    "end": 110.92
+    "text": "In den USA kommen ab diesem Montag die Staats- und Regierungschefs der Gruppe führender Industrie- und Schwellenländer G20 zu einem Gipfeltreffen zusammen.",
+    "file": "9_In den USA kommen ab diesem Montag die Staats- und.mp3",
+    "start": 103.1,
+    "end": 122.66
   },
   {
     "id": "10",
-    "text": "Ein junger Mann hat in der Großstadt Milwaukee im Norden der Vereinigten Staaten einen Schusswaffenangriff auf eine Moschee verübt.",
-    "file": "10_Ein junger Mann hat in der Großstadt Milwaukee im .mp3",
-    "start": 112.22,
-    "end": 125.66
+    "text": "Russlands Präsident Wladimir Putin soll nach Angaben von US-Präsident Donald Trump per Videoschalte teilnehmen.",
+    "file": "10_Russlands Präsident Wladimir Putin soll nach Angab.mp3",
+    "start": 122.66,
+    "end": 137.16
   },
   {
     "id": "11",
-    "text": "Dabei tötete er einen Menschen.",
-    "file": "11_Dabei tötete er einen Menschen.mp3",
-    "start": 125.66,
-    "end": 129.46
+    "text": "Der russische Angriffskrieg in der Ukraine dürfte eines der wichtigsten Themen bei dem Gipfel in Florida sein.",
+    "file": "11_Der russische Angriffskrieg in der Ukraine dürfte .mp3",
+    "start": 137.16,
+    "end": 150.22
   },
   {
     "id": "12",
-    "text": "Außerdem gab es einen Verletzten.",
-    "file": "12_Außerdem gab es einen Verletzten.mp3",
-    "start": 130.42,
-    "end": 133.42
+    "text": "Der ukrainische Präsident Volodymyr Zelensky wurde nicht eingeladen.",
+    "file": "12_Der ukrainische Präsident Volodymyr Zelensky wurde.mp3",
+    "start": 150.22,
+    "end": 159.06
   },
   {
     "id": "13",
-    "text": "Der Angreifer trug eine Schutzweste, die mit einem Hakenkreuz versehen war, dem Symbol des Nazireichs in Deutschland.",
-    "file": "13_Der Angreifer trug eine Schutzweste, die mit einem.mp3",
-    "start": 134.68,
-    "end": 144.6
+    "text": "Laut Trump, weil die Ukraine kein Mitglied der G20 ist.",
+    "file": "13_Laut Trump, weil die Ukraine kein Mitglied der G20.mp3",
+    "start": 159.42,
+    "end": 166.72
   },
   {
     "id": "14",
-    "text": "Der 19-Jährige habe auf Menschen vor der Moschee gefeuert und sei dann selbst von einem Passanten niedergeschossen worden, sagte Milwaukee's Polizeichef Jeffrey Norman.",
-    "file": "14_Der 19-Jährige habe auf Menschen vor der Moschee g.mp3",
-    "start": 144.6,
-    "end": 162.04
+    "text": "Zu den weiteren wichtigen Themen des zweitägigen Treffens, an dem für Deutschland Bundeskanzler Friedrich Merz teilnimmt, dürften der Iran-Krieg sowie der Welthandel zählen.",
+    "file": "14_Zu den weiteren wichtigen Themen des zweitägigen T.mp3",
+    "start": 166.72,
+    "end": 186.3
   },
   {
     "id": "15",
-    "text": "Der Täter sei später im Krankenhaus gestorben.",
-    "file": "15_Der Täter sei später im Krankenhaus gestorben.mp3",
-    "start": 163.66,
-    "end": 167.28
+    "text": "EU will neue Russlandsanktionen auf den Weg bringen.",
+    "file": "15_EU will neue Russlandsanktionen auf den Weg bringe.mp3",
+    "start": 186.3,
+    "end": 192.74
   },
   {
     "id": "16",
-    "text": "Die Polizei geht von einem gezielten Angriff auf die muslimische Gemeinde aus.",
-    "file": "16_Die Polizei geht von einem gezielten Angriff auf d.mp3",
-    "start": 167.28,
-    "end": 175.46
+    "text": "Die Außenminister der EU-Staaten wollen an diesem Montag in Brüssel ein neues Paket mit Sanktionen wegen des russischen Angriffskriegs gegen die Ukraine beschließen.",
+    "file": "16_Die Außenminister der EU-Staaten wollen an diesem .mp3",
+    "start": 193.0,
+    "end": 211.64
   },
   {
     "id": "17",
-    "text": "Hunderte Verletzte nach Explosionen an Sprengstofffabrik in Serbien.",
-    "file": "17_Hunderte Verletzte nach Explosionen an Sprengstoff.mp3",
-    "start": 177.16,
-    "end": 183.6
+    "text": "Es sieht unter anderem vor, russische Mannschaften von Sportwettbewerben in der EU auszuschließen, was auch Konsequenzen für die Eishockey-Weltmeisterschaft im kommenden Jahr in Deutschland hätte.",
+    "file": "17_Es sieht unter anderem vor, russische Mannschaften.mp3",
+    "start": 211.64,
+    "end": 234.4
   },
   {
     "id": "18",
-    "text": "In der serbischen Ortschaft Baric haben sich an einer Sprengstofffabrik mehrere heftige Explosionen ereignet.",
-    "file": "18_In der serbischen Ortschaft Baric haben sich an ei.mp3",
-    "start": 184.82,
-    "end": 195.4
+    "text": "Russische Einzelsportler sollen hingegen weiter als neutrale Athleten bei Wettkämpfen in der EU antreten dürfen.",
+    "file": "18_Russische Einzelsportler sollen hingegen weiter al.mp3",
+    "start": 234.4,
+    "end": 248.44
   },
   {
     "id": "19",
-    "text": "Nach Angaben eines Mediziners wurden rund 300 Verletzte in ein medizinisches Notfallzentrum in der Hauptstadt Belgrad gebracht.",
-    "file": "19_Nach Angaben eines Mediziners wurden rund 300 Verl.mp3",
-    "start": 195.4,
-    "end": 209.66
+    "text": "Darüber hinaus sehen die Pläne vor, die Wirtschaftssanktionen gegen Russland erstmals um 36 Monate statt nur um 6 oder 12 Monate zu verlängern.",
+    "file": "19_Darüber hinaus sehen die Pläne vor, die Wirtschaft.mp3",
+    "start": 248.44,
+    "end": 269.46
   },
   {
     "id": "20",
-    "text": "Nach Angaben des Leiters der serbischen Katastrophenschutzbehörde sind auch Tote zu befürchten.",
-    "file": "20_Nach Angaben des Leiters der serbischen Katastroph.mp3",
-    "start": 210.22,
-    "end": 220.06
+    "text": "Das Sanktionspaket ist das mittlerweile 22. wegen des russischen Angriffskriegs.",
+    "file": "20_Das Sanktionspaket ist das mittlerweile 22. wegen .mp3",
+    "start": 269.46,
+    "end": 279.8
   },
   {
     "id": "21",
-    "text": "Baric liegt etwa 30 Kilometer südwestlich von Belgrad und ist Standort der Sprengstofffabrik Prva Iska.",
-    "file": "21_Baric liegt etwa 30 Kilometer südwestlich von Belg.mp3",
-    "start": 220.06,
-    "end": 232.62
+    "text": "Australien gedenkt der Opfer des Terroranschlags vor einem Jahr.",
+    "file": "21_Australien gedenkt der Opfer des Terroranschlags v.mp3",
+    "start": 280.7,
+    "end": 287.54
   },
   {
     "id": "22",
-    "text": "Die Behörden ordneten die Evakuierung der gesamten Ortschaft an.",
-    "file": "22_Die Behörden ordneten die Evakuierung der gesamten.mp3",
-    "start": 234.06,
-    "end": 240.12
+    "text": "Ein Jahr nach dem antisemitischen Terroranschlag am Bondi Beach in Sydney gedenkt Australien der Opfer.",
+    "file": "22_Ein Jahr nach dem antisemitischen Terroranschlag a.mp3",
+    "start": 287.54,
+    "end": 299.6
   },
   {
     "id": "23",
-    "text": "Die Gemeinde Obrenowatz, zu der Baric gehört, rief für ihr Gebiet den Notstand aus.",
-    "file": "23_Die Gemeinde Obrenowatz, zu der Baric gehört, rief.mp3",
-    "start": 241.56,
-    "end": 251.3
+    "text": "Bei Sonnenaufgang versammelten sich Rettungsschwimmer und Mitglieder der jüdischen Gemeinde zu einer ersten Gedenkveranstaltung an dem Strand.",
+    "file": "23_Bei Sonnenaufgang versammelten sich Rettungsschwim.mp3",
+    "start": 300.62,
+    "end": 314.88
   },
   {
     "id": "24",
-    "text": "EU weitet Russland Sanktionen auf den Sport aus.",
-    "file": "24_EU weitet Russland Sanktionen auf den Sport aus.mp3",
-    "start": 253.44,
-    "end": 259.44
+    "text": "Dort hatten am 14. Dezember 2025 zwei Männer während eines jüdischen Chanukka-Fests 15 Menschen erschossen und zahlreiche verletzt.",
+    "file": "24_Dort hatten am 14. Dezember 2025 zwei Männer währe.mp3",
+    "start": 314.88,
+    "end": 334.3
   },
   {
     "id": "25",
-    "text": "Russische Mannschaften sollen künftig von Sportwettbewerben in der Europäischen Union ausgeschlossen werden.",
-    "file": "25_Russische Mannschaften sollen künftig von Sportwet.mp3",
-    "start": 259.44,
-    "end": 270.3
+    "text": "Einer der Täter wurde von Polizisten erschossen.",
+    "file": "25_Einer der Täter wurde von Polizisten erschossen.mp3",
+    "start": 335.02,
+    "end": 340.16
   },
   {
     "id": "26",
-    "text": "Das sieht ein neues Sanktionspaket vor, auf das sich nach Informationen der Deutschen Presseagentur Vertreter der EU-Staaten in Brüssel verständigt haben.",
-    "file": "26_Das sieht ein neues Sanktionspaket vor, auf das si.mp3",
-    "start": 271.36,
-    "end": 285.9
+    "text": "Der andere ist wegen Terrorismusvorwürfen und mehrfachen Mordes angeklagt.",
+    "file": "26_Der andere ist wegen Terrorismusvorwürfen und mehr.mp3",
+    "start": 340.16,
+    "end": 349.34
   },
   {
     "id": "27",
-    "text": "Einzelsportler sollen weiterhin als neutrale Athleten antreten dürfen.",
-    "file": "27_Einzelsportler sollen weiterhin als neutrale Athle.mp3",
-    "start": 287.14,
-    "end": 293.54
+    "text": "Am Abend sind alle Australier zu einer Schweigeminute aufgerufen.",
+    "file": "27_Am Abend sind alle Australier zu einer Schweigemin.mp3",
+    "start": 350.34000000000003,
+    "end": 357.58
   },
   {
     "id": "28",
-    "text": "Zudem ist ein Verbot offizieller russischer Symbole vorgesehen.",
-    "file": "28_Zudem ist ein Verbot offizieller russischer Symbol.mp3",
-    "start": 295.4,
-    "end": 300.72
+    "text": "Mehr als 60 Tote bei Erdbeben in China.",
+    "file": "28_Mehr als 60 Tote bei Erdbeben in China.mp3",
+    "start": 358.92,
+    "end": 363.46
   },
   {
     "id": "29",
-    "text": "Auch sollen die Wirtschaftssanktionen gegen Russland künftig jeweils für drei Jahre verlängert werden, um Vetomöglichkeiten einzelner EU-Staaten zu reduzieren.",
-    "file": "29_Auch sollen die Wirtschaftssanktionen gegen Russla.mp3",
-    "start": 300.72,
-    "end": 318.66
+    "text": "Die Zahl der Todesopfer nach einem Erdbeben im Nordwesten Chinas ist auf mindestens 61 gestiegen.",
+    "file": "29_Die Zahl der Todesopfer nach einem Erdbeben im Nor.mp3",
+    "start": 363.46,
+    "end": 375.7
   },
   {
     "id": "30",
-    "text": "Die EU-Außenminister sollen das Paket am Montag formell beschließen.",
-    "file": "30_Die EU-Außenminister sollen das Paket am Montag fo.mp3",
-    "start": 319.96000000000004,
-    "end": 327.16
+    "text": "Wie die staatliche Nachrichtenagentur Xinhua unter Berufung auf örtliche Behörden berichtete, kamen in der Provinz Gansu 59 Menschen ums Leben, in der benachbarten Region Ningxia zwei weitere.",
+    "file": "30_Wie die staatliche Nachrichtenagentur Xinhua unter.mp3",
+    "start": 375.7,
+    "end": 399.74
   },
   {
     "id": "31",
-    "text": "Französischer Haushaltsstreit geht in die nächste Runde.",
-    "file": "31_Französischer Haushaltsstreit geht in die nächste .mp3",
-    "start": 327.16,
-    "end": 333.46
+    "text": "Mehr als 120 Menschen wurden verletzt.",
+    "file": "31_Mehr als 120 Menschen wurden verletzt.mp3",
+    "start": 399.74,
+    "end": 405.3
   },
   {
     "id": "32",
-    "text": "Frankreichs Minderheitsregierung unter Premierminister Sébastien Lecornu hat im Streit um den Etat für 2027 zwei Misstrauensvoten überstanden.",
-    "file": "32_Frankreichs Minderheitsregierung unter Premiermini.mp3",
-    "start": 334.76000000000005,
-    "end": 352.08
+    "text": "Schneefälle und vereiste Straßen erschweren die Rettungseinsätze.",
+    "file": "32_Schneefälle und vereiste Straßen erschweren die Re.mp3",
+    "start": 406.46000000000004,
+    "end": 413.46
   },
   {
     "id": "33",
-    "text": "Die Anträge linker Parteien und der Sozialisten verfehlten in der Nationalversammlung die nötige Mehrheit.",
-    "file": "33_Die Anträge linker Parteien und der Sozialisten ve.mp3",
-    "start": 352.08,
-    "end": 364.6
+    "text": "Das Beben hatte nach Angaben chinesischer Behörden eine Stärke von 5,8 und erschütterte die beiden Regionen am frühen Morgen.",
+    "file": "33_Das Beben hatte nach Angaben chinesischer Behörden.mp3",
+    "start": 413.46,
+    "end": 429.9
   },
   {
     "id": "34",
-    "text": "Die rechtspopulistische Partei Rassemblement National unterstützte die Anträge nicht, handelte aber Zugeständnisse bei geplanten Einschnitten für Rentner aus.",
-    "file": "34_Die rechtspopulistische Partei Rassemblement Natio.mp3",
-    "start": 365.62,
-    "end": 381.96
+    "text": "Häuser stürzten ein, Menschen wurden unter Trümmern eingeschlossen.",
+    "file": "34_Häuser stürzten ein, Menschen wurden unter Trümmer.mp3",
+    "start": 431.14,
+    "end": 437.04
   },
   {
     "id": "35",
-    "text": "Lecornu will den Haushalt mithilfe eines Verfassungsartikels ohne reguläre Abstimmung durchsetzen.",
-    "file": "35_Lecornu will den Haushalt mithilfe eines Verfassun.mp3",
-    "start": 382.08,
-    "end": 393.3
+    "text": "In dem Gebiet kommt es immer wieder zu Erdbeben.",
+    "file": "35_In dem Gebiet kommt es immer wieder zu Erdbeben.mp3",
+    "start": 438.09999999999997,
+    "end": 442.34
   },
   {
     "id": "36",
-    "text": "Der Premierminister will Frankreichs Haushaltsdefizit von 5,4 auf 5 Prozent der Wirtschaftsleistung senken.",
-    "file": "36_Der Premierminister will Frankreichs Haushaltsdefi.mp3",
-    "start": 393.3,
-    "end": 405.92
+    "text": "EZB präsentiert neue Euroscheine.",
+    "file": "36_EZB präsentiert neue Euroscheine.mp3",
+    "start": 443.79999999999995,
+    "end": 448.08
   },
   {
     "id": "37",
-    "text": "Polen will Alkoholkonsum mit Verkaufsbeschränkungen senken.",
-    "file": "37_Polen will Alkoholkonsum mit Verkaufsbeschränkunge.mp3",
-    "start": 405.92,
-    "end": 413.48
+    "text": "Die Präsidentin der Europäischen Zentralbank, Christine Lagarde, will an diesem Montag in Frankfurt am Main das Design der neuen Euro-Banknoten vorstellen.",
+    "file": "37_Die Präsidentin der Europäischen Zentralbank, Chri.mp3",
+    "start": 448.3,
+    "end": 464.52
   },
   {
     "id": "38",
-    "text": "In polnischen Supermärkten, Tankstellen und anderen Geschäften des mitteleuropäischen Landes darf künftig nachts kein Alkohol mehr verkauft werden.",
-    "file": "38_In polnischen Supermärkten, Tankstellen und andere.mp3",
-    "start": 414.06,
-    "end": 428.7
+    "text": "Über die grafische Gestaltung konnten die Bürger der Eurozone in einer Online-Umfrage im Sommer abstimmen.",
+    "file": "38_Über die grafische Gestaltung konnten die Bürger d.mp3",
+    "start": 464.52,
+    "end": 476.8
   },
   {
     "id": "39",
-    "text": "Polens Präsident Karol Nawrotski unterzeichnete ein entsprechendes Gesetz, das im Juni 2027 in Kraft treten soll.",
-    "file": "39_Polens Präsident Karol Nawrotski unterzeichnete ei.mp3",
-    "start": 428.7,
-    "end": 444.14
+    "text": "Auf den neuen Scheinen werden entweder berühmte europäische Persönlichkeiten zu sehen sein oder Vögel und Flüsse.",
+    "file": "39_Auf den neuen Scheinen werden entweder berühmte eu.mp3",
+    "start": 477.82,
+    "end": 489.36
   },
   {
     "id": "40",
-    "text": "Das Verkaufsverbot gilt von 22 bis 6 Uhr.",
-    "file": "40_Das Verkaufsverbot gilt von 22 bis 6 Uhr.mp3",
-    "start": 444.84,
-    "end": 451.22
+    "text": "Mit der Neugestaltung sollen die Banknoten moderne Sicherheitsmerkmale bekommen, die Fälschungen erschweren.",
+    "file": "40_Mit der Neugestaltung sollen die Banknoten moderne.mp3",
+    "start": 489.56,
+    "end": 501.16
   },
   {
     "id": "41",
-    "text": "Kommunen können diesen Zeitraum ausweiten.",
-    "file": "41_Kommunen können diesen Zeitraum ausweiten.mp3",
-    "start": 451.22,
-    "end": 456.06
+    "text": "Auch die ökologische Nachhaltigkeit bei der Herstellung soll sich verbessern.",
+    "file": "41_Auch die ökologische Nachhaltigkeit bei der Herste.mp3",
+    "start": 502.17999999999995,
+    "end": 509.4
   },
   {
     "id": "42",
-    "text": "Flughäfen, Restaurants und Bars sind von der Regelung ausgenommen.",
-    "file": "42_Flughäfen, Restaurants und Bars sind von der Regel.mp3",
-    "start": 457.22,
-    "end": 463.26
+    "text": "Die neuen Scheine sollen Anfang der 2030er Jahre in Umlauf gebracht werden.",
+    "file": "42_Die neuen Scheine sollen Anfang der 2030er Jahre i.mp3",
+    "start": 509.4,
+    "end": 518.82
   },
   {
     "id": "43",
-    "text": "Nawrotski begründete seine Entscheidung mit Studien, wonach kürzere Verkaufszeiten den Alkoholkonsum senken.",
-    "file": "43_Nawrotski begründete seine Entscheidung mit Studie.mp3",
-    "start": 464.68,
-    "end": 475.66
-  },
-  {
-    "id": "44",
-    "text": "Der Präsident betonte, dass das Gesetz im Parlament in Warschau mit einer breiten Mehrheit verabschiedet worden sei.",
-    "file": "44_Der Präsident betonte, dass das Gesetz im Parlamen.mp3",
-    "start": 475.66,
-    "end": 487.22
-  },
-  {
-    "id": "45",
-    "text": "Soweit die Meldungen vom 12.12.2026.",
-    "file": "45_Soweit die Meldungen vom 12.12.2026.mp3",
-    "start": 488.48,
-    "end": 495.44
+    "text": "Soweit die Meldungen vom 14.12.2026.",
+    "file": "43_Soweit die Meldungen vom 14.12.2026.mp3",
+    "start": 519.74,
+    "end": 525.88
   }
 ]

@@ -147,10 +147,10 @@ audio_extensions = {
 }
 
 spacy_models = {
-    "zh": ["Chinese", "zh_core_web_sm"],
-    "fr": ["French", "fr_core_news_sm"],
-    "it": ["Italian", "it_core_news_sm"],
-    "de": ["German", "de_core_news_sm"]
+    "zh": ["Chinese", "zh_core_web_trf"],
+    "fr": ["French", "fr_dep_news_trf"],
+    "it": ["Italian", "it_core_news_lg"],
+    "de": ["German", "de_dep_news_trf"]
 }
 
 pos_dict = {

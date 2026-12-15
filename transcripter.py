@@ -145,5 +145,3 @@ for ep in to_transcribe:
         result = transcribe_ep(ep)
         save_timestamps(ep, result)
         split_audio(result, ep)
-
-

@@ -7,14 +7,33 @@ import re
 import shutil
 from urllib.parse import urlparse
 
+from audio_desilencer import AudioProcessor
 import feedparser as fp
 import pinyin
 import requests as rq
-from tqdm import tqdm
 
 os.environ.setdefault("SSL_CERT_FILE", certifi.where())
 
-# shutil.rmtree("pods", ignore_errors=True)
+
+def remove_silences(audio_fn):
+    processor = AudioProcessor(audio_fn)
+
+    result = processor.process_audio(
+        threshold="auto",
+        min_silence_len=600,
+        target_silence_len=150,
+        output_format="mp3",
+        output_folder=audio_fn.parent
+    )
+
+    audio_processor_shavings = [p for p in Path(audio_fn.parent).iterdir() if p.suffix == ".txt" and "silent" in p.stem]
+    for p in audio_processor_shavings:
+        p.unlink()
+
+    result_mp3 = audio_fn.parent / f"{audio_fn.stem}_non_silent.mp3"
+    print(result_mp3)
+    result_mp3.rename(audio_fn)
+    Path(audio_fn.parent / f"{audio_fn.stem}_silent.mp3").unlink()
 
 
 def get_audio(iso_639_code_fn, pod_fn, first_word_fn, url_fn):
@@ -35,7 +54,7 @@ def get_audio(iso_639_code_fn, pod_fn, first_word_fn, url_fn):
     output_dir = Path("pods") / iso_639_code_fn / first_word_fn
     latest_date = datetime.strptime([f.stem for f in output_dir.glob("*.mp3")][0].split("_")[0], "%Y%m%d")
     if datetime.strptime(date, "%Y%m%d") > latest_date:
-        shutil.rmtree(output_dir)
+        shutil.rmtree(output_dir, ignore_errors=True)
         output_dir.mkdir(parents=True, exist_ok=True)
         output_path = output_dir / f"{date}_{pod_fn}{extension}"
         temp_path = output_path.with_suffix(".part")
@@ -52,6 +71,8 @@ def get_audio(iso_639_code_fn, pod_fn, first_word_fn, url_fn):
 
         finally:
             temp_path.unlink(missing_ok=True)
+        if iso_639_code_fn == "de":
+            remove_silences(pod)
     else:
         print(f"No new episodes for {pod_fn}. Skipping...")
 
@@ -68,4 +89,4 @@ for lang in langs_and_pods.keys():
         try:
             get_audio(iso_639_code, pod, first_word, url)
         except (rq.RequestException, ValueError, IndexError, AttributeError) as e:
-            tqdm.write(f"Failed to download {pod}: {e}")
+            print(f"Failed to download {pod}: {e}")
