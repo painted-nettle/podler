@@ -1,1 +1,1 @@
-intervista	interview	noun	f	intervistas			42_Diana lo indossò il 29 giugno 1994, mentre veniva .mp3	Diana lo indossò il 29 giugno 1994, mentre veniva trasmessa un'intervista in cui il principe Carlo ammetteva di aver avuto una relazione extraconiugale con Camilla.	2026::12::13	intervista
+intervista	interview	noun	f	intervistas			42_Diana lo indossò il 29 giugno 1994, mentre veniva .mp3	Diana lo indossò il 29 giugno 1994, mentre veniva trasmessa un'intervista in cui il principe Carlo ammetteva di aver avuto una relazione extraconiugale con Camilla.	2026::12::16	intervista

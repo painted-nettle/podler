@@ -1,1 +1,1 @@
-laboratorio	laboratory	noun	m	laboratorios			22_La struttura sarà sia abitazione sia laboratorio s.mp3	La struttura sarà sia abitazione sia laboratorio scientifico per gli equipaggi.	2026::12::13	laboratorio
+laboratorio	laboratory	noun	m	laboratorios			22_La struttura sarà sia abitazione sia laboratorio s.mp3	La struttura sarà sia abitazione sia laboratorio scientifico per gli equipaggi.	2026::12::16	laboratorio

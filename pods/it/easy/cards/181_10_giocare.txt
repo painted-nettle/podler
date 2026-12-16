@@ -1,1 +1,1 @@
-giocare	played	verb	m		irreg		10_Riccardo non aveva precedenti, studiava in un lice.mp3	Riccardo non aveva precedenti, studiava in un liceo privato e aveva giocato nelle giovanili del Milan.	2026::12::13	giocato
+giocare	played	verb	m		irreg		10_Riccardo non aveva precedenti, studiava in un lice.mp3	Riccardo non aveva precedenti, studiava in un liceo privato e aveva giocato nelle giovanili del Milan.	2026::12::16	giocato

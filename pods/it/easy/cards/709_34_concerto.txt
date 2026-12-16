@@ -1,1 +1,1 @@
-concerto	concert	noun	m	concertos			34_Alcuni genitori delle vittime avevano chiesto al c.mp3	Alcuni genitori delle vittime avevano chiesto al comune di non organizzare nessun concerto ma il comune aveva rifiutato.	2026::12::13	concerto
+concerto	concert	noun	m	concertos			34_Alcuni genitori delle vittime avevano chiesto al c.mp3	Alcuni genitori delle vittime avevano chiesto al comune di non organizzare nessun concerto ma il comune aveva rifiutato.	2026::12::16	concerto

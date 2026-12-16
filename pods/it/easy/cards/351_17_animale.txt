@@ -1,1 +1,1 @@
-animale	animals	noun	m	animales			17_La Commissione Europea ha inoltre accennato alcuni.mp3	La Commissione Europea ha inoltre accennato alcuni futuri provvedimenti sull'allevamento di suini e di animali da pelliccia.	2026::12::13	animali
+animale	animals	noun	m	animales			17_La Commissione Europea ha inoltre accennato alcuni.mp3	La Commissione Europea ha inoltre accennato alcuni futuri provvedimenti sull'allevamento di suini e di animali da pelliccia.	2026::12::16	animali

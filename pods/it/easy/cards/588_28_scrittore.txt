@@ -1,1 +1,1 @@
-scrittore	writer	noun	m	scrittores			28_Poi quelle stesse IA vengono usate per sostituire .mp3	Poi quelle stesse IA vengono usate per sostituire gli scrittori.	2026::12::13	scrittori
+scrittore	writer	noun	m	scrittores			28_Poi quelle stesse IA vengono usate per sostituire .mp3	Poi quelle stesse IA vengono usate per sostituire gli scrittori.	2026::12::16	scrittori

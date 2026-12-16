@@ -1,1 +1,1 @@
-standard	usual	noun	m	standards			43_La principessa scelse questo vestito, considerato .mp3	La principessa scelse questo vestito, considerato audace per gli standard reali, al posto di uno di Valentino.	2026::12::13	standard
+standard	usual	noun	m	standards			43_La principessa scelse questo vestito, considerato .mp3	La principessa scelse questo vestito, considerato audace per gli standard reali, al posto di uno di Valentino.	2026::12::16	standard
