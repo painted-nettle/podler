@@ -189,8 +189,9 @@ cache.execute("""
 """)
 cache.commit()
 
+
 date = datetime.today().strftime("%Y::%m::%d")
-lang_codes = [l for l in Path("pods").glob("*") if l.is_dir()]
+lang_codes = [l for l in Path("pods").glob("*") if l.is_dir() and "for_transcription" not in l.stem]
 to_process = list(lang_codes)
 conjugator = Conjugator()
 for code in lang_codes:
@@ -233,5 +234,8 @@ for code in lang_codes:
                     date,
                     token_id,
                 )
+
+
             selected_dir = cards_dir / "selected"
             selected_dir.mkdir(parents=True, exist_ok=True)
+
