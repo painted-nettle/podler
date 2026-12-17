@@ -14,7 +14,7 @@ import streamlit as st
 import streamlit.components.v1 as components
 
 APP_DIR = Path(__file__).resolve().parent
-PODS_ROOT = Path(os.environ.get("PODS_DIR", "pods")).expanduser().resolve()
+PODS_ROOT = Path(os.environ.get("PODS_DIR", str(APP_DIR / "pods"))).expanduser().resolve()
 AUDIO_SUFFIXES = {".mp3", ".m4a", ".wav", ".flac", ".ogg"}
 LANG_DECKS = {
     "fr": "[FR] French::[FR] French vocabulary",
@@ -239,30 +239,31 @@ if not PODS_ROOT.is_dir():
     st.error(f"Podcast data folder not found: `{PODS_ROOT}`. Set `PODS_DIR` or put `pods` beside this app.")
     st.stop()
 
-labels = []
-podcasts = []
+podcasts: list[tuple[str, Path, Path]] = []
 for language_dir in sorted(p for p in PODS_ROOT.iterdir() if p.is_dir()):
     for podcast_dir in sorted(p for p in language_dir.iterdir() if p.is_dir()):
-        if (podcast_dir / "cards").is_dir() or (podcast_dir / "segs" / "segments.json").is_file():
-            date, podcast_name = [f.stem for f in podcast_dir.iterdir() if f.is_file() and f.suffix == ".mp3"][0].split("_")
-            labels.append((podcast_name, date))
-            podcasts.append((language_dir.name, podcast_dir))
+        # The transcriber now moves the original date_abbreviation audio file
+        # into the podcast directory and writes segs/segments.json beside it.
+        audio = find_audio(podcast_dir)
+        manifest_path = podcast_dir / "segs" / "segments.json"
+        if audio is not None and manifest_path.is_file():
+            podcasts.append((language_dir.name, podcast_dir, audio))
 if not podcasts:
     st.warning("No processed podcasts found.")
     st.stop()
 
-labels = [f"{language} · {podcast_name}" for language, podcast_name in labels]
-choice = st.selectbox("Podcast", range(len(podcasts)), format_func=lambda i: labels[i])
-language, podcast_dir = podcasts[choice]
+def podcast_label(index: int) -> str:
+    language, podcast_dir, audio = podcasts[index]
+    date = audio.stem.split("_", 1)[0]
+    return f"{language} · {podcast_dir.name} · {date}"
+
+choice = st.selectbox("Podcast", range(len(podcasts)), format_func=podcast_label)
+language, podcast_dir, source_audio = podcasts[choice]
 records = read_cards(podcast_dir)
 selected_names, selected_token_front = sync_selected(podcast_dir, records)
 manifest = load_json(podcast_dir / "segs" / "segments.json", [])
 if not isinstance(manifest, list):
     manifest = []
-source_audio = find_audio(podcast_dir)
-if source_audio is None:
-    st.error("No episode audio file found directly inside this podcast folder.")
-    st.stop()
 audio_formats = {
     ".mp3": "audio/mp3", ".m4a": "audio/mp4", ".wav": "audio/wav",
     ".flac": "audio/flac", ".ogg": "audio/ogg",
