@@ -6,20 +6,24 @@ import os
 import secrets
 import shutil
 import tempfile
+from datetime import datetime
 from pathlib import Path
 from typing import Any
+from urllib.parse import urlparse
+from urllib.request import Request, urlopen
 
+import feedparser
 import genanki
 import streamlit as st
 import streamlit.components.v1 as components
 
 APP_DIR = Path(__file__).resolve().parent
 PODS_ROOT = Path(os.environ.get("PODS_DIR", str(APP_DIR / "pods"))).expanduser().resolve()
-AUDIO_SUFFIXES = {".mp3", ".m4a", ".wav", ".flac", ".ogg"}
 LANG_DECKS = {
     "fr": "[FR] French::[FR] French vocabulary",
     "it": "[IT] Italian::[IT] Italian vocabulary",
     "de": "[DE] German::[DE] German vocabulary",
+    "zh": "[ZH] Chinese::[ZH] Chinese vocabulary"
 }
 ANKI_FIELDS = [
     {"name": name}
@@ -55,9 +59,68 @@ def load_json(path: Path, fallback: Any = None) -> Any:
         return fallback
 
 
-def find_audio(podcast_dir: Path) -> Path | None:
-    return next((p for p in sorted(podcast_dir.iterdir())
-                 if p.is_file() and p.suffix.lower() in AUDIO_SUFFIXES), None)
+def get_feed_info(podcast_dir: Path) -> tuple[str, str] | None:
+    """Find this podcast's RSS URL and abbreviation in the repository config."""
+    pods_config = load_json(APP_DIR / "pods.json", {})
+    if not isinstance(pods_config, dict):
+        return None
+    target_dir = podcast_dir.resolve()
+    for language_info in pods_config.values():
+        podcasts_config = language_info.get("podcasts", {}) if isinstance(language_info, dict) else {}
+        if not isinstance(podcasts_config, dict):
+            continue
+        for podcast_info in podcasts_config.values():
+            if not isinstance(podcast_info, (list, tuple)) or len(podcast_info) < 3:
+                continue
+            feed_url, abbreviation, configured_dir = podcast_info[:3]
+            configured_path = Path(str(configured_dir)).expanduser()
+            if not configured_path.is_absolute():
+                configured_path = APP_DIR / configured_path
+            # Match by resolved folder when possible, and by podcast abbreviation
+            # for pods.json paths that point to the original local machine.
+            if (configured_path.resolve() == target_dir
+                    or str(abbreviation).casefold() == podcast_dir.name.casefold()):
+                return str(feed_url), str(abbreviation)
+    return None
+
+
+@st.cache_data(ttl=900, show_spinner=False)
+def latest_episode_from_feed(feed_url: str, expected_date: str) -> tuple[str, str] | None:
+    """Return the enclosure URL for the feed item matching this episode's date."""
+    request = Request(feed_url, headers={"User-Agent": "Podler/1.0"})
+    with urlopen(request, timeout=20) as response:
+        parsed = feedparser.parse(response.read())
+    for entry in parsed.entries:
+        published = entry.get("published_parsed") or entry.get("updated_parsed")
+        entry_date = datetime(*published[:6]).strftime("%Y%m%d") if published else ""
+        if expected_date and entry_date and entry_date != expected_date:
+            continue
+        enclosures = entry.get("enclosures", [])
+        enclosure_url = next((item.get("href") for item in enclosures if item.get("href")), None)
+        if enclosure_url:
+            suffix = Path(urlparse(enclosure_url).path).suffix.lower() or ".mp3"
+            return enclosure_url, suffix
+    return None
+
+
+def episode_source(podcast_dir: Path) -> tuple[str | None, str | None]:
+    """Resolve the RSS enclosure URL for the episode represented by local text data."""
+    records = read_cards(podcast_dir)
+    expected_date = records[0]["date"].replace("::", "") if records else ""
+
+    feed_info = get_feed_info(podcast_dir)
+    if not feed_info:
+        return None, None
+    feed_url, abbreviation = feed_info
+    try:
+        feed_audio = latest_episode_from_feed(feed_url, expected_date)
+    except Exception:
+        return None, None
+    if feed_audio:
+        audio_url, suffix = feed_audio
+        filename = f"{expected_date}_{abbreviation}{suffix}" if expected_date else Path(urlparse(audio_url).path).name
+        return audio_url, filename
+    return None, None
 
 
 def read_cards(podcast_dir: Path) -> list[dict[str, str]]:
@@ -161,7 +224,7 @@ def write_selected(
     return requested
 
 
-def package_bytes(podcast_dir: Path, language: str) -> bytes:
+def package_bytes(podcast_dir: Path, language: str, source_audio: str) -> bytes:
     if language not in LANG_DECKS:
         raise ValueError(f"Anki export is not configured for language code {language!r}.")
     selected_dir = podcast_dir / "cards" / "selected"
@@ -170,60 +233,168 @@ def package_bytes(podcast_dir: Path, language: str) -> bytes:
         raise ValueError("Select at least one card first.")
 
     segments_dir = podcast_dir / "segs"
-    media_files = [
-        p for p in segments_dir.iterdir()
-        if p.is_file() and p.suffix.lower() in AUDIO_SUFFIXES
-    ] if segments_dir.is_dir() else []
-    model = genanki.Model(
-        1624306246154,
-        "Basic language + conjugation",
-        fields=ANKI_FIELDS,
-        templates=ANKI_TEMPLATES,
-        css=ANKI_CSS,
-    )
-    deck = genanki.Deck(secrets.randbelow((1 << 63) - 2) + 1, LANG_DECKS[language])
+    manifest = load_json(segments_dir / "segments.json", [])
+    if not isinstance(manifest, list):
+        manifest = []
+    segment_by_name = {
+        str(item.get("file", "")): item
+        for item in manifest
+        if isinstance(item, dict) and item.get("file")
+    }
 
+    # Generate every selected card's audio directly from its manifest timestamps.
+    # No source audio or segment clip is read from the local podcast directory.
+    selected_audio: dict[str, Path] = {}
+    clips_to_make: list[tuple[str, float, float]] = []
+    queued_names: set[str] = set()
     for card_path in selected_files:
         fields = card_path.read_text(encoding="utf-8").strip().split("\t")
         if len(fields) not in (10, 11):
             raise ValueError(f"Invalid card file format: {card_path.name}")
-        word, meaning, pos, gender, plural, regularity, conjugations, audio_name, sentence, date = fields[:10]
-        surface = fields[10] if len(fields) == 11 else word
-        sound = segments_dir / audio_name
-        if not sound.is_file():
-            raise FileNotFoundError(f"Pronunciation clip missing for {word!r}: {sound.name}")
-        styled_surface = f'<b><span style="color:green">{html.escape(surface)}</span></b>'
-        sentence = sentence.replace(surface, styled_surface, 1)
-        deck.add_note(genanki.Note(
-            model=model,
-            fields=[word, meaning, pos, gender, plural, regularity, conjugations,
-                    f"[sound:{sound.name}]", "", sentence],
-            tags=[date, podcast_dir.name.lower().replace(" ", "_")],
-        ))
+        audio_name = fields[7]
+        if Path(audio_name).name != audio_name:
+            raise ValueError(f"Invalid audio filename in {card_path.name}: {audio_name!r}")
+        segment = segment_by_name.get(audio_name)
+        if segment is None:
+            raise FileNotFoundError(
+                f"No clip named {audio_name!r} and no matching 'file' entry in segments.json."
+            )
+        if audio_name in queued_names:
+            continue
+        try:
+            start = float(segment["start"])
+            end = float(segment["end"])
+        except (KeyError, TypeError, ValueError) as exc:
+            raise ValueError(f"Invalid timestamps for segment {audio_name!r}.") from exc
+        if start < 0 or end <= start:
+            raise ValueError(f"Invalid time range for segment {audio_name!r}: {start}–{end}.")
+        clips_to_make.append((audio_name, start, end))
+        queued_names.add(audio_name)
 
-    package = genanki.Package(deck, media_files=media_files)
-    package.models = [model]
-    with tempfile.NamedTemporaryFile(suffix=".apkg", delete=False) as tmp:
-        temp_path = Path(tmp.name)
-    try:
+    with tempfile.TemporaryDirectory(prefix="podler_audio_") as work_dir:
+        work_path = Path(work_dir)
+        if clips_to_make:
+            try:
+                from pydub import AudioSegment
+            except ImportError as exc:
+                raise RuntimeError(
+                    "Generating missing clips requires pydub and FFmpeg. "
+                    "Ensure pydub and imageio-ffmpeg are in requirements.txt."
+                ) from exc
+            try:
+                import imageio_ffmpeg
+                AudioSegment.converter = imageio_ffmpeg.get_ffmpeg_exe()
+            except ImportError:
+                pass  # Fall back to a system FFmpeg installation.
+
+            suffix = Path(urlparse(source_audio).path).suffix or ".mp3"
+            episode_path = work_path / f"episode{suffix}"
+            request = Request(source_audio, headers={"User-Agent": "Podler/1.0"})
+            try:
+                with urlopen(request, timeout=60) as response, episode_path.open("wb") as out:
+                    shutil.copyfileobj(response, out)
+            except Exception as exc:
+                raise RuntimeError(f"Could not download episode audio: {exc}") from exc
+
+            # The downloader applies silence removal to German episodes
+            # before Whisper creates timestamps. Repeat it on this temporary
+            # download so the manifest timestamps still line up.
+            if language == "de":
+                try:
+                    from audio_desilencer import AudioProcessor
+                except ImportError as exc:
+                    raise RuntimeError(
+                        "German clips require audio_desilencer to reproduce the preprocessing "
+                        "used before transcription. Add it to requirements.txt."
+                    ) from exc
+                AudioProcessor(episode_path).process_audio(
+                    threshold="auto",
+                    min_silence_len=600,
+                    target_silence_len=150,
+                    output_format="mp3",
+                    output_folder=work_path,
+                )
+                cleaned_path = work_path / f"{episode_path.stem}_non_silent.mp3"
+                if not cleaned_path.is_file():
+                    raise RuntimeError("German silence removal did not produce the expected audio file.")
+                episode_path = cleaned_path
+
+            try:
+                episode = AudioSegment.from_file(str(episode_path))
+            except Exception as exc:
+                raise RuntimeError(
+                    "Could not decode the episode audio. Check the URL and ensure FFmpeg is available."
+                ) from exc
+            for audio_name, start, end in clips_to_make:
+                # Match the small padding used by transcripter.split_audio().
+                # NHK timestamps are relative to an episode trimmed by 60 s in
+                # downloader.py, so restore that offset against the RSS source.
+                source_offset = (
+                    60.0
+                    if language == "zh"
+                    and podcast_dir.name.casefold() == "nhk"
+                    else 0.0
+                )
+                start_ms = max(0, int((start + source_offset) * 1000) - 150)
+                end_ms = min(len(episode), int((end + source_offset) * 1000) + 500)
+                clip = episode[start_ms:end_ms]
+                if not len(clip):
+                    raise ValueError(f"Timestamp range is outside the episode for {audio_name!r}.")
+                generated_path = work_path / audio_name
+                output_format = generated_path.suffix.lower().lstrip(".") or "mp3"
+                try:
+                    clip.export(str(generated_path), format=output_format)
+                except Exception as exc:
+                    raise RuntimeError(f"Could not encode clip {audio_name!r}: {exc}") from exc
+                selected_audio[audio_name] = generated_path
+
+        model = genanki.Model(
+            1624306246154,
+            "Basic language + conjugation",
+            fields=ANKI_FIELDS,
+            templates=ANKI_TEMPLATES,
+            css=ANKI_CSS,
+        )
+        deck = genanki.Deck(secrets.randbelow((1 << 63) - 2) + 1, LANG_DECKS[language])
+
+        for card_path in selected_files:
+            fields = card_path.read_text(encoding="utf-8").strip().split("\t")
+            if len(fields) not in (10, 11):
+                raise ValueError(f"Invalid card file format: {card_path.name}")
+            word, meaning, pos, gender, plural, regularity, conjugations, audio_name, sentence, date = fields[:10]
+            surface = fields[10] if len(fields) == 11 else word
+            sound = selected_audio.get(audio_name)
+            if sound is None or not sound.is_file():
+                raise FileNotFoundError(f"Pronunciation clip missing for {word!r}: {audio_name}")
+            styled_surface = f'<b><span style="color:green">{html.escape(surface)}</span></b>'
+            sentence = sentence.replace(surface, styled_surface, 1)
+            deck.add_note(genanki.Note(
+                model=model,
+                fields=[word, meaning, pos, gender, plural, regularity, conjugations,
+                        f"[sound:{sound.name}]", "", sentence],
+                tags=[date, podcast_dir.name.lower().replace(" ", "_")],
+            ))
+
+        package = genanki.Package(deck, media_files=list(selected_audio.values()))
+        package.models = [model]
+        temp_path = work_path / "deck.apkg"
         package.write_to_file(str(temp_path))
         return temp_path.read_bytes()
-    finally:
-        temp_path.unlink(missing_ok=True)
 
 
 @st.cache_data(show_spinner=False)
-def cached_package(path: str, language: str, podcast: str,
+def cached_package(path: str, language: str, podcast: str, audio_source: str,
                    signature: tuple[tuple[str, int, int], ...]) -> bytes:
-    return package_bytes(Path(path), language)
+    return package_bytes(Path(path), language, audio_source)
 
 
 def package_signature(podcast_dir: Path, selected_names: set[str]) -> tuple[tuple[str, int, int], ...]:
     selected_dir = podcast_dir / "cards" / "selected"
     paths = [selected_dir / name for name in selected_names]
     segments_dir = podcast_dir / "segs"
-    if segments_dir.is_dir():
-        paths.extend(p for p in segments_dir.iterdir() if p.is_file() and p.suffix.lower() in AUDIO_SUFFIXES)
+    manifest_path = segments_dir / "segments.json"
+    if manifest_path.is_file():
+        paths.append(manifest_path)
     signature = []
     for path in sorted(paths):
         if path.is_file():
@@ -239,36 +410,35 @@ if not PODS_ROOT.is_dir():
     st.error(f"Podcast data folder not found: `{PODS_ROOT}`. Set `PODS_DIR` or put `pods` beside this app.")
     st.stop()
 
-podcasts: list[tuple[str, Path, Path]] = []
+podcasts: list[tuple[str, Path, str, str]] = []
 for language_dir in sorted(p for p in PODS_ROOT.iterdir() if p.is_dir()):
     for podcast_dir in sorted(p for p in language_dir.iterdir() if p.is_dir()):
-        # The transcriber now moves the original date_abbreviation audio file
-        # into the podcast directory and writes segs/segments.json beside it.
-        audio = find_audio(podcast_dir)
+        audio, audio_filename = episode_source(podcast_dir)
         manifest_path = podcast_dir / "segs" / "segments.json"
-        if audio is not None and manifest_path.is_file():
-            podcasts.append((language_dir.name, podcast_dir, audio))
+        if audio is not None and audio_filename and manifest_path.is_file():
+            podcasts.append((language_dir.name, podcast_dir, audio, audio_filename))
 if not podcasts:
-    st.warning("No processed podcasts found.")
+    st.warning("No processed podcasts with a matching RSS episode were found.")
     st.stop()
 
 def podcast_label(index: int) -> str:
-    language, podcast_dir, audio = podcasts[index]
-    date = audio.stem.split("_", 1)[0]
+    language, podcast_dir, _, audio_filename = podcasts[index]
+    date = Path(audio_filename).stem.split("_", 1)[0]
     return f"{language} · {podcast_dir.name} · {date}"
 
 choice = st.selectbox("Podcast", range(len(podcasts)), format_func=podcast_label)
-language, podcast_dir, source_audio = podcasts[choice]
+language, podcast_dir, source_audio, audio_filename = podcasts[choice]
 records = read_cards(podcast_dir)
 selected_names, selected_token_front = sync_selected(podcast_dir, records)
 manifest = load_json(podcast_dir / "segs" / "segments.json", [])
 if not isinstance(manifest, list):
     manifest = []
 audio_formats = {
-    ".mp3": "audio/mp3", ".m4a": "audio/mp4", ".wav": "audio/wav",
+    ".mp3": "audio/mpeg", ".m4a": "audio/mp4", ".wav": "audio/wav",
     ".flac": "audio/flac", ".ogg": "audio/ogg",
 }
-st.audio(source_audio, format=audio_formats[source_audio.suffix.lower()])
+audio_suffix = Path(audio_filename).suffix.lower()
+st.audio(str(source_audio), format=audio_formats.get(audio_suffix, "audio/mpeg"))
 
 cards_by_audio: dict[str, list[dict[str, str]]] = {}
 for record in records:
@@ -330,7 +500,9 @@ with actions_placeholder.container(border=True):
     if selected_names and language in LANG_DECKS:
         signature = package_signature(podcast_dir, selected_names)
         try:
-            package = cached_package(str(podcast_dir), language, podcast_dir.name, signature)
+            package = cached_package(
+                str(podcast_dir), language, podcast_dir.name, str(source_audio), signature
+            )
             col_download.download_button(
                 "Download Anki package",
                 data=package,
