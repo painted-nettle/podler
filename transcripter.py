@@ -250,7 +250,7 @@ for ep in to_process:
     print(f"Transcribing: {ep}", flush=True)
     # Write the transcript and timestamps after clearing the old files.
     result = transcribe_ep(pod_dir, ep)
-    save_timestamps(pod_dir, ep, result)
+    # save_timestamps(pod_dir, ep, result)
     split_audio(pod_dir, result, ep)
 
     ep.rename(pod_dir / ep.name)
