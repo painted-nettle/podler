@@ -1,1 +1,0 @@
-pays	country	noun	m	pays			36_La solidarité avec les survivants s'organise dans .mp3	La solidarité avec les survivants s'organise dans le pays.	2026::12::16	pays

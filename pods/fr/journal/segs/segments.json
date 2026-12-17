@@ -1,632 +1,716 @@
 [
   {
     "id": "1",
-    "text": "Merci d'écouter RFI, il est 17h à Paris, 16h en temps universel.",
-    "file": "1_Merci d'écouter RFI, il est 17h à Paris, 16h en te.mp3",
-    "start": 9.0,
-    "end": 13.4
+    "text": "Bonjour à toutes et à tous, soyez les bienvenus à l'écoute d'RFI, Radio France Internationale, en direct de Paris, il est 17h.",
+    "file": "1_Bonjour à toutes et à tous, soyez les bienvenus à .mp3",
+    "start": 0.0,
+    "end": 16.02
   },
   {
     "id": "2",
-    "text": "Le journal en français facile, Sophie Pouserat.",
-    "file": "2_Le journal en français facile, Sophie Pouserat.mp3",
-    "start": 15.44,
-    "end": 19.64
+    "text": "Le journal, le journal en français facile.",
+    "file": "2_Le journal, le journal en français facile.mp3",
+    "start": 17.6,
+    "end": 20.42
   },
   {
     "id": "3",
-    "text": "Lundi 14 décembre, l'actualité marquée d'abord par le début du sommet du G20 aux Etats-Unis.",
-    "file": "3_Lundi 14 décembre, l'actualité marquée d'abord par.mp3",
-    "start": 20.04,
-    "end": 26.86
+    "text": "Adrien Delgrange.",
+    "file": "3_Adrien Delgrange.mp3",
+    "start": 20.8,
+    "end": 21.82
   },
   {
     "id": "4",
-    "text": "On retrouvera notre correspondant sur place alors que la session plénière va bientôt commencer.",
-    "file": "4_On retrouvera notre correspondant sur place alors .mp3",
-    "start": 26.86,
-    "end": 32.26
+    "text": "Nous sommes le mercredi 16 décembre, voici les titres.",
+    "file": "4_Nous sommes le mercredi 16 décembre, voici les tit.mp3",
+    "start": 21.82,
+    "end": 25.76
   },
   {
     "id": "5",
-    "text": "On entendra aussi le soulagement en Israël.",
-    "file": "5_On entendra aussi le soulagement en Israël.mp3",
-    "start": 32.54,
-    "end": 35.98
+    "text": "Nouvel échange de prisonniers russes et ukrainiens, cette fois-ci sous les yeux d'un représentant de Donald Trump, Jared Kushner, ému que vous entendrez dans un instant.",
+    "file": "5_Nouvel échange de prisonniers russes et ukrainiens.mp3",
+    "start": 26.6,
+    "end": 38.6
   },
   {
     "id": "6",
-    "text": "Plus de trois ans après les attaques du 7 octobre, le nouveau gouvernement va créer une commission d'enquête indépendante.",
-    "file": "6_Plus de trois ans après les attaques du 7 octobre,.mp3",
-    "start": 36.14,
-    "end": 43.44
+    "text": "La guerre hybride où déstabiliser un pays sans forcément déclencher une guerre armée, expression souvent entendue et aujourd'hui expliquée dans le journal en français facile.",
+    "file": "6_La guerre hybride où déstabiliser un pays sans for.mp3",
+    "start": 39.08,
+    "end": 49.82
   },
   {
     "id": "7",
-    "text": "Dans ce journal, on s'intéressera aussi à la campagne présidentielle en France qui se poursuit dans les territoires d'outre-mer.",
-    "file": "7_Dans ce journal, on s'intéressera aussi à la campa.mp3",
-    "start": 43.86,
-    "end": 50.32
+    "text": "Dans l'actualité française, un pas de plus a été franchi aujourd'hui pour faire passer et pour faire adopter le budget du pays à l'Assemblée Nationale.",
+    "file": "7_Dans l'actualité française, un pas de plus a été f.mp3",
+    "start": 49.82,
+    "end": 60.04
   },
   {
     "id": "8",
-    "text": "La candidate d'extrême droite Marine Le Pen est arrivée à la réunion ce lundi.",
-    "file": "8_La candidate d'extrême droite Marine Le Pen est ar.mp3",
-    "start": 50.54,
-    "end": 55.38
+    "text": "Et puis enfin, un dernier mot de cinéma avec la sortie d'Avengers Doomsday.",
+    "file": "8_Et puis enfin, un dernier mot de cinéma avec la so.mp3",
+    "start": 60.120000000000005,
+    "end": 64.94
   },
   {
     "id": "9",
-    "text": "Et puis nous irons à Rome, la capitale italienne qui veut moderniser son image et montrer qu'elle a d'autres choses à offrir que les vestiges de l'Antiquité, vous l'entendrez.",
-    "file": "9_Et puis nous irons à Rome, la capitale italienne q.mp3",
-    "start": 55.38,
-    "end": 65.48
+    "text": "Voilà pour les titres, soyez les bienvenus.",
+    "file": "9_Voilà pour les titres, soyez les bienvenus.mp3",
+    "start": 65.34,
+    "end": 67.22
   },
   {
     "id": "10",
-    "text": "Direction les Etats-Unis pour débuter ce journal près de Miami, plus précisément pour le sommet du G20 qui réunit les représentants des pays membres.",
-    "file": "10_Direction les Etats-Unis pour débuter ce journal p.mp3",
-    "start": 68.12,
-    "end": 77.18
+    "text": "Il y a au moins un sujet où Vladimir Poutine et Volodymyr Zelensky se mettent d'accord, c'est l'échange de prisonniers près de la frontière biélorusse.",
+    "file": "10_Il y a au moins un sujet où Vladimir Poutine et Vo.mp3",
+    "start": 69.16,
+    "end": 78.8
   },
   {
     "id": "11",
-    "text": "Ils sont accueillis par le président américain Donald Trump dans une ambiance déjà crispée avec la participation à distance de Vladimir Poutine.",
-    "file": "11_Ils sont accueillis par le président américain Don.mp3",
-    "start": 77.18,
-    "end": 85.86
+    "text": "502 soldats de chaque camp ont été libérés aujourd'hui, après la libération hier de 1000 soldats.",
+    "file": "11_502 soldats de chaque camp ont été libérés aujourd.mp3",
+    "start": 78.8,
+    "end": 85.96
   },
   {
     "id": "12",
-    "text": "On retrouve notre correspondant sur place, Vincent Souriau.",
-    "file": "12_On retrouve notre correspondant sur place, Vincent.mp3",
-    "start": 85.98,
-    "end": 89.76
+    "text": "Cela fait donc 2000 prisonniers libérés en deux jours.",
+    "file": "12_Cela fait donc 2000 prisonniers libérés en deux jo.mp3",
+    "start": 86.47999999999999,
+    "end": 89.8
   },
   {
     "id": "13",
-    "text": "Vincent, le G20 entre dans le dur du sujet avec la session plénière, c'est-à-dire la réunion où tous les membres participent ensemble.",
-    "file": "13_Vincent, le G20 entre dans le dur du sujet avec la.mp3",
-    "start": 89.94,
-    "end": 97.86
+    "text": "Au total, 3400 libérations sont prévues, prévues par un accord conclu le mois dernier lors de négociations avec les Américains.",
+    "file": "13_Au total, 3400 libérations sont prévues, prévues p.mp3",
+    "start": 89.97999999999999,
+    "end": 99.32
   },
   {
     "id": "14",
-    "text": "Elle est sur le point de commencer.",
-    "file": "14_Elle est sur le point de commencer.mp3",
-    "start": 98.08,
-    "end": 99.68
+    "text": "Mais on ignore encore si la totalité des libérations prévues sera appliquée.",
+    "file": "14_Mais on ignore encore si la totalité des libératio.mp3",
+    "start": 99.38,
+    "end": 103.94
   },
   {
     "id": "15",
-    "text": "Vincent Souriau, notre correspondant aux Etats-Unis avec qui nous avons dû interrompre la lison pour des questions techniques.",
-    "file": "15_Vincent Souriau, notre correspondant aux Etats-Uni.mp3",
-    "start": 106.78,
-    "end": 114.44
+    "text": "Une chose est sûre, depuis deux jours, nous assistons à des images fortes de liberté retrouvée, de retrouvailles avec des proches.",
+    "file": "15_Une chose est sûre, depuis deux jours, nous assist.mp3",
+    "start": 103.94,
+    "end": 112.32
   },
   {
     "id": "16",
-    "text": "Veuillez nous en excuser.",
-    "file": "16_Veuillez nous en excuser.mp3",
-    "start": 114.64,
-    "end": 115.68
+    "text": "Sous les yeux aujourd'hui, je vous le disais, de deux représentants de Donald Trump, Steve Witkoff, Jared Kushner.",
+    "file": "16_Sous les yeux aujourd'hui, je vous le disais, de d.mp3",
+    "start": 112.9,
+    "end": 118.84
   },
   {
     "id": "17",
-    "text": "Plus de mille jours après le massacre du 7 octobre 2023, c'est dans l'actualité également, le gouvernement israélien a décidé, comme il l'avait promis, de créer une commission d'enquête indépendante avec des vrais pouvoirs.",
-    "file": "17_Plus de mille jours après le massacre du 7 octobre.mp3",
-    "start": 116.48,
-    "end": 131.9
+    "text": "Jared Kushner se dit ému devant ces prisonniers.",
+    "file": "17_Jared Kushner se dit ému devant ces prisonniers.mp3",
+    "start": 119.22,
+    "end": 122.06
   },
   {
     "id": "18",
-    "text": "Elle va examiner ce qui s'est passé pendant les dix ans qui se sont écoulés avant l'attaque du Hamas pour déterminer les failles dans le système de sécurité israélien.",
-    "file": "18_Elle va examiner ce qui s'est passé pendant les di.mp3",
-    "start": 132.04,
-    "end": 142.16
+    "text": "C'est très émouvant de rencontrer ces jeunes hommes qui, de toute évidence, se sont battus avec beaucoup de courage pendant la guerre.",
+    "file": "18_C'est très émouvant de rencontrer ces jeunes homme.mp3",
+    "start": 122.06,
+    "end": 132.1
   },
   {
     "id": "19",
-    "text": "Et pour beaucoup, c'est un soulagement.",
-    "file": "19_Et pour beaucoup, c'est un soulagement.mp3",
-    "start": 142.3,
-    "end": 144.46
+    "text": "Et puis le fait qu'ils aient pu rentrer chez eux, ça les rend heureux.",
+    "file": "19_Et puis le fait qu'ils aient pu rentrer chez eux, .mp3",
+    "start": 132.5,
+    "end": 135.2
   },
   {
     "id": "20",
-    "text": "À Jérusalem, les précisions de Frédéric Misselin.",
-    "file": "20_À Jérusalem, les précisions de Frédéric Misselin.mp3",
-    "start": 144.66,
-    "end": 147.54
+    "text": "Mais en les regardant, on voit bien ce qu'ils ont vécu.",
+    "file": "20_Mais en les regardant, on voit bien ce qu'ils ont .mp3",
+    "start": 135.34,
+    "end": 138.02
   },
   {
     "id": "21",
-    "text": "« Nous ne pouvons pas effacer les échecs, mais nous pouvons prendre nos responsabilités », a dit ce matin Gadi Eisenkot aux membres de son cabinet.",
-    "file": "21_« Nous ne pouvons pas effacer les échecs, mais nou.mp3",
-    "start": 147.54,
-    "end": 155.26
+    "text": "Et je pense qu'il est tout simplement essentiel de constater de ses propres yeux le véritable coup de cette guerre sur les êtres humains, sur les communautés, sur les gens.",
+    "file": "21_Et je pense qu'il est tout simplement essentiel de.mp3",
+    "start": 138.02,
+    "end": 146.34
   },
   {
     "id": "22",
-    "text": "Ils ont voté à l'unanimité la création d'une commission d'enquête sur le 7 octobre.",
-    "file": "22_Ils ont voté à l'unanimité la création d'une commi.mp3",
-    "start": 155.56,
-    "end": 160.92
+    "text": "Et il est vraiment important de mettre un terme à cette guerre.",
+    "file": "22_Et il est vraiment important de mettre un terme à .mp3",
+    "start": 146.72,
+    "end": 149.16000000000003
   },
   {
     "id": "23",
-    "text": "Sa composition sera formalisée par le président de la Cour suprême.",
-    "file": "23_Sa composition sera formalisée par le président de.mp3",
-    "start": 161.16,
-    "end": 164.82
+    "text": "J'exhorte la partie russe, ainsi que la partie ukrainienne et la partie européenne à sortir un peu de leur zone de confort.",
+    "file": "23_J'exhorte la partie russe, ainsi que la partie ukr.mp3",
+    "start": 149.66000000000003,
+    "end": 155.98000000000002
   },
   {
     "id": "24",
-    "text": "Benyamin Netanyahou avait toujours refusé cette enquête indépendante.",
-    "file": "24_Benyamin Netanyahou avait toujours refusé cette en.mp3",
-    "start": 165.14,
-    "end": 169.32
+    "text": "Prenons des risques, intensifions encore davantage notre engagement.",
+    "file": "24_Prenons des risques, intensifions encore davantage.mp3",
+    "start": 156.46,
+    "end": 159.86
   },
   {
     "id": "25",
-    "text": "De nombreuses familles d'otages, vivants ou décédés, attendaient donc impatiemment cette décision du nouveau gouvernement.",
-    "file": "25_De nombreuses familles d'otages, vivants ou décédé.mp3",
-    "start": 169.52,
-    "end": 175.6
+    "text": "Car nous voulons éviter que d'autres de ces jeunes hommes ne soient contraints de se rendre au front pour y mourir ou y être capturés, comme cela s'est produit jusqu'à présent.",
+    "file": "25_Car nous voulons éviter que d'autres de ces jeunes.mp3",
+    "start": 159.86,
+    "end": 168.60000000000002
   },
   {
     "id": "26",
-    "text": "Gildic Mann a perdu sa cousine, morte en captivité.",
-    "file": "26_Gildic Mann a perdu sa cousine, morte en captivité.mp3",
-    "start": 176.08,
-    "end": 179.38
+    "text": "Jared Kushner, le représentant de Donald Trump à la frontière biélorusse, aujourd'hui pour assister à ses échanges de prisonniers entre l'Ukraine et la Russie.",
+    "file": "26_Jared Kushner, le représentant de Donald Trump à l.mp3",
+    "start": 172.26000000000002,
+    "end": 181.92000000000002
   },
   {
     "id": "27",
-    "text": "« Le fait que nous ayons enfin une commission d'enquête est une excellente nouvelle.",
-    "file": "27_« Le fait que nous ayons enfin une commission d'en.mp3",
-    "start": 179.66,
-    "end": 184.72
+    "text": "Pendant ce temps-là, à Paris, Emmanuel Macron apporte une nouvelle fois son soutien à Volodymyr Zelensky.",
+    "file": "27_Pendant ce temps-là, à Paris, Emmanuel Macron appo.mp3",
+    "start": 181.92000000000002,
+    "end": 188.56
   },
   {
     "id": "28",
-    "text": "Elle aurait dû être mise en place le 8 octobre 2023.",
-    "file": "28_Elle aurait dû être mise en place le 8 octobre 202.mp3",
-    "start": 184.98,
-    "end": 188.1
+    "text": "Le président français et le président ukrainien se sont retrouvés aujourd'hui pour renforcer la défense de l'Ukraine face aux missiles russes.",
+    "file": "28_Le président français et le président ukrainien se.mp3",
+    "start": 188.56,
+    "end": 197.3
   },
   {
     "id": "29",
-    "text": "Je suis convaincu que si elle avait été lancée à cette date, les 46 otages qui ont été assassinés en captivité auraient pu être là.",
-    "file": "29_Je suis convaincu que si elle avait été lancée à c.mp3",
-    "start": 188.54,
-    "end": 196.86
+    "text": "Au cœur des discussions, fournir à l'Ukraine un nouveau système anti-missiles européen.",
+    "file": "29_Au cœur des discussions, fournir à l'Ukraine un no.mp3",
+    "start": 197.56,
+    "end": 202.52
   },
   {
     "id": "30",
-    "text": "Ce retard, à mon avis, a coûté des vies. » La sœur d'un autre otage, décédé, lui aussi, ajoute « Aucune commission ne ramènera mon frère, mais sa mort ne restera pas sans réponse. » Frédéric Mislin, Jérusalem RFI.",
-    "file": "30_Ce retard, à mon avis, a coûté des vies. » La sœur.mp3",
-    "start": 197.24,
-    "end": 210.52
+    "text": "D'ailleurs, Emmanuel Macron appelle les pays qui le peuvent à fournir à l'Ukraine ces intercepteurs de missiles.",
+    "file": "30_D'ailleurs, Emmanuel Macron appelle les pays qui l.mp3",
+    "start": 202.92000000000002,
+    "end": 208.82
   },
   {
     "id": "31",
-    "text": "Et dans l'actualité également, Israël, on l'a appris cet après-midi, participera à des pourparlers du Conseil de paix pour Gaza cette semaine à Abu Dhabi.",
-    "file": "31_Et dans l'actualité également, Israël, on l'a appr.mp3",
-    "start": 210.52,
-    "end": 220.24
+    "text": "Il précise qu'il y a aujourd'hui des pays qui en ont.",
+    "file": "31_Il précise qu'il y a aujourd'hui des pays qui en o.mp3",
+    "start": 209.12,
+    "end": 213.12
   },
   {
     "id": "32",
-    "text": "Vous l'avez sans doute vu dans l'actualité, cette explosion, cette série d'explosions en Serbie et des photos qui ont fait la une de la presse internationale.",
-    "file": "32_Vous l'avez sans doute vu dans l'actualité, cette .mp3",
-    "start": 220.58,
-    "end": 232.22
+    "text": "Il y en a sept pays européens qui sont en possession de ces intercepteurs.",
+    "file": "32_Il y en a sept pays européens qui sont en possessi.mp3",
+    "start": 213.34,
+    "end": 217.22
   },
   {
     "id": "33",
-    "text": "On y voit des maisons à moitié détruites, les toits des habitations dévastées ou encore des voitures brûlées, projetées par le souffle des déflagrations.",
-    "file": "33_On y voit des maisons à moitié détruites, les toit.mp3",
-    "start": 232.22,
-    "end": 241.94
+    "text": "Mais il y a aussi la Corée du Sud, le Japon, les Émirats Arabes Unis, l'Arabie Saoudite ou encore les Etats-Unis, indique le chef de l'État français.",
+    "file": "33_Mais il y a aussi la Corée du Sud, le Japon, les É.mp3",
+    "start": 217.22,
+    "end": 226.26
   },
   {
     "id": "34",
-    "text": "C'est face à ces terribles scènes que se retrouvent les habitants de Baric, petite ville serbe proche de la capitale, après une série d'explosions dans une usine d'explosifs ce samedi.",
-    "file": "34_C'est face à ces terribles scènes que se retrouven.mp3",
-    "start": 242.16,
-    "end": 253.2
+    "text": "Alors nous venons de parler d'une part des échanges de prisonniers, d'autre part du matériel nécessaire pour faire la guerre ou alors résister à l'ennemi.",
+    "file": "34_Alors nous venons de parler d'une part des échange.mp3",
+    "start": 226.4,
+    "end": 235.38
   },
   {
     "id": "35",
-    "text": "Les causes de la catastrophe sont toujours inconnues et le bilan humain s'élève maintenant à 14 morts et près de 1 800 blessés alors que la Serbie a décrété un deuil national de 3 jours.",
-    "file": "35_Les causes de la catastrophe sont toujours inconnu.mp3",
-    "start": 253.32,
-    "end": 265.18
+    "text": "Et puis il y a aussi toutes ces autres attaques destinées à déstabiliser l'autre de manière plus ou moins sournoise, car difficile à identifier.",
+    "file": "35_Et puis il y a aussi toutes ces autres attaques de.mp3",
+    "start": 235.38,
+    "end": 245.07999999999998
   },
   {
     "id": "36",
-    "text": "La solidarité avec les survivants s'organise dans le pays.",
-    "file": "36_La solidarité avec les survivants s'organise dans .mp3",
-    "start": 265.32,
-    "end": 268.4
+    "text": "On parle là de guerre hybride.",
+    "file": "36_On parle là de guerre hybride.mp3",
+    "start": 245.29999999999998,
+    "end": 246.96
   },
   {
     "id": "37",
-    "text": "D'après la Croix-Rouge, 6000 personnes ont été déplacées pour être mises en sécurité et des dons arrivent sous forme de colis alimentaires et de provisions d'eau.",
-    "file": "37_D'après la Croix-Rouge, 6000 personnes ont été dép.mp3",
-    "start": 269.0,
-    "end": 278.94
+    "text": "Jean-Baptiste Letondeur, bonjour.",
+    "file": "37_Jean-Baptiste Letondeur, bonjour.mp3",
+    "start": 247.62,
+    "end": 249.24
   },
   {
     "id": "38",
-    "text": "D'après les autorités, les enquêteurs devront attendre que les lieux des explosions ne soient plus dangereux avant de pouvoir y accéder pour déterminer les raisons de cette catastrophe.",
-    "file": "38_D'après les autorités, les enquêteurs devront atte.mp3",
-    "start": 279.52,
-    "end": 290.24
+    "text": "Bonjour Adrien, bonjour à tous.",
+    "file": "38_Bonjour Adrien, bonjour à tous.mp3",
+    "start": 249.48,
+    "end": 250.57999999999998
   },
   {
     "id": "39",
-    "text": "Et on retrouve notre correspondant aux Etats-Unis, Vincent Sourion, en direct du G20.",
-    "file": "39_Et on retrouve notre correspondant aux Etats-Unis,.mp3",
-    "start": 290.24,
-    "end": 295.66
+    "text": "Vous êtes l'un des rédacteurs en chef de Radio France Internationale.",
+    "file": "39_Vous êtes l'un des rédacteurs en chef de Radio Fra.mp3",
+    "start": 250.7,
+    "end": 253.38
   },
   {
     "id": "40",
-    "text": "Vincent, la réunion, la session plénière est donc sur le point de commencer ?",
-    "file": "40_Vincent, la réunion, la session plénière est donc .mp3",
-    "start": 295.84,
-    "end": 300.72
+    "text": "Et depuis ce matin, notre radio se penche sur ce sujet.",
+    "file": "40_Et depuis ce matin, notre radio se penche sur ce s.mp3",
+    "start": 254.01999999999998,
+    "end": 257.38
   },
   {
     "id": "41",
-    "text": "Oui Sophie, la photo de famille vient d'avoir lieu.",
-    "file": "41_Oui Sophie, la photo de famille vient d'avoir lieu.mp3",
-    "start": 301.62,
-    "end": 303.38
+    "text": "Alors, avant de l'illustrer avec Pierre-Olivier, Jean-Baptiste, la guerre hybride, ça veut dire quoi ?",
+    "file": "41_Alors, avant de l'illustrer avec Pierre-Olivier, J.mp3",
+    "start": 257.56,
+    "end": 263.28
   },
   {
     "id": "42",
-    "text": "Donald Trump flanqué à sa droite de Xi Jinping et à sa gauche de Recep Tayyip Erdogan, le président turc, entouré d'une trentaine de chefs d'État et de gouvernement, accueillis depuis ce matin sur l'une des propriétés de Donald Trump, juste à côté de Miami, le golfe de Doral.",
-    "file": "42_Donald Trump flanqué à sa droite de Xi Jinping et .mp3",
-    "start": 303.56,
-    "end": 316.1
+    "text": "Eh bien, c'est cette guerre d'un nouveau genre qu'RFI vous raconte au quotidien.",
+    "file": "42_Eh bien, c'est cette guerre d'un nouveau genre qu'.mp3",
+    "start": 263.28,
+    "end": 267.65999999999997
   },
   {
     "id": "43",
-    "text": "Immense complexe hôtelier où se tient ce G20 jusqu'à demain soir, mais paradoxalement, c'est un absent qui fait le plus parler de lui.",
-    "file": "43_Immense complexe hôtelier où se tient ce G20 jusqu.mp3",
-    "start": 316.90000000000003,
-    "end": 323.08
+    "text": "Elle ne se joue pas sur le champ de bataille, au sens militaire conventionnel du terme, mais sur d'autres fronts, sur le terrain de l'information, de la politique ou de l'économie, mais aussi dans le cyberespace.",
+    "file": "43_Elle ne se joue pas sur le champ de bataille, au s.mp3",
+    "start": 268.03999999999996,
+    "end": 281.08
   },
   {
     "id": "44",
-    "text": "C'est Vladimir Poutine qui n'a pas fait le déplacement, mais qui intervient en visioconférence juste après Donald Trump, numéro 2 dans l'ordre protocolaire.",
-    "file": "44_C'est Vladimir Poutine qui n'a pas fait le déplace.mp3",
-    "start": 323.2,
-    "end": 331.1
+    "text": "Les exemples sont multiples.",
+    "file": "44_Les exemples sont multiples.mp3",
+    "start": 281.2,
+    "end": 282.91999999999996
   },
   {
     "id": "45",
-    "text": "Cadeau du président américain à son homologue russe, qui le place tout en haut de la liste des intervenants, malgré le peu d'avancées sur le conflit en Ukraine.",
-    "file": "45_Cadeau du président américain à son homologue russ.mp3",
-    "start": 331.56,
-    "end": 339.98
+    "text": "Cyberattaque, sabotage en tout genre, espionnage, survol de drones.",
+    "file": "45_Cyberattaque, sabotage en tout genre, espionnage, .mp3",
+    "start": 283.35999999999996,
+    "end": 287.65999999999997
   },
   {
     "id": "46",
-    "text": "Bien sûr, pilule difficile à avaler pour les Européens qui sont présents ici, qui vont devoir écouter en silence la rhétorique de Moscou sur l'économie mondiale.",
-    "file": "46_Bien sûr, pilule difficile à avaler pour les Europ.mp3",
-    "start": 339.98,
-    "end": 347.94
+    "text": "La guerre hybride, elle s'installe dans notre vocabulaire et dans notre quotidien.",
+    "file": "46_La guerre hybride, elle s'installe dans notre voca.mp3",
+    "start": 288.2,
+    "end": 292.78
   },
   {
     "id": "47",
-    "text": "Européens qui ont promis ce matin par la voix du Premier ministre néerlandais de riposter à Vladimir Poutine.",
-    "file": "47_Européens qui ont promis ce matin par la voix du P.mp3",
-    "start": 348.4,
-    "end": 353.9
+    "text": "RFI et France Média Mondi consacrent une journée spéciale.",
+    "file": "47_RFI et France Média Mondi consacrent une journée s.mp3",
+    "start": 292.78,
+    "end": 296.73999999999995
   },
   {
     "id": "48",
-    "text": "Nous allons, a-t-il dit, rappeler que cette guerre a été déclenchée par la Russie, qu'elle peut prendre fin si les Russes déposent les armes.",
-    "file": "48_Nous allons, a-t-il dit, rappeler que cette guerre.mp3",
-    "start": 354.26,
-    "end": 361.2
+    "text": "Quels sont les acteurs de cette guerre hybride ?",
+    "file": "48_Quels sont les acteurs de cette guerre hybride.mp3",
+    "start": 296.79999999999995,
+    "end": 299.2
   },
   {
     "id": "49",
-    "text": "Et c'est un message, dit-il, ce dirigeant néerlandais, qui s'adresse aussi bien à Donald Trump qu'à Vladimir Poutine.",
-    "file": "49_Et c'est un message, dit-il, ce dirigeant néerland.mp3",
-    "start": 361.3,
-    "end": 367.2
+    "text": "Quelles sont leurs méthodes opérationnelles, leurs cibles, leurs objectifs ?",
+    "file": "49_Quelles sont leurs méthodes opérationnelles, leurs.mp3",
+    "start": 299.2,
+    "end": 303.76
   },
   {
     "id": "50",
-    "text": "Merci Vincent Souriau, en direct du G20 aux Etats-Unis, avec qui nous avons pu retrouver la connexion.",
-    "file": "50_Merci Vincent Souriau, en direct du G20 aux Etats-.mp3",
-    "start": 367.2,
-    "end": 373.62
+    "text": "Et quelles réponses y apporter, notamment sur le front de l'information ?",
+    "file": "50_Et quelles réponses y apporter, notamment sur le f.mp3",
+    "start": 303.76,
+    "end": 308.26
   },
   {
     "id": "51",
-    "text": "En France, l'actualité marquée par la tournée de Marine Le Pen qui se poursuit dans les territoires d'outre-mer.",
-    "file": "51_En France, l'actualité marquée par la tournée de M.mp3",
-    "start": 377.58000000000004,
-    "end": 383.86
+    "text": "C'est ce à quoi nous tentons de répondre tout au long de cette journée spéciale.",
+    "file": "51_C'est ce à quoi nous tentons de répondre tout au l.mp3",
+    "start": 308.26,
+    "end": 312.41999999999996
   },
   {
     "id": "52",
-    "text": "Après Mayotte, la candidate d'extrême droite à l'élection présidentielle est arrivée à la Réunion ce lundi, accueillie sur place par une cinquantaine de soutiens.",
-    "file": "52_Après Mayotte, la candidate d'extrême droite à l'é.mp3",
-    "start": 384.04,
-    "end": 393.72
+    "text": "Une guerre menée donc sur plusieurs fronts, vient de nous expliquer Jean-Baptiste Letondeur.",
+    "file": "52_Une guerre menée donc sur plusieurs fronts, vient .mp3",
+    "start": 312.53999999999996,
+    "end": 317.03999999999996
   },
   {
     "id": "53",
-    "text": "La manifestation contre son arrivée, elle, avait été interdite par la préfecture, mais les opposants se sont rassemblés.",
-    "file": "53_La manifestation contre son arrivée, elle, avait é.mp3",
-    "start": 393.72,
-    "end": 401.52
+    "text": "Pierre-Olivier, bonjour.",
+    "file": "53_Pierre-Olivier, bonjour.mp3",
+    "start": 317.11999999999995,
+    "end": 318.53999999999996
   },
   {
     "id": "54",
-    "text": "Malgré tout, un reportage de Lola Fourmi.",
-    "file": "54_Malgré tout, un reportage de Lola Fourmi.mp3",
-    "start": 401.86,
-    "end": 404.42
+    "text": "Bonjour.",
+    "file": "54_Bonjour.mp3",
+    "start": 318.7,
+    "end": 318.91999999999996
   },
   {
     "id": "55",
-    "text": "Une quinzaine de personnes ont tenté de s'approcher du hall de sortie de l'aéroport pour dénoncer l'arrivée de Marine Le Pen, mais elles ont été repoussées par les forces de l'ordre.",
-    "file": "55_Une quinzaine de personnes ont tenté de s'approche.mp3",
-    "start": 404.8,
-    "end": 412.24
+    "text": "Pour se défendre, prenons l'exemple de l'Union Européenne.",
+    "file": "55_Pour se défendre, prenons l'exemple de l'Union Eur.mp3",
+    "start": 318.92,
+    "end": 323.38
   },
   {
     "id": "56",
-    "text": "Les militants à Rennes se tenant pourtant à quelques mètres, ce que conteste Julien, un réunionnais.",
-    "file": "56_Les militants à Rennes se tenant pourtant à quelqu.mp3",
-    "start": 412.38,
-    "end": 417.44
+    "text": "A l'échelle de ce territoire, Pierre, expliquez-nous, dites-nous combien cette guerre, dite hybride, coûte-t-elle à l'Union Européenne ?",
+    "file": "56_A l'échelle de ce territoire, Pierre, expliquez-no.mp3",
+    "start": 323.48,
+    "end": 331.08000000000004
   },
   {
     "id": "57",
-    "text": "Je suis en colère, il y a quelqu'un qui représente un parti de fachos qui vient à la Réunion, et là on est derrière un périmètre, on ne peut pas manifester notre colère.",
-    "file": "57_Je suis en colère, il y a quelqu'un qui représente.mp3",
-    "start": 417.44,
-    "end": 426.54
+    "text": "Alors la diversité des actions de cette guerre qu'a listé Jean-Baptiste menée contre les intérêts européens, ventile, disperse les coûts entre réparation, perte d'activité pour les entreprises, dépenses de cybersécurité et conséquences économiques à l'échelle d'un pays.",
+    "file": "57_Alors la diversité des actions de cette guerre qu'.mp3",
+    "start": 331.08,
+    "end": 348.36
   },
   {
     "id": "58",
-    "text": "Alors que les petits militants du RN peuvent y aller tranquillement à l'aéroport avec leurs pancartes nausées abondent.",
-    "file": "58_Alors que les petits militants du RN peuvent y all.mp3",
-    "start": 426.74,
-    "end": 431.96
+    "text": "Il est donc assez difficile de chiffrer le coût de cette guerre hybride.",
+    "file": "58_Il est donc assez difficile de chiffrer le coût de.mp3",
+    "start": 348.88,
+    "end": 352.08
   },
   {
     "id": "59",
-    "text": "Nous sommes à la Réunion, nous sommes des descendants d'esclaves, on ne vaut pas cigarette de combat.",
-    "file": "59_Nous sommes à la Réunion, nous sommes des descenda.mp3",
-    "start": 432.22,
-    "end": 436.04
+    "text": "Cependant, quelques chiffres permettent d'avoir une idée de ce que représentent ces attaques hybrides.",
+    "file": "59_Cependant, quelques chiffres permettent d'avoir un.mp3",
+    "start": 352.08,
+    "end": 358.3
   },
   {
     "id": "60",
-    "text": "Une petite minorité de personnes créoles qui défendent ses intérêts, que tous les créoles sont dans ce sens-là.",
-    "file": "60_Une petite minorité de personnes créoles qui défen.mp3",
-    "start": 436.34,
-    "end": 442.1
+    "text": "Dans un rapport publié il y a un an, la Commission Européenne chiffrait, par exemple, à plus de 180 millions d'euros le prix des réparations et les pertes de bénéfices suite aux attaques sur le câble électrique Estlink 2.",
+    "file": "60_Dans un rapport publié il y a un an, la Commission.mp3",
+    "start": 358.46,
+    "end": 373.86
   },
   {
     "id": "61",
-    "text": "Moi je dis non, non et non !",
-    "file": "61_Moi je dis non, non et non !.mp3",
-    "start": 442.34,
-    "end": 444.08
+    "text": "C'est le câble qui relie la Finlande et l'Estonie pour y transférer de l'électricité.",
+    "file": "61_C'est le câble qui relie la Finlande et l'Estonie .mp3",
+    "start": 374.0,
+    "end": 378.5
   },
   {
     "id": "62",
-    "text": "Sur le rond-point extérieur, une cinquantaine de manifestants se sont réunis à l'appel de l'intersyndicale.",
-    "file": "62_Sur le rond-point extérieur, une cinquantaine de m.mp3",
-    "start": 444.08,
-    "end": 449.28
+    "text": "Ces attaques avaient eu lieu entre 2024 et 2025.",
+    "file": "62_Ces attaques avaient eu lieu entre 2024 et 2025.mp3",
+    "start": 378.88,
+    "end": 382.47999999999996
   },
   {
     "id": "63",
-    "text": "Parmi eux, Jean-Richard Palamas, secrétaire général de la CGT Réunion, qui conteste l'ambivalence de la députée frontiste.",
-    "file": "63_Parmi eux, Jean-Richard Palamas, secrétaire généra.mp3",
-    "start": 449.38,
-    "end": 456.28
+    "text": "Une détérioration attribuée à Moscou, mais qui n'est qu'une goutte d'eau parmi toutes les différentes formes d'attaques que subit l'Europe.",
+    "file": "63_Une détérioration attribuée à Moscou, mais qui n'e.mp3",
+    "start": 382.7,
+    "end": 390.78
   },
   {
     "id": "64",
-    "text": "Ben, dis à vous madame Le Pen, bienvenue, là où vous ne voulez pas être, tout ce qui est plurialité, t'as une passade.",
-    "file": "64_Ben, dis à vous madame Le Pen, bienvenue, là où vo.mp3",
-    "start": 456.76,
-    "end": 463.26
+    "text": "Plus récemment d'ailleurs, la cyberattaque iranienne sur les systèmes de réfrigération de 700 supermarchés en France aurait fait perdre jusqu'à 270 000 euros sur certains points de vente.",
+    "file": "64_Plus récemment d'ailleurs, la cyberattaque iranien.mp3",
+    "start": 390.78,
+    "end": 404.08
   },
   {
     "id": "65",
-    "text": "Ici on est dans un pays multiculturel, madame, multiculturel.",
-    "file": "65_Ici on est dans un pays multiculturel, madame, mul.mp3",
-    "start": 463.52,
-    "end": 468.88
+    "text": "Coût total estimé à plusieurs dizaines de millions d'euros.",
+    "file": "65_Coût total estimé à plusieurs dizaines de millions.mp3",
+    "start": 404.59999999999997,
+    "end": 408.84
   },
   {
     "id": "66",
-    "text": "Il y a toutes sortes de bâtiments.",
-    "file": "66_Il y a toutes sortes de bâtiments.mp3",
-    "start": 469.12,
-    "end": 470.42
+    "text": "Assez dommage.",
+    "file": "66_Assez dommage.mp3",
+    "start": 409.08,
+    "end": 409.65999999999997
   },
   {
     "id": "67",
-    "text": "Il y a trois bâtiments où elle ne va pas.",
-    "file": "67_Il y a trois bâtiments où elle ne va pas.mp3",
-    "start": 471.06,
-    "end": 472.42
+    "text": "S'ajoutent les dépenses en cybersécurité, notamment dans lesquelles les entreprises et les administrations investissent, mettent de plus en plus d'argent chaque année.",
+    "file": "67_S'ajoutent les dépenses en cybersécurité, notammen.mp3",
+    "start": 410.09999999999997,
+    "end": 419.03999999999996
   },
   {
     "id": "68",
-    "text": "Et aussi multiculturel, madame.",
-    "file": "68_Et aussi multiculturel, madame.mp3",
-    "start": 472.97999999999996,
-    "end": 477.44
+    "text": "Mais là encore, la discrétion est de mise.",
+    "file": "68_Mais là encore, la discrétion est de mise.mp3",
+    "start": 419.04,
+    "end": 421.98
   },
   {
     "id": "69",
-    "text": "C'est ça la France.",
-    "file": "69_C'est ça la France.mp3",
-    "start": 477.94,
-    "end": 478.64
+    "text": "Aucune entreprise du CAC 40 ne communique sur son budget cybersécurité.",
+    "file": "69_Aucune entreprise du CAC 40 ne communique sur son .mp3",
+    "start": 422.22,
+    "end": 427.04
   },
   {
     "id": "70",
-    "text": "Une famille d'une pancarte a été exultrée, manuintarie par la police, pendant que les militants RNE accueillaient la candidate au son de la Marseillaise et des tambours.",
-    "file": "70_Une famille d'une pancarte a été exultrée, manuint.mp3",
-    "start": 478.76,
-    "end": 486.98
+    "text": "Pierre-Olivier, dans votre journal en français facile.",
+    "file": "70_Pierre-Olivier, dans votre journal en français fac.mp3",
+    "start": 427.66,
+    "end": 430.32
   },
   {
     "id": "71",
-    "text": "La Réunion, Lola Fourni, RFI.",
-    "file": "71_La Réunion, Lola Fourni, RFI.mp3",
-    "start": 487.16,
-    "end": 489.04
+    "text": "Et si le sujet vous intéresse, si vous voulez poursuivre la réflexion, vous pouvez également vous rendre sur notre site internet rfi.fr.",
+    "file": "71_Et si le sujet vous intéresse, si vous voulez pour.mp3",
+    "start": 430.52000000000004,
+    "end": 439.16
   },
   {
     "id": "72",
-    "text": "Et puis je vous en parlais dans les titres.",
-    "file": "72_Et puis je vous en parlais dans les titres.mp3",
-    "start": 489.5,
-    "end": 491.88
+    "text": "Le journal en français facile.",
+    "file": "72_Le journal en français facile.mp3",
+    "start": 439.72,
+    "end": 442.02000000000004
   },
   {
     "id": "73",
-    "text": "Et si vous alliez visiter Rome, plus seulement pour ses ruines antiques, mais aussi pour sa modernité, c'est le message que veut faire passer la capitale italienne.",
-    "file": "73_Et si vous alliez visiter Rome, plus seulement pou.mp3",
-    "start": 492.04,
-    "end": 501.34
+    "text": "L'actualité au Brésil.",
+    "file": "73_L'actualité au Brésil.mp3",
+    "start": 442.44,
+    "end": 443.78000000000003
   },
   {
     "id": "74",
-    "text": "La mairie de Rome vient de lancer une grande campagne de promotion internationale pour sa nouvelle marque touristique, Roma, the infinite city, la ville éternelle en français.",
-    "file": "74_La mairie de Rome vient de lancer une grande campa.mp3",
-    "start": 501.56,
-    "end": 511.46
+    "text": "Les salariés vont pouvoir souffler un peu.",
+    "file": "74_Les salariés vont pouvoir souffler un peu.mp3",
+    "start": 444.08000000000004,
+    "end": 447.06
   },
   {
     "id": "75",
-    "text": "L'objectif est d'offrir une image plus contemporaine de la ville aux 3000 ans d'histoire et de cibler les visiteurs aisés.",
-    "file": "75_L'objectif est d'offrir une image plus contemporai.mp3",
-    "start": 511.68,
-    "end": 518.42
+    "text": "Le pays a décidé de mettre fin à la semaine de six jours de travail pour un seul jour de repos.",
+    "file": "75_Le pays a décidé de mettre fin à la semaine de six.mp3",
+    "start": 447.06,
+    "end": 453.56
   },
   {
     "id": "76",
-    "text": "Anne Lenir.",
-    "file": "76_Anne Lenir.mp3",
-    "start": 518.62,
-    "end": 519.16
+    "text": "Désormais, les travailleurs auront droit à deux jours de repos par semaine avec une réduction progressive du temps de travail et sans perte de salaire.",
+    "file": "76_Désormais, les travailleurs auront droit à deux jo.mp3",
+    "start": 454.2,
+    "end": 463.32
   },
   {
     "id": "77",
-    "text": "La chanson que vous entendez fait partie d'un album regroupant plusieurs titres dédiés à la ville éternelle.",
-    "file": "77_La chanson que vous entendez fait partie d'un albu.mp3",
-    "start": 522.82,
-    "end": 529.5
+    "text": "Un changement porté par le président brésilien.",
+    "file": "77_Un changement porté par le président brésilien.mp3",
+    "start": 463.84000000000003,
+    "end": 467.3
   },
   {
     "id": "78",
-    "text": "Il sera vendu en boutique avec d'autres objets, utiles ou futiles, de la ligne Roma, the infinite city.",
-    "file": "78_Il sera vendu en boutique avec d'autres objets, ut.mp3",
-    "start": 529.7,
-    "end": 537.08
+    "text": "Les hommes et les femmes ont besoin de se reposer pour travailler, mais surtout pour s'occuper de leur famille, a déclaré Lula.",
+    "file": "78_Les hommes et les femmes ont besoin de se reposer .mp3",
+    "start": 467.76,
+    "end": 474.42
   },
   {
     "id": "79",
-    "text": "La nouvelle identité touristique de la capitale.",
-    "file": "79_La nouvelle identité touristique de la capitale.mp3",
-    "start": 537.3,
-    "end": 540.16
+    "text": "L'actualité, elle est aussi cinématographique.",
+    "file": "79_L'actualité, elle est aussi cinématographique.mp3",
+    "start": 474.42,
+    "end": 477.42
   },
   {
     "id": "80",
-    "text": "Écharpe au logo de quartiers comme le testaccio qui préserve la tradition romaine, vêtements sportifs, lunettes de soleil, gourdes ou encore tasseuses et assiettes auxquelles s'ajoutera une collection capsule.",
-    "file": "80_Écharpe au logo de quartiers comme le testaccio qu.mp3",
-    "start": 540.16,
-    "end": 553.28
+    "text": "Depuis cette nuit, certains cinémas ont ouvert exceptionnellement à minuit leurs portes pour diffuser Avengers Doomsday.",
+    "file": "80_Depuis cette nuit, certains cinémas ont ouvert exc.mp3",
+    "start": 478.52000000000004,
+    "end": 486.42
   },
   {
     "id": "81",
-    "text": "Une griffe et un slogan « Eternal is just beginning » au cœur d'une campagne de promotion lancée dans une dizaine de pays dont les Etats-Unis et la France.",
-    "file": "81_Une griffe et un slogan « Eternal is just beginnin.mp3",
-    "start": 553.64,
-    "end": 564.0
+    "text": "C'est le grand retour de la saga Marvel.",
+    "file": "81_C'est le grand retour de la saga Marvel.mp3",
+    "start": 487.46000000000004,
+    "end": 489.42
   },
   {
     "id": "82",
-    "text": "Objectif, dépasser l'image uniquement antique de Rome pour séduire un tourisme de prestige, renflouer les caisses de la mairie et en finir avec les souvenirs contrefaits vendus à la sauvette.",
-    "file": "82_Objectif, dépasser l'image uniquement antique de R.mp3",
-    "start": 564.32,
-    "end": 576.9
+    "text": "Plus d'une trentaine de super-héros et de stars sont réunis pour l'occasion.",
+    "file": "82_Plus d'une trentaine de super-héros et de stars so.mp3",
+    "start": 490.18,
+    "end": 494.46000000000004
   },
   {
     "id": "83",
-    "text": "Tout un programme donc.",
-    "file": "83_Tout un programme donc.mp3",
-    "start": 577.16,
-    "end": 578.34
+    "text": "Sophie Torlotin.",
+    "file": "83_Sophie Torlotin.mp3",
+    "start": 494.78000000000003,
+    "end": 495.56
   },
   {
     "id": "84",
-    "text": "Mais d'après les prototypes présentés, les créations haut de gamme ne reflètent pas l'excellence du design italien.",
-    "file": "84_Mais d'après les prototypes présentés, les créatio.mp3",
-    "start": 578.6,
-    "end": 585.3
+    "text": "Quelque chose se prépare, quelque chose que nous ne pourrons peut-être pas empêcher.",
+    "file": "84_Quelque chose se prépare, quelque chose que nous n.mp3",
+    "start": 495.56,
+    "end": 501.28000000000003
   },
   {
     "id": "85",
-    "text": "Anne Lenir, Rome, RFI.",
-    "file": "85_Anne Lenir, Rome, RFI.mp3",
-    "start": 585.56,
-    "end": 587.76
+    "text": "Ce qui se prépare, c'est l'anéantissement total, non pas d'un monde, mais de trois.",
+    "file": "85_Ce qui se prépare, c'est l'anéantissement total, n.mp3",
+    "start": 502.34,
+    "end": 507.56
   },
   {
     "id": "86",
-    "text": "Et c'est ainsi que s'achève cette édition du journal En français facile.",
-    "file": "86_Et c'est ainsi que s'achève cette édition du journ.mp3",
-    "start": 588.08,
-    "end": 591.64
+    "text": "La planète des Avengers, celle des quatre fantastiques et celle des X-Men.",
+    "file": "86_La planète des Avengers, celle des quatre fantasti.mp3",
+    "start": 508.02,
+    "end": 512.9
   },
   {
     "id": "87",
-    "text": "Merci de l'avoir suivi.",
-    "file": "87_Merci de l'avoir suivi.mp3",
-    "start": 592.0,
-    "end": 593.72
+    "text": "Super-héros et mutants des différentes terres vont devoir faire équipe pour éviter l'apocalypse.",
+    "file": "87_Super-héros et mutants des différentes terres vont.mp3",
+    "start": 513.34,
+    "end": 519.7
   },
   {
     "id": "88",
-    "text": "Rendez-vous demain à 16h en temps universel pour un prochain journal.",
-    "file": "88_Rendez-vous demain à 16h en temps universel pour u.mp3",
-    "start": 593.92,
-    "end": 597.54
+    "text": "Si vous revenez, vous serez à jamais frères et sœurs.",
+    "file": "88_Si vous revenez, vous serez à jamais frères et sœu.mp3",
+    "start": 519.7,
+    "end": 525.34
   },
   {
     "id": "89",
-    "text": "Retrouvez l'intégralité des podcasts RFI sur l'application RFI Pure Radio.",
-    "file": "89_Retrouvez l'intégralité des podcasts RFI sur l'app.mp3",
-    "start": 600.68,
-    "end": 605.9
+    "text": "Avec Avengers Doomsday, les super-héros jouent leur survie aux propres comos figurés.",
+    "file": "89_Avec Avengers Doomsday, les super-héros jouent leu.mp3",
+    "start": 525.86,
+    "end": 531.82
   },
   {
     "id": "90",
-    "text": "Sous-titrage Société Radio-Canada www.frip砂ратьwit.com ...",
-    "file": "90_Sous-titrage Société Radio-Canada www.frip砂ратьwit.mp3",
-    "start": 608.16,
-    "end": 612.94
+    "text": "Après plusieurs revers au box-office, Marvel a en effet investi plus de 400 millions de dollars pour ce film, premier volet d'un diptyque.",
+    "file": "90_Après plusieurs revers au box-office, Marvel a en .mp3",
+    "start": 532.26,
+    "end": 540.5200000000001
+  },
+  {
+    "id": "91",
+    "text": "L'enjeu est donc à la fois commercial et existentiel.",
+    "file": "91_L'enjeu est donc à la fois commercial et existenti.mp3",
+    "start": 540.88,
+    "end": 544.38
+  },
+  {
+    "id": "92",
+    "text": "Le public sera-t-il au rendez-vous et demandeur des faits toujours plus spectaculaires et pyrotechniques ?",
+    "file": "92_Le public sera-t-il au rendez-vous et demandeur de.mp3",
+    "start": 544.38,
+    "end": 552.1
+  },
+  {
+    "id": "93",
+    "text": "Pour suivre pleinement l'intrigue, il faut avoir vu les films et les séries de la plateforme Disney+, dans un certain ordre.",
+    "file": "93_Pour suivre pleinement l'intrigue, il faut avoir v.mp3",
+    "start": 552.1,
+    "end": 559.54
+  },
+  {
+    "id": "94",
+    "text": "Les fans savent déjà qu'ils vont retrouver Captain America, l'un des personnages les plus populaires qui avait pourtant tiré sa révérence il y a sept ans.",
+    "file": "94_Les fans savent déjà qu'ils vont retrouver Captain.mp3",
+    "start": 560.0,
+    "end": 568.96
+  },
+  {
+    "id": "95",
+    "text": "De même, on sait que Robert Donnet Jr., qui interprétait Iron Man, figure au générique.",
+    "file": "95_De même, on sait que Robert Donnet Jr., qui interp.mp3",
+    "start": 568.96,
+    "end": 575.96
+  },
+  {
+    "id": "96",
+    "text": "Marvel n'a manifestement d'autre choix que la surenchère pour relancer la machine à succès.",
+    "file": "96_Marvel n'a manifestement d'autre choix que la sure.mp3",
+    "start": 576.4000000000001,
+    "end": 582.3000000000001
+  },
+  {
+    "id": "97",
+    "text": "Et juste après le journal en français facile, Annie Gassnier, bonjour.",
+    "file": "97_Et juste après le journal en français facile, Anni.mp3",
+    "start": 582.7,
+    "end": 586.14
+  },
+  {
+    "id": "98",
+    "text": "Bonjour Adrien.",
+    "file": "98_Bonjour Adrien.mp3",
+    "start": 586.32,
+    "end": 586.9000000000001
+  },
+  {
+    "id": "99",
+    "text": "On va parler de coupe intercontinentale.",
+    "file": "99_On va parler de coupe intercontinentale.mp3",
+    "start": 587.14,
+    "end": 589.14
+  },
+  {
+    "id": "100",
+    "text": "On en parlera effectivement parce que le match vient de débuter entre le PSG, les Mamelodies Sundar, mais on parlera aussi foot anglais, foot allemand.",
+    "file": "100_On en parlera effectivement parce que le match vie.mp3",
+    "start": 589.62,
+    "end": 596.38
+  },
+  {
+    "id": "101",
+    "text": "A tout de suite.",
+    "file": "101_A tout de suite.mp3",
+    "start": 596.7800000000001,
+    "end": 597.26
+  },
+  {
+    "id": "102",
+    "text": "Retrouvez l'intégralité des podcasts RFI sur l'application RFI Pure Radio.",
+    "file": "102_Retrouvez l'intégralité des podcasts RFI sur l'app.mp3",
+    "start": 598.96,
+    "end": 605.9000000000001
   }
 ]
