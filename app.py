@@ -243,7 +243,9 @@ labels = []
 podcasts = []
 for language_dir in sorted(p for p in PODS_ROOT.iterdir() if p.is_dir()):
     for podcast_dir in sorted(p for p in language_dir.iterdir() if p.is_dir()):
+        print(podcast_dir)
         if (podcast_dir / "cards").is_dir() or (podcast_dir / "segs" / "segments.json").is_file():
+            print([f.stem for f in podcast_dir.glob("*") if f.is_file() and f.suffix == ".mp3"])
             date, podcast_name = [f.stem for f in podcast_dir.glob("*") if f.is_file() and f.suffix == ".mp3"][0].split("_")
             labels.append((podcast_name, date))
             podcasts.append((language_dir.name, podcast_dir))
