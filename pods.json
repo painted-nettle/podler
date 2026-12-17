@@ -2,26 +2,46 @@
     "Chinese": {
         "code": "zh",
         "podcasts": {
-            "NHK": "https://www3.nhk.or.jp/rj/podcast/rss/chinese.xml",
-            "早安，台灣": "https://www.rti.org.tw/programpodcasturl?id=789"
+            "NHK": [
+                "https://www3.nhk.or.jp/rj/podcast/rss/chinese.xml",
+                "nhk",
+                "pods/zh/nhk"
+            ],
+            "早安，台灣": [
+                "https://www.rti.org.tw/programpodcasturl?id=789",
+                "zaoan",
+                "pods/zh/zaoan"
+            ]
         }
     },
     "French": {
         "code": "fr",
         "podcasts": {
-            "Journal en français facile": "https://www.rfi.fr/fr/podcasts/journal-français-facile/podcast"
+            "Journal en français facile": [
+                "https://www.rfi.fr/fr/podcasts/journal-français-facile/podcast",
+                "facile",
+                "pods/fr/facile"
+            ]
         }
     },
     "German": {
         "code": "de",
         "podcasts": {
-            "Langsam Gesprochene Nachrichten": "https://rss.dw.com/xml/DKpodcast_lgn_de"
+            "Langsam Gesprochene Nachrichten": [
+                "https://rss.dw.com/xml/DKpodcast_lgn_de",
+                "langsam",
+                "pods/de/langsam"
+            ]
         }
     },
     "Italian": {
         "code": "it",
         "podcasts": {
-            "Easy Italian News": "https://easyitaliannews.com/feed/"
+            "Easy Italian News": [
+                "https://easyitaliannews.com/feed/",
+                "easy",
+                "pods/it/easy"
+            ]
         }
     }
 }

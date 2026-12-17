@@ -2,6 +2,7 @@ from datetime import datetime
 import json
 from pathlib import Path
 
+import ablaut
 from mlconjug3 import Conjugator
 import pluralizefr
 import spacy
@@ -11,29 +12,31 @@ import sqlite3
 from tqdm import tqdm
 
 
-def build_word_segment_pairs(manifest_fn, stops_fn, nlp_fn):
+def build_word_segment_pairs(segments_file_fn, nlp_fn, i_fn):
     pairs = []
     token_id = 0
 
-    segments = json.loads(manifest_fn.read_text(encoding="utf-8"))
+    segments = json.loads(segments_file_fn.read_text(encoding="utf-8"))
 
-    for segment in tqdm(segments, position=1, desc="Processing segments...", leave=False):
+    for segment in tqdm(segments, desc=f"Building word-segment pairs for {i_fn}...", leave=False):
         context = segment["text"].strip()
         audio_filename = segment["file"]
         doc = nlp_fn(context)
 
         for token in doc:
             token_id += 1
+            surface = token.text.strip()
+            lemma = (token.lemma_ or "").strip() or surface
 
-            if token.text.isalpha() and token.text.casefold() not in stops_fn:
+            if surface.isalpha():
                 genders = token.morph.get("Gender")
                 gender = genders[0].lower()[0] if genders else ""
 
                 pairs.append([
                     audio_filename,
                     gender,
-                    token.lemma_,
-                    token.text,
+                    lemma,
+                    surface,
                     token.pos_,
                     context,
                     token_id,
@@ -107,12 +110,20 @@ def translate(lemma_fn, sentence_fn, pos_fn, source_fn, target_fn) -> str:
 def build_card(code_fn, cards_dir_fn, conjugator_fn, audio_filename_fn, gender_fn, lemma_fn, surface_fn, pos_fn,
                sentence_fn, translation_fn, irreg_verbs_fn, date_fn, token_id_fn):
     plural = pluralizefr.pluralize(lemma_fn) if pos_fn == "noun" and code_fn != "zh" else ""
-    regularity = "irreg" if lemma_fn in irreg_verbs_fn else ""
-    if pos_fn == "verb":
+    regularity = "irreg" if lemma_fn in irreg_verbs_fn and code_fn != "zh" else ""
+    if pos_fn == "verb" and code_fn != "zh":
         try:
-            conjugations = conjugator_fn.conjugate(lemma_fn)
-            result = conjugations["Indicatif"]["Présent"]
-            conjugations = ", ".join([i for i in result.values()])
+            if code_fn == "fr":
+                conjugations = conjugator_fn.conjugate(lemma_fn)
+                result = conjugations["Indicatif"]["Présent"]
+                conjugations = ", ".join([i for i in result.values()])
+            elif code_fn == "it":
+                conjugations = conjugator_fn.conjugate(lemma_fn)
+                result = conjugations["Indicativo"]["Indicativo presente"]
+                conjugations = ", ".join([i for i in result.values()])
+            elif code_fn == "de":
+                result = ablaut.conjugate(lemma_fn).present
+                conjugations = ", ".join([i for i in result.values()])
         except TypeError:
             conjugations = ""
     else:
@@ -190,52 +201,64 @@ cache.execute("""
 cache.commit()
 
 
-date = datetime.today().strftime("%Y::%m::%d")
-lang_codes = [l for l in Path("pods").glob("*") if l.is_dir() and "for_transcription" not in l.stem]
-to_process = list(lang_codes)
-conjugator = Conjugator()
-for code in lang_codes:
-    if not code.stem == "zh":
-        print(f"Processing {code}...")
-        irreg_verbs = pd.read_csv(f'linguistic_resources/{code.stem}_irregular_verbs.csv')
-        irreg_verbs = set(irreg_verbs["verb"])
-        stops = pd.read_csv(f'linguistic_resources/{code.stem}_stops.csv', sep=";")
-        stops = set(stops["token"])
-        lang = spacy_models[code.stem][0]
-        nlp = spacy.load(spacy_models[code.stem][1])
-        pods = [p for p in code.glob("*") if p.is_dir()]
-        for p in pods:
-            cards_dir = p / "cards"
-            cards_dir.mkdir(parents=True, exist_ok=True)
-            try:
-                ep = next((f for f in p.glob("*") if f.is_file() and f.suffix.lower() in audio_extensions))
-            except StopIteration:
-                continue
-            manifest_fn = p / "segs" / "segments.json"
-            word_segment_pairs = build_word_segment_pairs(manifest_fn, stops, nlp)
-
-            for pair in tqdm(word_segment_pairs, position=0, desc=f"Building word-segment pairs for {p.stem}"):
-                audio_filename, gender, lemma, surface, pos_tag, context, token_id = pair
-                translation = translate_cached(lemma, context, pos_tag, lang, "English")
-                pos = pos_dict.get(pos_tag, "other")
-
-                build_card(
-                    code.stem,
-                    cards_dir,
-                    conjugator,
-                    audio_filename,
-                    gender,
-                    lemma,
-                    surface,
-                    pos,
-                    context,
-                    translation,
-                    irreg_verbs,
-                    date,
-                    token_id,
-                )
+# date = datetime.today().strftime("%Y::%m::%d")
+# lang_codes = [l for l in Path("pods").glob("*") if l.is_dir() and "for_transcription" not in l.stem]
+# to_process = list(lang_codes)
+AUDIO_EXTENSIONS = {".mp3", ".m4a", ".wav", ".flac", ".ogg"}
 
 
-            selected_dir = cards_dir / "selected"
-            selected_dir.mkdir(parents=True, exist_ok=True)
+with open("pods.json", "r", encoding="utf-8") as file:
+    pod_info = json.load(file)
 
+for language, info in pod_info.items():
+    print(f"Processing {language}...")
+    lang_code = info["code"]
+    irreg_verbs = pd.read_csv(f'linguistic_resources/{lang_code}_irregular_verbs.csv')
+    irreg_verbs = set(irreg_verbs["verb"])
+    # stops = pd.read_csv(f'linguistic_resources/{lang_code}_stops.csv', sep=";")
+    # stops = set(stops["token"])
+    print("Loading Spacy model...")
+    nlp = spacy.load(spacy_models[lang_code][1])
+    to_build_cards_for = []
+    for key, value in info.items():
+        if key == "podcasts":
+            for k, v in value.items():
+                pod_dir = Path(v[2])
+                to_build_cards_for.append(pod_dir)
+    for i in to_build_cards_for:
+        cards_dir = i / "cards"
+        cards_dir.mkdir(parents=True, exist_ok=True)
+        try:
+            ep = [f for f in i.iterdir() if f.is_file() and f.suffix in AUDIO_EXTENSIONS][0]
+        except:
+            continue
+        segments_file = i / "segs/segments.json"
+        word_segment_pairs = build_word_segment_pairs(segments_file, nlp, i.stem)
+
+        date = ep.stem.split("_")[0]
+        date = date[:4] + "::" + date[4:6] + "::" + date[6:8]
+        for pair in tqdm(word_segment_pairs, desc=f"Building cards for {i.stem}"):
+            audio_filename, gender, lemma, surface, pos_tag, context, token_id = pair
+            translation = translate_cached(lemma, context, pos_tag, language, "English")
+            pos = pos_dict.get(pos_tag, "other")
+
+            if lang_code != "zh":
+                conjugator = Conjugator(language=lang_code)
+            else:
+                conjugator = ""
+
+            build_card(
+                lang_code,
+                cards_dir,
+                conjugator,
+                audio_filename,
+                gender,
+                lemma,
+                surface,
+                pos,
+                context,
+                translation,
+                irreg_verbs,
+                date,
+                token_id,
+            )

@@ -1,6 +1,3 @@
-# TO DO:
-# - Figure out why Chinese sound files don't get split properly
-
 import json
 import os
 from pathlib import Path
@@ -13,27 +10,57 @@ os.environ["MKL_NUM_THREADS"] = "1"
 os.environ["NUMBA_NUM_THREADS"] = "1"
 os.environ["PATH"] += os.pathsep + "/opt/homebrew/bin"
 
-import torch
-torch.set_num_threads(1)
-torch.set_num_interop_threads(1)
-
-import whisper
+from faster_whisper import WhisperModel
 from pydub import AudioSegment
 
-model = whisper.load_model("turbo", device="cpu")
+
+AUDIO_EXTENSIONS = {".mp3", ".m4a", ".wav", ".flac", ".ogg"}
+SENTENCE_ENDINGS = (".", "!", "?", "。", "！", "？")
+
+ZH_PAUSE_THRESHOLD = 0.2
+ZH_MAX_GROUP_DURATION = 8.0
+ZH_MAX_GROUP_CHARS = 15
+
+print("Loading Whisper model...")
+model = WhisperModel(
+    "turbo",
+    device="cpu",
+    compute_type="int8",
+)
 
 
 def transcribe_ep(pod_dir_fn, ep_fn):
-    result_fn = model.transcribe(
+    segment_generator, info_fn = model.transcribe(
         str(ep_fn),
-        verbose=False,
-        fp16=False
+        beam_size=5,
+        language=None,
+        vad_filter=False,
     )
 
-    file_destination = pod_dir_fn / ep_fn.stem[3:]
+    whisper_segments = list(segment_generator)
 
-    with open(file_destination.with_suffix(".txt"), "w", encoding="utf-8") as f:
-        f.write(result_fn["text"])
+    segments = [
+        {
+            "text": segment.text,
+            "start": float(segment.start),
+            "end": float(segment.end),
+        }
+        for segment in whisper_segments
+        if segment.text.strip()
+    ]
+
+    result_fn = {
+        "text": "".join(segment.text for segment in whisper_segments).strip(),
+        "segments": segments,
+        "language": info_fn.language,
+    }
+
+    file_destination = pod_dir_fn / ep_fn.stem
+    file_destination.with_suffix(".txt").write_text(
+        result_fn["text"],
+        encoding="utf-8",
+    )
+
     return result_fn
 
 
@@ -48,110 +75,113 @@ def save_timestamps(pod_dir_fn, ep_fn, result):
         timestamps.append({
             "text": text,
             "start": float(seg["start"]),
-            "end": float(seg["end"])
+            "end": float(seg["end"]),
         })
 
-    file_destination = pod_dir_fn / ep_fn.stem[3:]
-
-    with open(file_destination.with_suffix(".json"), "w", encoding="utf-8") as f:
-        json.dump(timestamps, f, ensure_ascii=False, indent=2)
+    file_destination = pod_dir_fn / ep_fn.stem
+    file_destination.with_suffix(".json").write_text(
+        json.dumps(timestamps, ensure_ascii=False, indent=2),
+        encoding="utf-8",
+    )
 
     print(f"Saved {len(timestamps)} timestamped segments.")
 
 
-def split_audio(pod_dir_fn, result, audio):
-    segmented_audio = AudioSegment.from_file(audio)
-    segmented_audio_dir = pod_dir_fn / 'segs'
-    os.makedirs(segmented_audio_dir, exist_ok=True)
-
-    segments = result["segments"]
+def group_segments(segments, language):
     combined = []
     sentence_start = None
     sentence_text = []
     previous_end = None
 
-    if ep.stem[:1] == "zh":
-        pause_threshold = 0.8
-
-        for seg in tqdm(segments):
-            text = seg["text"].strip()
-            if not text:
-                continue
-
-            if sentence_start is not None and previous_end is not None:
-                pause = seg["start"] - previous_end
-                if pause >= pause_threshold:
-                    combined.append({
-                        "start": sentence_start,
-                        "end": previous_end,
-                        "text": " ".join(sentence_text).strip(),
-                    })
-                    sentence_start = None
-                    sentence_text = []
-
-            if sentence_start is None:
-                sentence_start = seg["start"]
-
-            sentence_text.append(text)
-            previous_end = seg["end"]
-
-            grouped_text = " ".join(sentence_text).strip()
-            if grouped_text.endswith((".", "!", "?", "。", "！", "？")):
-                combined.append({
-                    "start": sentence_start,
-                    "end": seg["end"],
-                    "text": grouped_text,
-                })
-                sentence_start = None
-                sentence_text = []
-                previous_end = None
+    def flush(group_end):
+        nonlocal sentence_start, sentence_text
 
         if sentence_text:
             combined.append({
                 "start": sentence_start,
-                "end": previous_end,
-                "text": " ".join(sentence_text).strip(),
-            })
-    else:
-        for seg in tqdm(segments):
-            if sentence_start is None:
-                sentence_start = seg["start"]
-
-            sentence_text.append(seg["text"].strip())
-            text = " ".join(sentence_text).strip()
-
-            if text.endswith((".", "!", "?", "。", "！", "？")):
-                combined.append({
-                    "start": sentence_start,
-                    "end": seg["end"],
-                    "text": text,
-                })
-                sentence_start = None
-                sentence_text = []
-
-        if sentence_text:
-            combined.append({
-                "start": sentence_start,
-                "end": segments[-1]["end"],
+                "end": float(group_end),
                 "text": " ".join(sentence_text).strip(),
             })
 
+        sentence_start = None
+        sentence_text = []
+
+    for seg in tqdm(segments, desc="Grouping segments...", leave=False):
+        text = seg["text"].strip()
+        if not text:
+            continue
+
+        seg_start = float(seg["start"])
+        seg_end = float(seg["end"])
+
+        # For Chinese, a long pause ends the current group.
+        if (
+            language == "zh"
+            and sentence_text
+            and previous_end is not None
+            and seg_start - previous_end >= ZH_PAUSE_THRESHOLD
+        ):
+            flush(previous_end)
+
+        if sentence_start is None:
+            sentence_start = seg_start
+
+        sentence_text.append(text)
+        grouped_text = " ".join(sentence_text).strip()
+        ends_sentence = grouped_text.endswith(SENTENCE_ENDINGS)
+
+        if language == "zh":
+            duration = seg_end - sentence_start
+            reached_limit = (
+                duration >= ZH_MAX_GROUP_DURATION
+                or len(grouped_text) >= ZH_MAX_GROUP_CHARS
+            )
+
+            if ends_sentence or reached_limit:
+                flush(seg_end)
+        elif ends_sentence:
+            flush(seg_end)
+
+        previous_end = seg_end
+
+    if sentence_text:
+        flush(previous_end)
+
+    return combined
+
+
+def split_audio(pod_dir_fn, result, audio):
+    segmented_audio = AudioSegment.from_file(audio)
+    segmented_audio_dir = pod_dir_fn / "segs"
+    segmented_audio_dir.mkdir(parents=True, exist_ok=True)
+
+    combined = group_segments(result["segments"], result["language"])
     manifest = []
 
-    for i, seg in enumerate(tqdm(combined), start=1):
+    for i, seg in enumerate(
+        tqdm(combined, desc="Exporting audio clips..."),
+        start=1,
+    ):
         start_time = max(0, int(seg["start"] * 1000) - 150)
         end_time = min(len(segmented_audio), int(seg["end"] * 1000) + 500)
-        to_cut = segmented_audio[start_time:end_time]
+
+        if end_time <= start_time:
+            continue
 
         sample = seg["text"][:151].strip()
         sample = "".join(
-            c for c in sample
-            if c not in r'\/:*?"<>|'
+            character
+            for character in sample
+            if character not in r'\/:*?"<>|'
         ).rstrip(". ")
+
+        if not sample:
+            sample = f"segment_{i}"
 
         filename = f"{i}_{sample[:50]}.mp3"
         output_path = segmented_audio_dir / filename
-        to_cut.export(output_path, format="mp3")
+
+        segmented_audio[start_time:end_time].export(output_path, format="mp3")
 
         manifest.append({
             "id": str(i),
@@ -167,30 +197,48 @@ def split_audio(pod_dir_fn, result, audio):
         encoding="utf-8",
     )
 
+    print(f"Saved {len(manifest)} grouped audio segments.")
 
-audio_extensions = {".mp3", ".m4a", ".wav", ".flac", ".ogg"}
 
-pods_root = Path("pods")
+def find_podcast_dir(abbreviated_name, pod_info):
+    for entry in pod_info.values():
+        for info in entry.get("podcasts", {}).values():
+            if (
+                len(info) >= 3
+                and str(info[1]).lower() == abbreviated_name.lower()
+            ):
+                return Path(info[2])
 
-# to_transcribe = [
-#     p for p in pods_root.rglob("*")
-#     if p.is_file()
-#     and p.suffix.lower() in audio_extensions
-#     and not p.with_suffix(".json").exists()
-#     and "segs" not in p.relative_to(pods_root).parts[:-1]
-# ]
+    raise KeyError(
+        f"No podcast in pods.json matches abbreviation {abbreviated_name!r}"
+    )
+
+
+with open("pods.json", "r", encoding="utf-8") as file:
+    pod_info = json.load(file)
 
 transcription_dir = Path("pods/for_transcription")
+transcription_dir.mkdir(parents=True, exist_ok=True)
 
-to_transcribe = [
-    p for p in transcription_dir.rglob("*")
-]
+to_process = sorted(
+    path
+    for path in transcription_dir.iterdir()
+    if path.is_file()
+    and path.suffix.lower() in AUDIO_EXTENSIONS
+    and not path.name.startswith(".")
+)
 
-if len(list(to_transcribe)) > 0:
-    for ep in to_transcribe:
-        lang = ep.stem.split("_")[0].lower()
-        first_word = ep.stem.split("_")[2].lower()
-        pod_dir = pods_root / lang / first_word
+for ep in to_process:
+    name_parts = ep.stem.split("_")
+    if len(name_parts) < 2:
+        raise ValueError(
+            f"Expected a filename like '20261216_zaoan.mp3'; got {ep.name!r}"
+        )
+
+    # Filenames are now date_abbreviation, with no language code prefix.
+    abbreviated_name = name_parts[1].lower()
+    pod_dir = find_podcast_dir(abbreviated_name, pod_info)
+    if pod_dir.exists():
         print(f"Clearing old episodes from {pod_dir}...")
         for child in pod_dir.iterdir():
             if child.is_dir() and not child.is_symlink():
@@ -198,11 +246,11 @@ if len(list(to_transcribe)) > 0:
             else:
                 child.unlink()
 
-        print(f"Transcribing: {ep}", flush=True)
-        print("Model device:", model.device, flush=True)
+    pod_dir.mkdir(parents=True, exist_ok=True)
+    print(f"Transcribing: {ep}", flush=True)
+    # Write the transcript and timestamps after clearing the old files.
+    result = transcribe_ep(pod_dir, ep)
+    save_timestamps(pod_dir, ep, result)
+    split_audio(pod_dir, result, ep)
 
-        if not ep.stem.startswith("."):
-            result = transcribe_ep(pod_dir, ep)
-            save_timestamps(pod_dir, ep, result)
-            split_audio(pod_dir, result, ep)
-            ep.rename(pod_dir / ep.name)
+    ep.rename(pod_dir / ep.name)
