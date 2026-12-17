@@ -232,8 +232,8 @@ def package_bytes(podcast_dir: Path, language: str, source_audio: str) -> bytes:
     if not selected_files:
         raise ValueError("Select at least one card first.")
 
-    segments_dir = podcast_dir / "segs"
-    manifest = load_json(segments_dir / "segments.json", [])
+    segments_file = podcast_dir / "segments.json"
+    manifest = load_json(segments_file, [])
     if not isinstance(manifest, list):
         manifest = []
     segment_by_name = {
@@ -391,10 +391,9 @@ def cached_package(path: str, language: str, podcast: str, audio_source: str,
 def package_signature(podcast_dir: Path, selected_names: set[str]) -> tuple[tuple[str, int, int], ...]:
     selected_dir = podcast_dir / "cards" / "selected"
     paths = [selected_dir / name for name in selected_names]
-    segments_dir = podcast_dir / "segs"
-    manifest_path = segments_dir / "segments.json"
-    if manifest_path.is_file():
-        paths.append(manifest_path)
+    segments_file = podcast_dir / "segments.json"
+    if segments_file.is_file():
+        paths.append(segments_file)
     signature = []
     for path in sorted(paths):
         if path.is_file():
@@ -414,8 +413,8 @@ podcasts: list[tuple[str, Path, str, str]] = []
 for language_dir in sorted(p for p in PODS_ROOT.iterdir() if p.is_dir()):
     for podcast_dir in sorted(p for p in language_dir.iterdir() if p.is_dir()):
         audio, audio_filename = episode_source(podcast_dir)
-        manifest_path = podcast_dir / "segs" / "segments.json"
-        if audio is not None and audio_filename and manifest_path.is_file():
+        segments_path = podcast_dir / "segments.json"
+        if audio is not None and audio_filename and segments_path.is_file():
             podcasts.append((language_dir.name, podcast_dir, audio, audio_filename))
 if not podcasts:
     st.warning("No processed podcasts with a matching RSS episode were found.")
@@ -430,9 +429,9 @@ choice = st.selectbox("Podcast", range(len(podcasts)), format_func=podcast_label
 language, podcast_dir, source_audio, audio_filename = podcasts[choice]
 records = read_cards(podcast_dir)
 selected_names, selected_token_front = sync_selected(podcast_dir, records)
-manifest = load_json(podcast_dir / "segs" / "segments.json", [])
-if not isinstance(manifest, list):
-    manifest = []
+segments_file = load_json(podcast_dir / "segments.json", [])
+if not isinstance(segments_file, list):
+    segments_file = []
 audio_formats = {
     ".mp3": "audio/mpeg", ".m4a": "audio/mp4", ".wav": "audio/wav",
     ".flac": "audio/flac", ".ogg": "audio/ogg",
@@ -444,7 +443,7 @@ cards_by_audio: dict[str, list[dict[str, str]]] = {}
 for record in records:
     cards_by_audio.setdefault(record["audio_file"], []).append(record)
 segments_payload = []
-for item in manifest:
+for item in segments_file:
     audio_name = str(item.get("file", ""))
     text = str(item.get("text", "")).strip()
     if not text:

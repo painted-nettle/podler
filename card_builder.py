@@ -1,3 +1,4 @@
+import shutil
 from datetime import datetime
 import json
 from pathlib import Path
@@ -232,7 +233,8 @@ for language, info in pod_info.items():
             ep = [f for f in i.iterdir() if f.is_file() and f.suffix in AUDIO_EXTENSIONS][0]
         except:
             continue
-        segments_file = i / "segs/segments.json"
+        segments_dir = i / "segs"
+        segments_file = segments_dir / "segments.json"
         word_segment_pairs = build_word_segment_pairs(segments_file, nlp, i.stem)
 
         date = ep.stem.split("_")[0]
@@ -262,3 +264,7 @@ for language, info in pod_info.items():
                 date,
                 token_id,
             )
+
+        ep.unlink()
+        segments_file.rename(i / "segments.json")
+        shutil.rmtree(segments_dir)

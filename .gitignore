@@ -1,9 +1,4 @@
-
 venv/
-linguistic_resoucrse/.DS_Store
-pods/.DS_Store
-pods/de/.DS_Store
-.idea/.DS_Store
+pods/for_transcription
 
-.DS_Store
-local_podcast_web_app/
+
