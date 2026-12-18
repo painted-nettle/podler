@@ -8,6 +8,7 @@ import shutil
 import tempfile
 from datetime import datetime
 from pathlib import Path
+import requests as rq
 from typing import Any
 from urllib.parse import urlparse
 from urllib.request import Request, urlopen
@@ -87,9 +88,7 @@ def get_feed_info(podcast_dir: Path) -> tuple[str, str] | None:
 @st.cache_data(ttl=900, show_spinner=False)
 def latest_episode_from_feed(feed_url: str, expected_date: str) -> tuple[str, str] | None:
     """Return the enclosure URL for the feed item matching this episode's date."""
-    request = Request(feed_url, headers={"User-Agent": "Podler/1.0"})
-    with urlopen(request, timeout=20) as response:
-        parsed = feedparser.parse(response.read())
+    parsed = feedparser.parse(feed_url)
     for entry in parsed.entries:
         published = entry.get("published_parsed") or entry.get("updated_parsed")
         entry_date = datetime(*published[:6]).strftime("%Y%m%d") if published else ""
@@ -112,9 +111,12 @@ def episode_source(podcast_dir: Path) -> tuple[str | None, str | None]:
     if not feed_info:
         return None, None
     feed_url, abbreviation = feed_info
+    print("1. Feed URL:", feed_url)
+    print("2. Abbreviation:", abbreviation)
     try:
         feed_audio = latest_episode_from_feed(feed_url, expected_date)
     except Exception:
+        print(f"No feed audio for {podcast_dir}")
         return None, None
     if feed_audio:
         audio_url, suffix = feed_audio
