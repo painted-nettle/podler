@@ -29,7 +29,7 @@ model = WhisperModel(
 )
 
 
-def transcribe_ep(pod_dir_fn, ep_fn, language_fn):
+def transcribe_ep(ep_fn, language_fn):
     segment_generator, info_fn = model.transcribe(
         str(ep_fn),
         beam_size=5,
@@ -54,12 +54,6 @@ def transcribe_ep(pod_dir_fn, ep_fn, language_fn):
         "segments": segments,
         "language": info_fn.language,
     }
-
-    # file_destination = pod_dir_fn / ep_fn.stem
-    # file_destination.with_suffix(".txt").write_text(
-    #     result_fn["text"],
-    #     encoding="utf-8",
-    # )
 
     return result_fn
 
