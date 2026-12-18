@@ -1,16 +1,16 @@
-import pathlib
-
 import certifi
+import csv
 from datetime import datetime
 import json
 import os
-from pathlib import Path
+from pathlib import Path, PosixPath
 import time
 from urllib.parse import urlparse
 
 import feedparser.util
 from audio_desilencer import AudioProcessor
 import feedparser as fp
+import pandas as pd
 from pydub import AudioSegment
 import requests as rq
 from tqdm import tqdm
@@ -38,64 +38,42 @@ def remove_silences(audio_fn):
     Path(audio_fn.parent / f"{audio_fn.stem}_silent.mp3").unlink()
 
 
-def check_new_eps(url_fn: str, pod_dir_fn: pathlib.PosixPath) -> feedparser.util.FeedParserDict:
-    parsed_result = fp.parse(url_fn)
-    if not parsed_result.entries:
+def check_new_eps(url_fn: str):
+    parsed = fp.parse(url_fn)
+
+    if not parsed.entries:
         print(f"No entries in RSS for {url_fn}")
-        return ""
-    feed_entry = parsed_result.entries[0]
-    if not feed_entry.enclosures:
+        return None
+
+    entry = parsed.entries[0]  # Assumes the feed puts its latest episode first.
+    if not entry.enclosures:
         print(f"No enclosures found in {url_fn}")
-        return ""
-    latest_feed_date = (
-            feed_entry.get("published_parsed")
-            or feed_entry.get("updated_parsed")
-    )
-    latest_feed_date = (
-        datetime(*latest_feed_date[:6]).date()
-        if latest_feed_date
-        else None
-    )
-    existing_dates = []
-    for audio_file in [p for p in pod_dir_fn.iterdir() if p.is_file() and p.suffix.lower() in AUDIO_EXTENSIONS]:
-        date_part = audio_file.stem.split("_", 1)[0]
-        try:
-            existing_dates.append(datetime.strptime(date_part, "%Y%m%d").date())
-        except ValueError:
-            continue
-    latest_existing_date = max(existing_dates, default=None)
-    needs_download = (
-            latest_feed_date is None
-            or latest_existing_date is None
-            or latest_feed_date > latest_existing_date
-    )
-    if not needs_download:
-        return ""
-    else:
-        return parsed_result
+        return None
+
+    return entry
 
 
-def get_audio(rss_result_fn, full_name_fn, abbreviated_name_fn, transcription_dir_fn, lang_code_fn):
-    rss_result_fn = rss_result_fn.entries[0]
-    latest_feed_date = (
-            rss_result_fn.get("published_parsed")
-            or rss_result_fn.get("updated_parsed")
+def get_audio(entry, full_name_fn, abbreviated_name_fn, transcription_dir_fn, lang_code_fn):
+    published = entry.get("published_parsed") or entry.get("updated_parsed")
+    episode_date = time.strftime("%Y%m%d", published) if published else ""
+
+    enclosure_url = entry.enclosures[0].href
+    episode_key = entry.get("id") or enclosure_url
+
+    extension = Path(urlparse(enclosure_url).path).suffix.lower() or ".mp3"
+    output_path = transcription_dir_fn / (
+        f"{episode_date}_{abbreviated_name_fn}{extension}"
     )
-    latest_feed_date = time.strftime("%Y%m%d", latest_feed_date)
 
-    rss_result_fn = rss_result_fn.enclosures[0].href
-
-    extension = Path(urlparse(rss_result_fn).path).suffix.lower() or ".mp3"
-    output_path = transcription_dir_fn / f"{latest_feed_date}_{abbreviated_name_fn}{extension}"
     if output_path.exists():
-        print(f"Latest episode for {full_name_fn} already downloaded and ready for transcription.")
-        return
-    else:
-        print(f"New episode for {full_name} found. Downloading...")
+        print(f"Latest episode for {full_name_fn} is already downloaded.")
+        return episode_key, episode_date, output_path
+
+    print(f"New episode for {full_name_fn} found. Downloading...")
     temp_path = output_path.with_suffix(".part")
 
     try:
-        with rq.get(rss_result_fn, stream=True, timeout=(10, 60)) as response:
+        with rq.get(enclosure_url, stream=True, timeout=(10, 60)) as response:
             response.raise_for_status()
             total = int(response.headers.get("content-length", 0)) or None
 
@@ -129,12 +107,20 @@ def get_audio(rss_result_fn, full_name_fn, abbreviated_name_fn, transcription_di
         sound = sound.set_channels(1)
         sound.export(output_path, format="mp3")
 
+    return episode_key, episode_date, output_path
+
 
 AUDIO_EXTENSIONS = {".mp3", ".m4a", ".wav", ".flac", ".ogg"}
 with open("pods.json", "r", encoding="utf-8") as file:
     pod_info = json.load(file)
 transcription_dir = Path("pods/for_transcription")
 transcription_dir.mkdir(parents=True, exist_ok=True)
+csv_path = Path("pod_states.csv")
+if csv_path.exists():
+    df = pd.read_csv(csv_path)
+else:
+    df = pd.DataFrame(columns=["podcast", "filename", "date", "episode_key", "status"])
+
 
 for key in pod_info.keys():
     print(f"Getting {key} pods...")
@@ -145,9 +131,39 @@ for key in pod_info.keys():
         pod_dir = Path(pod_dir)
         pod_dir.mkdir(parents=True, exist_ok=True)
         print(f"Checking if {full_name} is up to date...")
-        rss_result = check_new_eps(url, pod_dir)
-        if rss_result:
-            get_audio(rss_result, full_name, abbreviated_name, transcription_dir, lang_code)
+        entry = check_new_eps(url)
+        if entry is None:
+            continue
+        enclosure_url = entry.enclosures[0].href
+        episode_key = entry.get("id") or enclosure_url
+        matching_rows = df[
+            (df["podcast"] == full_name)
+            & (df["episode_key"].astype(str) == str(episode_key))
+            ]
+        if not matching_rows.empty:
+            status = str(matching_rows.iloc[-1]["status"])
         else:
-            print(f"No newer-dated episode for {full_name}. Skipping...")
+            status = ""
+        if status == "completed":
+            print(f"Latest episode for {full_name} is already completed.")
+            continue
+        if status in {"downloaded", "transcribed"}:
+            print(f"Latest episode for {full_name} is already {status}.")
+            continue
+        episode_key, date, filename = get_audio(
+            entry,
+            full_name,
+            abbreviated_name,
+            transcription_dir,
+            lang_code,
+        )
+        df.loc[len(df)] = {
+            "podcast": full_name,
+            "filename": filename,
+            "date": date,
+            "episode_key": episode_key,
+            "status": "downloaded",
+        }
+        df.to_csv(csv_path, index=False)
+
 

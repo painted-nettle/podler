@@ -211,6 +211,19 @@ AUDIO_EXTENSIONS = {".mp3", ".m4a", ".wav", ".flac", ".ogg"}
 with open("pods.json", "r", encoding="utf-8") as file:
     pod_info = json.load(file)
 
+csv_path = Path("pod_states.csv")
+states = pd.read_csv(csv_path, dtype=str).fillna("")
+states["status"] = states["status"].str.strip()
+
+
+def matching_rows(episode_path):
+    return states.index[
+        states["filename"].map(
+            lambda value: Path(value).name == episode_path.name
+        )
+    ]
+
+
 for language, info in pod_info.items():
     print(f"Processing {language}...")
     lang_code = info["code"]
@@ -233,6 +246,14 @@ for language, info in pod_info.items():
             ep = [f for f in i.iterdir() if f.is_file() and f.suffix in AUDIO_EXTENSIONS][0]
         except:
             continue
+
+        rows = matching_rows(ep)
+
+        if len(rows) == 0 or states.loc[rows[-1], "status"] != "transcribed":
+            print(f"Skipping {ep.name}: no transcribed status in CSV.")
+            continue
+
+        state_index = rows[-1]
         segments_dir = i / "segs"
         segments_file = segments_dir / "segments.json"
         word_segment_pairs = build_word_segment_pairs(segments_file, nlp, i.stem)
@@ -268,3 +289,6 @@ for language, info in pod_info.items():
         ep.unlink()
         segments_file.rename(i / "segments.json")
         shutil.rmtree(segments_dir)
+
+        states.loc[state_index, "status"] = "completed"
+        states.to_csv(csv_path, index=False)

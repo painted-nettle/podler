@@ -3,6 +3,7 @@ import os
 from pathlib import Path
 import shutil
 
+import pandas as pd
 from tqdm import tqdm
 
 os.environ["OMP_NUM_THREADS"] = "1"
@@ -215,6 +216,19 @@ with open("pods.json", "r", encoding="utf-8") as file:
 transcription_dir = Path("pods/for_transcription")
 transcription_dir.mkdir(parents=True, exist_ok=True)
 
+csv_path = Path("pod_states.csv")
+states = pd.read_csv(csv_path, dtype=str).fillna("")
+states["status"] = states["status"].str.strip()
+
+
+def matching_rows(episode_path):
+    return states.index[
+        states["filename"].map(
+            lambda value: Path(value).name == episode_path.name
+        )
+    ]
+
+
 to_process = sorted(
     path
     for path in transcription_dir.iterdir()
@@ -242,10 +256,21 @@ for ep in to_process:
                 child.unlink()
 
     pod_dir.mkdir(parents=True, exist_ok=True)
+    rows = matching_rows(ep)
+    if len(rows) == 0 or states.loc[rows[-1], "status"] != "downloaded":
+        print(f"Skipping {ep.name}: no downloaded status in CSV.")
+        continue
     print(f"Transcribing: {ep}", flush=True)
     # Write the transcript and timestamps after clearing the old files.
-    result = transcribe_ep(pod_dir, ep, language)
+    result = transcribe_ep(ep, language)
     # save_timestamps(pod_dir, ep, result)
     split_audio(pod_dir, result, ep)
 
+    state_index = rows[-1]
+
+    # Existing transcription and segment creation code...
+
     ep.rename(pod_dir / ep.name)
+
+    states.loc[state_index, "status"] = "transcribed"
+    states.to_csv(csv_path, index=False)
