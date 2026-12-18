@@ -29,12 +29,12 @@ model = WhisperModel(
 )
 
 
-def transcribe_ep(pod_dir_fn, ep_fn):
+def transcribe_ep(pod_dir_fn, ep_fn, language_fn):
     segment_generator, info_fn = model.transcribe(
         str(ep_fn),
         beam_size=5,
-        language=None,
-        vad_filter=False,
+        language=language_fn,
+        vad_filter=True,
     )
 
     whisper_segments = list(segment_generator)
@@ -55,11 +55,11 @@ def transcribe_ep(pod_dir_fn, ep_fn):
         "language": info_fn.language,
     }
 
-    file_destination = pod_dir_fn / ep_fn.stem
-    file_destination.with_suffix(".txt").write_text(
-        result_fn["text"],
-        encoding="utf-8",
-    )
+    # file_destination = pod_dir_fn / ep_fn.stem
+    # file_destination.with_suffix(".txt").write_text(
+    #     result_fn["text"],
+    #     encoding="utf-8",
+    # )
 
     return result_fn
 
@@ -202,12 +202,13 @@ def split_audio(pod_dir_fn, result, audio):
 
 def find_podcast_dir(abbreviated_name, pod_info):
     for entry in pod_info.values():
+        language_fn = entry["code"]
         for info in entry.get("podcasts", {}).values():
             if (
                 len(info) >= 3
                 and str(info[1]).lower() == abbreviated_name.lower()
             ):
-                return Path(info[2])
+                return Path(info[2]), language_fn
 
     raise KeyError(
         f"No podcast in pods.json matches abbreviation {abbreviated_name!r}"
@@ -237,7 +238,7 @@ for ep in to_process:
 
     # Filenames are now date_abbreviation, with no language code prefix.
     abbreviated_name = name_parts[1].lower()
-    pod_dir = find_podcast_dir(abbreviated_name, pod_info)
+    pod_dir, language = find_podcast_dir(abbreviated_name, pod_info)
     if pod_dir.exists():
         print(f"Clearing old episodes from {pod_dir}...")
         for child in pod_dir.iterdir():
@@ -249,7 +250,7 @@ for ep in to_process:
     pod_dir.mkdir(parents=True, exist_ok=True)
     print(f"Transcribing: {ep}", flush=True)
     # Write the transcript and timestamps after clearing the old files.
-    result = transcribe_ep(pod_dir, ep)
+    result = transcribe_ep(pod_dir, ep, language)
     # save_timestamps(pod_dir, ep, result)
     split_audio(pod_dir, result, ep)
 

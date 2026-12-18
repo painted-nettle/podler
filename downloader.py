@@ -5,14 +5,12 @@ from datetime import datetime
 import json
 import os
 from pathlib import Path
-import re
 import time
 from urllib.parse import urlparse
 
 import feedparser.util
 from audio_desilencer import AudioProcessor
 import feedparser as fp
-import pinyin
 from pydub import AudioSegment
 import requests as rq
 from tqdm import tqdm
@@ -77,7 +75,7 @@ def check_new_eps(url_fn: str, pod_dir_fn: pathlib.PosixPath) -> feedparser.util
         return parsed_result
 
 
-def get_audio(rss_result_fn, full_name_fn, abbreviated_name_fn, transcription_dir_fn):
+def get_audio(rss_result_fn, full_name_fn, abbreviated_name_fn, transcription_dir_fn, lang_code_fn):
     rss_result_fn = rss_result_fn.entries[0]
     latest_feed_date = (
             rss_result_fn.get("published_parsed")
@@ -149,7 +147,7 @@ for key in pod_info.keys():
         print(f"Checking if {full_name} is up to date...")
         rss_result = check_new_eps(url, pod_dir)
         if rss_result:
-            get_audio(rss_result, full_name, abbreviated_name, transcription_dir)
+            get_audio(rss_result, full_name, abbreviated_name, transcription_dir, lang_code)
         else:
             print(f"No newer-dated episode for {full_name}. Skipping...")
 

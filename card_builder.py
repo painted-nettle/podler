@@ -124,8 +124,8 @@ def build_card(code_fn, cards_dir_fn, conjugator_fn, audio_filename_fn, gender_f
                 conjugations = ", ".join([i for i in result.values()])
             elif code_fn == "de":
                 result = ablaut.conjugate(lemma_fn).present
-                conjugations = ", ".join([i for i in result.values()])
-        except TypeError:
+                conjugations = ", ".join([i for i in result])
+        except (TypeError, ValueError):
             conjugations = ""
     else:
         conjugations = ""
@@ -244,7 +244,7 @@ for language, info in pod_info.items():
             translation = translate_cached(lemma, context, pos_tag, language, "English")
             pos = pos_dict.get(pos_tag, "other")
 
-            if lang_code != "zh":
+            if lang_code not in ["zh", "de"]:
                 conjugator = Conjugator(language=lang_code)
             else:
                 conjugator = ""
