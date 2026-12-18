@@ -260,15 +260,17 @@ for language, info in pod_info.items():
 
         date = ep.stem.split("_")[0]
         date = date[:4] + "::" + date[4:6] + "::" + date[6:8]
+
+        if lang_code not in ["zh", "de"]:
+            conjugator = Conjugator(language=lang_code)
+        else:
+            conjugator = ""
         for pair in tqdm(word_segment_pairs, desc=f"Building cards for {i.stem}"):
             audio_filename, gender, lemma, surface, pos_tag, context, token_id = pair
             translation = translate_cached(lemma, context, pos_tag, language, "English")
             pos = pos_dict.get(pos_tag, "other")
 
-            if lang_code not in ["zh", "de"]:
-                conjugator = Conjugator(language=lang_code)
-            else:
-                conjugator = ""
+
 
             build_card(
                 lang_code,
