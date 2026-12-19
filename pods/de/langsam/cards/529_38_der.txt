@@ -1,0 +1,1 @@
+der	who; whom [formal]; the; who; that (person or thing); who (person); which (thing) (relative pronoun)	determiner	m				38_Bei den Betroffenen handelte es sich um Patienten .mp3	Bei den Betroffenen handelte es sich um Patienten des Arztes.	2026::12::18	des

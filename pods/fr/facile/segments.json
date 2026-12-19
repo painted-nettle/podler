@@ -1,0 +1,625 @@
+[
+  {
+    "id": "1",
+    "text": "Il est 17h à Paris, 16h en temps universel. Soyez les bienvenus sur RFI.",
+    "file": "1_Il est 17h à Paris, 16h en temps universel. Soyez .mp3",
+    "start": 8.46,
+    "end": 13.5
+  },
+  {
+    "id": "2",
+    "text": "Le journal en français facile.",
+    "file": "2_Le journal en français facile.mp3",
+    "start": 13.94,
+    "end": 16.3
+  },
+  {
+    "id": "3",
+    "text": "Sophie Pouserat.",
+    "file": "3_Sophie Pouserat.mp3",
+    "start": 16.58,
+    "end": 17.46
+  },
+  {
+    "id": "4",
+    "text": "À la une de cette nouvelle édition, le Congrès américain contourne une décision de Donald Trump sur l'affaire Epstein, ce qui pourrait marquer une rupture entre le président et le camp des Républicains.",
+    "file": "4_À la une de cette nouvelle édition, le Congrès amé.mp3",
+    "start": 18.28,
+    "end": 29.24
+  },
+  {
+    "id": "5",
+    "text": "Le nouveau gouvernement israélien approuve la création de nouveaux logements en Cisjordanie occupés, un signal préoccupant pour la diplomatie française.",
+    "file": "5_Le nouveau gouvernement israélien approuve la créa.mp3",
+    "start": 29.78,
+    "end": 38.44
+  },
+  {
+    "id": "6",
+    "text": "À la une, également, cette amende record pour TikTok, près de 2 milliards d'euros infligés par la Commission européenne à la plateforme chinoise.",
+    "file": "6_À la une, également, cette amende record pour TikT.mp3",
+    "start": 39.1,
+    "end": 48.78
+  },
+  {
+    "id": "7",
+    "text": "Autre sanction, celle infligée à l'Olympique de Marseille, le club français de football.",
+    "file": "7_Autre sanction, celle infligée à l'Olympique de Ma.mp3",
+    "start": 49.02,
+    "end": 54.16
+  },
+  {
+    "id": "8",
+    "text": "Il devra jouer ses matchs de Ligue Europa à huis clos. On vous expliquera pourquoi.",
+    "file": "8_Il devra jouer ses matchs de Ligue Europa à huis c.mp3",
+    "start": 54.4,
+    "end": 58.78
+  },
+  {
+    "id": "9",
+    "text": "Aux Etats-Unis, entre Donald Trump et les Républicains, le divorce est-il confirmé ?",
+    "file": "9_Aux Etats-Unis, entre Donald Trump et les Républic.mp3",
+    "start": 59.22,
+    "end": 66.51
+  },
+  {
+    "id": "10",
+    "text": "La question peut se poser, car ce jeudi, le Congrès américain a formellement voté pour contourner le veto du président sur une loi qui demande plus de transparence dans l'affaire Epstein.",
+    "file": "10_La question peut se poser, car ce jeudi, le Congrè.mp3",
+    "start": 66.51,
+    "end": 78.35
+  },
+  {
+    "id": "11",
+    "text": "On le rappelle, c'est une affaire de trafic sexuel impliquant des centaines de mineurs dont l'impact est mondial et dans laquelle le nom de Donald Trump est cité.",
+    "file": "11_On le rappelle, c'est une affaire de trafic sexuel.mp3",
+    "start": 78.35,
+    "end": 87.89
+  },
+  {
+    "id": "12",
+    "text": "Le veto, c'est le pouvoir donné au président des Etats-Unis de refuser une loi adoptée par le Congrès.",
+    "file": "12_Le veto, c'est le pouvoir donné au président des E.mp3",
+    "start": 88.11,
+    "end": 94.47
+  },
+  {
+    "id": "13",
+    "text": "Alors en contournant ce veto de Donald Trump, le Congrès lui inflige donc un revers particulièrement humiliant.",
+    "file": "13_Alors en contournant ce veto de Donald Trump, le C.mp3",
+    "start": 94.47,
+    "end": 101.81
+  },
+  {
+    "id": "14",
+    "text": "Et ce n'est pas tout.",
+    "file": "14_Et ce n'est pas tout.mp3",
+    "start": 102.31,
+    "end": 103.09
+  },
+  {
+    "id": "15",
+    "text": "Les Républicains ont également fait échouer la tentative du président de nommer un de ses fidèles à la tête du Bureau de la responsabilité gouvernementale.",
+    "file": "15_Les Républicains ont également fait échouer la ten.mp3",
+    "start": 103.57,
+    "end": 112.95
+  },
+  {
+    "id": "16",
+    "text": "Et dans tout cela, ce qui ressort, Alice Froussard, c'est que peu de Républicains, tant à la Chambre des représentants qu'au Sénat, ne semblaient craindre de s'attirer les foudres de Donald Trump.",
+    "file": "16_Et dans tout cela, ce qui ressort, Alice Froussard.mp3",
+    "start": 113.45,
+    "end": 123.53
+  },
+  {
+    "id": "17",
+    "text": "Seulement cinq Républicains de la Chambre des représentants se sont mis du côté de Donald Trump dans l'affaire Epstein.",
+    "file": "17_Seulement cinq Républicains de la Chambre des repr.mp3",
+    "start": 123.53,
+    "end": 130.45
+  },
+  {
+    "id": "18",
+    "text": "Et c'est assez rare pour cette Chambre parce que les deux dernières années, elle n'a fait que suivre à la lettre, autrement dit faire pareil, que ce que demandait Donald Trump.",
+    "file": "18_Et c'est assez rare pour cette Chambre parce que l.mp3",
+    "start": 130.89,
+    "end": 139.59
+  },
+  {
+    "id": "19",
+    "text": "Au Sénat, un seul Républicain l'a soutenu.",
+    "file": "19_Au Sénat, un seul Républicain l'a soutenu.mp3",
+    "start": 139.83,
+    "end": 142.07
+  },
+  {
+    "id": "20",
+    "text": "En contournant ainsi son veto, les Républicains n'ont pas seulement défié le président des Etats-Unis, ils ont aussi ignoré les appels lancés par le conseiller juridique de la Maison-Blanche et par le procureur général.",
+    "file": "20_En contournant ainsi son veto, les Républicains n'.mp3",
+    "start": 142.63,
+    "end": 155.11
+  },
+  {
+    "id": "21",
+    "text": "Tous deux avaient écrit aux dirigeants républicains de chaque chambre pour leur demander de s'associer à l'administration Trump.",
+    "file": "21_Tous deux avaient écrit aux dirigeants républicain.mp3",
+    "start": 155.77,
+    "end": 161.99
+  },
+  {
+    "id": "22",
+    "text": "C'est donc un aveu de faiblesse, estiment des analystes, surtout pour Donald Trump, parce qu'il avait le pouvoir avant de faire obéir son propre parti, comme si tout cela était le signe d'une rébellion républicaine à Washington.",
+    "file": "22_C'est donc un aveu de faiblesse, estiment des anal.mp3",
+    "start": 162.53,
+    "end": 175.87
+  },
+  {
+    "id": "23",
+    "text": "Les Républicains commencent donc à prendre leur distance avec Trump, surtout après la lourde défaite de leur parti aux élections de mi-mandat et à l'approche de sa succession en 2028.",
+    "file": "23_Les Républicains commencent donc à prendre leur di.mp3",
+    "start": 175.87,
+    "end": 188.09
+  },
+  {
+    "id": "24",
+    "text": "Pour le président des Etats-Unis, le risque est surtout de perdre sa majorité au Congrès et donc sa capacité à imposer son agenda, alors qu'il lui reste encore deux années de mandat.",
+    "file": "24_Pour le président des Etats-Unis, le risque est su.mp3",
+    "start": 188.53,
+    "end": 200.23
+  },
+  {
+    "id": "25",
+    "text": "Alice Froussard. Dans l'actualité, également une nouvelle attaque ukrainienne a eu lieu.",
+    "file": "25_Alice Froussard. Dans l'actualité, également une n.mp3",
+    "start": 200.23,
+    "end": 205.93
+  },
+  {
+    "id": "26",
+    "text": "Aujourd'hui, elle a visé le pont qui relie la Crimée annexée à la Russie.",
+    "file": "26_Aujourd'hui, elle a visé le pont qui relie la Crim.mp3",
+    "start": 206.15,
+    "end": 210.09
+  },
+  {
+    "id": "27",
+    "text": "C'est un pont très symbolique, souvent la cible des frappes de Kiev.",
+    "file": "27_C'est un pont très symbolique, souvent la cible de.mp3",
+    "start": 210.75,
+    "end": 214.43
+  },
+  {
+    "id": "28",
+    "text": "Il a d'ailleurs été frappé à trois reprises au mois de novembre.",
+    "file": "28_Il a d'ailleurs été frappé à trois reprises au moi.mp3",
+    "start": 214.97,
+    "end": 218.27
+  },
+  {
+    "id": "29",
+    "text": "Mais en parallèle de ces attaques, les deux pays se préparent à respecter trois jours de trêve pour les fêtes de fin d'année et pour le président ukrainien Volodymyr Zelensky.",
+    "file": "29_Mais en parallèle de ces attaques, les deux pays s.mp3",
+    "start": 218.47,
+    "end": 228.95
+  },
+  {
+    "id": "30",
+    "text": "Cela donne de très bonnes chances à un possible cesser le feu permanent entre les deux armées.",
+    "file": "30_Cela donne de très bonnes chances à un possible ce.mp3",
+    "start": 229.29,
+    "end": 234.55
+  },
+  {
+    "id": "31",
+    "text": "L'armée israélienne, elle ne quittera pas Gaza dans un avenir proche.",
+    "file": "31_L'armée israélienne, elle ne quittera pas Gaza dan.mp3",
+    "start": 235.29,
+    "end": 239.81
+  },
+  {
+    "id": "32",
+    "text": "C'est le nouveau Premier ministre, Gadi Heisenkot, qui le dit ce vendredi, après une visite près du territoire palestinien.",
+    "file": "32_C'est le nouveau Premier ministre, Gadi Heisenkot,.mp3",
+    "start": 240.01,
+    "end": 247.21
+  },
+  {
+    "id": "33",
+    "text": "Plus tôt dans la semaine, son nouveau gouvernement a donné mercredi son feu vert à la construction de plus de 3000 nouveaux logements dans les colonies de Cisjordanie occupées, ainsi que la reconnaissance de trois nouvelles colonies.",
+    "file": "33_Plus tôt dans la semaine, son nouveau gouvernement.mp3",
+    "start": 247.75,
+    "end": 261.25
+  },
+  {
+    "id": "34",
+    "text": "Un signal préoccupant pour le ministère français des Affaires étrangères qui appelle à un changement de cap Martin Dumas-Primbo.",
+    "file": "34_Un signal préoccupant pour le ministère français d.mp3",
+    "start": 261.83,
+    "end": 269.67
+  },
+  {
+    "id": "35",
+    "text": "Pour Alan Cohen-Liefschitz de l'ONG israélienne de défense des droits humains BIMCOM, on est pour l'instant bien loin du changement de cap.",
+    "file": "35_Pour Alan Cohen-Liefschitz de l'ONG israélienne de.mp3",
+    "start": 270.01,
+    "end": 277.23
+  },
+  {
+    "id": "36",
+    "text": "Il n'y a aucun vent de changement.",
+    "file": "36_Il n'y a aucun vent de changement.mp3",
+    "start": 277.45,
+    "end": 280.01
+  },
+  {
+    "id": "37",
+    "text": "Certains de ces projets étaient déjà dans les tuyaux et viennent simplement de recevoir leur approbation définitive.",
+    "file": "37_Certains de ces projets étaient déjà dans les tuya.mp3",
+    "start": 280.01,
+    "end": 285.61
+  },
+  {
+    "id": "38",
+    "text": "Il ne s'agit donc même pas d'un changement de politique, mais plutôt d'une amélioration de certaines des idées les plus effroyables du gouvernement précédent.",
+    "file": "38_Il ne s'agit donc même pas d'un changement de poli.mp3",
+    "start": 286.19,
+    "end": 293.17
+  },
+  {
+    "id": "39",
+    "text": "Officiellement, tous les projets sont situés en zone C de six Jordaniens occupés, placés sous contrôle israélien en vertu des accords d'Oslo.",
+    "file": "39_Officiellement, tous les projets sont situés en zo.mp3",
+    "start": 295.55,
+    "end": 302.55
+  },
+  {
+    "id": "40",
+    "text": "Mais il y a une route qui relie deux colonies et qui se trouve entièrement en zone A.",
+    "file": "40_Mais il y a une route qui relie deux colonies et q.mp3",
+    "start": 302.55,
+    "end": 308.73
+  },
+  {
+    "id": "41",
+    "text": "Dans le même temps, le ministre de la Défense à Victor Lieberman a ordonné la démolition des avant-postes de colons situés en zone A, sous contrôle de l'autorité palestinienne, et en zone B.",
+    "file": "41_Dans le même temps, le ministre de la Défense à Vi.mp3",
+    "start": 308.73,
+    "end": 319.27
+  },
+  {
+    "id": "42",
+    "text": "Ce n'est pas suffisant.",
+    "file": "42_Ce n'est pas suffisant.mp3",
+    "start": 319.41,
+    "end": 321.93
+  },
+  {
+    "id": "43",
+    "text": "Il faudrait faire bien davantage.",
+    "file": "43_Il faudrait faire bien davantage.mp3",
+    "start": 322.21,
+    "end": 323.69
+  },
+  {
+    "id": "44",
+    "text": "Et vous savez, Lieberman est lui-même un colom.",
+    "file": "44_Et vous savez, Lieberman est lui-même un colom.mp3",
+    "start": 324.21,
+    "end": 326.51
+  },
+  {
+    "id": "45",
+    "text": "Il vit dans la colonie de Nogdim.",
+    "file": "45_Il vit dans la colonie de Nogdim.mp3",
+    "start": 327.19,
+    "end": 328.81
+  },
+  {
+    "id": "46",
+    "text": "Les colons peuvent donc simplement aller le voir et discuter directement avec lui.",
+    "file": "46_Les colons peuvent donc simplement aller le voir e.mp3",
+    "start": 329.25,
+    "end": 333.53
+  },
+  {
+    "id": "47",
+    "text": "C'est ainsi que fonctionne ce gouvernement.",
+    "file": "47_C'est ainsi que fonctionne ce gouvernement.mp3",
+    "start": 333.53,
+    "end": 335.49
+  },
+  {
+    "id": "48",
+    "text": "Dans un communiqué, Avigdor Lieberman a salué l'avancement de ses projets et s'est dit déterminé à renforcer la colonisation.",
+    "file": "48_Dans un communiqué, Avigdor Lieberman a salué l'av.mp3",
+    "start": 337.33,
+    "end": 344.53
+  },
+  {
+    "id": "49",
+    "text": "Martin Dumas-Rimbaud, Ramallah RFI.",
+    "file": "49_Martin Dumas-Rimbaud, Ramallah RFI.mp3",
+    "start": 345.11,
+    "end": 347.23
+  },
+  {
+    "id": "50",
+    "text": "Je vous en parlais dans les titres.",
+    "file": "50_Je vous en parlais dans les titres.mp3",
+    "start": 347.61,
+    "end": 349.15
+  },
+  {
+    "id": "51",
+    "text": "Un avertissement envoyé à tous les géants de la tech.",
+    "file": "51_Un avertissement envoyé à tous les géants de la te.mp3",
+    "start": 349.35,
+    "end": 352.53
+  },
+  {
+    "id": "52",
+    "text": "L'Union européenne a infligé jeudi une amende record à TikTok.",
+    "file": "52_L'Union européenne a infligé jeudi une amende reco.mp3",
+    "start": 352.71,
+    "end": 356.87
+  },
+  {
+    "id": "53",
+    "text": "Près de 2 milliards d'euros pour avoir nuit au bien-être de ses utilisateurs.",
+    "file": "53_Près de 2 milliards d'euros pour avoir nuit au bie.mp3",
+    "start": 357.55,
+    "end": 361.99
+  },
+  {
+    "id": "54",
+    "text": "Une sanction vivement contestée par la plateforme chinoise qui va faire appel.",
+    "file": "54_Une sanction vivement contestée par la plateforme .mp3",
+    "start": 361.99,
+    "end": 366.65
+  },
+  {
+    "id": "55",
+    "text": "Mais il s'agit de l'amende la plus élevée prononcée par Bruxelles au nom du règlement européen sur les services numériques appliqués depuis 2024.",
+    "file": "55_Mais il s'agit de l'amende la plus élevée prononcé.mp3",
+    "start": 367.41,
+    "end": 375.91
+  },
+  {
+    "id": "56",
+    "text": "Et pour Inès Le Gendre, chargée de plaidoyer au sein de l'association E-Enfance 3018 qui lutte contre les violences numériques, cette décision de la Commission européenne constitue un tournant.",
+    "file": "56_Et pour Inès Le Gendre, chargée de plaidoyer au se.mp3",
+    "start": 376.69,
+    "end": 388.15
+  },
+  {
+    "id": "57",
+    "text": "Au-delà même du montant de cette amende, ce qui est particulièrement important, c'est que la Commission européenne intervient directement sur les choix de conception de modèles économiques des plateformes puisqu'elle demande en plus à TikTok de modifier son service, de modifier son fonctionnement.",
+    "file": "57_Au-delà même du montant de cette amende, ce qui es.mp3",
+    "start": 388.15,
+    "end": 402.99
+  },
+  {
+    "id": "58",
+    "text": "TikTok, c'est un réseau social où on va avoir un défilement infini de vidéos.",
+    "file": "58_TikTok, c'est un réseau social où on va avoir un d.mp3",
+    "start": 403.21,
+    "end": 407.11
+  },
+  {
+    "id": "59",
+    "text": "On va avoir des lectures automatiques, des vidéos courtes aussi et des vidéos qui vont être virales.",
+    "file": "59_On va avoir des lectures automatiques, des vidéos .mp3",
+    "start": 407.33,
+    "end": 412.29
+  },
+  {
+    "id": "60",
+    "text": "On va avoir des systèmes de recommandations qui vont parfois permettre malheureusement à l'utilisateur de tomber dans ce qu'on appelle des rabbit holes, c'est-à-dire des vidéos qui parfois vont pouvoir lui porter des préjudices néfastes sur sa santé mentale ou physique.",
+    "file": "60_On va avoir des systèmes de recommandations qui vo.mp3",
+    "start": 412.61,
+    "end": 424.45
+  },
+  {
+    "id": "61",
+    "text": "Je pense notamment à l'ensemble des vidéos qui vont être liées à la dépression, à l'automutilation, aux troubles du comportement alimentaire.",
+    "file": "61_Je pense notamment à l'ensemble des vidéos qui von.mp3",
+    "start": 424.69,
+    "end": 430.51
+  },
+  {
+    "id": "62",
+    "text": "Nous aussi, en Europe, en France, on a la possibilité de faire respecter les règles et de protéger nos enfants.",
+    "file": "62_Nous aussi, en Europe, en France, on a la possibil.mp3",
+    "start": 430.99,
+    "end": 436.23
+  },
+  {
+    "id": "63",
+    "text": "Des propos recueillis par Jeanne Bartoli.",
+    "file": "63_Des propos recueillis par Jeanne Bartoli.mp3",
+    "start": 436.23,
+    "end": 438.71
+  },
+  {
+    "id": "64",
+    "text": "Les réseaux sociaux dans l'actualité également en Norvège.",
+    "file": "64_Les réseaux sociaux dans l'actualité également en .mp3",
+    "start": 438.99,
+    "end": 442.01
+  },
+  {
+    "id": "65",
+    "text": "Le pays scandinave voudrait interdire l'accès aux réseaux sociaux pour les adolescents de moins de 16 ans à partir du 1er juillet 2027.",
+    "file": "65_Le pays scandinave voudrait interdire l'accès aux .mp3",
+    "start": 442.61,
+    "end": 451.31
+  },
+  {
+    "id": "66",
+    "text": "La Norvège suit donc l'exemple de plusieurs autres pays comme l'Australie, le Royaume-Uni, l'Italie ou encore la Grèce et la France qui ont annoncé eux aussi des mesures pour interdire ou restreindre l'usage des réseaux sociaux aux plus jeunes.",
+    "file": "66_La Norvège suit donc l'exemple de plusieurs autres.mp3",
+    "start": 451.55,
+    "end": 467.27
+  },
+  {
+    "id": "67",
+    "text": "Du football à présent, l'Olympique de Marseille, club français vient décoper d'une lourde sanction.",
+    "file": "67_Du football à présent, l'Olympique de Marseille, c.mp3",
+    "start": 467.89,
+    "end": 474.17
+  },
+  {
+    "id": "68",
+    "text": "Le club jouera tous ses matchs de la saison européenne à 8 clots, donc sans public dans les stades.",
+    "file": "68_Le club jouera tous ses matchs de la saison europé.mp3",
+    "start": 474.59,
+    "end": 479.71
+  },
+  {
+    "id": "69",
+    "text": "Et il est aussi exclu avec sursis de Coupe d'Europe pour sa prochaine qualification.",
+    "file": "69_Et il est aussi exclu avec sursis de Coupe d'Europ.mp3",
+    "start": 480.21,
+    "end": 485.09
+  },
+  {
+    "id": "70",
+    "text": "Cela fait suite aux violences.",
+    "file": "70_Cela fait suite aux violences.mp3",
+    "start": 485.93,
+    "end": 487.31
+  },
+  {
+    "id": "71",
+    "text": "En marge du match entre l'OM et le Levski-Sofia, le 26 novembre dernier, alors après cette décision de l'UEFA, la réaction du club ne s'est pas faite attendre.",
+    "file": "71_En marge du match entre l'OM et le Levski-Sofia, l.mp3",
+    "start": 487.31,
+    "end": 498.07
+  },
+  {
+    "id": "72",
+    "text": "Victor-Missistrano, l'OM va contester cette décision.",
+    "file": "72_Victor-Missistrano, l'OM va contester cette décisi.mp3",
+    "start": 498.17,
+    "end": 501.13
+  },
+  {
+    "id": "73",
+    "text": "Oui, le club annonce déposer un recours devant le tribunal arbitral du sport.",
+    "file": "73_Oui, le club annonce déposer un recours devant le .mp3",
+    "start": 501.29,
+    "end": 506.15
+  },
+  {
+    "id": "74",
+    "text": "Trop sévère selon l'OM.",
+    "file": "74_Trop sévère selon l'OM.mp3",
+    "start": 506.69,
+    "end": 508.25
+  },
+  {
+    "id": "75",
+    "text": "La sanction fait suite à ces bagarres violentes avant le match contre le Levski-Sofia il y a trois semaines.",
+    "file": "75_La sanction fait suite à ces bagarres violentes av.mp3",
+    "start": 508.39,
+    "end": 514.53
+  },
+  {
+    "id": "76",
+    "text": "11 ressortissants bulgares avaient été blessés, selon le ministère bulgare des Affaires étrangères.",
+    "file": "76_11 ressortissants bulgares avaient été blessés, se.mp3",
+    "start": 514.53,
+    "end": 520.55
+  },
+  {
+    "id": "77",
+    "text": "Comme face au Celta Vigo la semaine dernière, le stade Vélodrome sera donc vide le 28 janvier contre Anderlecht.",
+    "file": "77_Comme face au Celta Vigo la semaine dernière, le s.mp3",
+    "start": 521.11,
+    "end": 528.03
+  },
+  {
+    "id": "78",
+    "text": "Pas de spectateurs non plus pour la suite de la Ligue Europa en cas de qualification, alors que les Marseillais sont pour l'instant 24e et dernier qualifié pour les barrages.",
+    "file": "78_Pas de spectateurs non plus pour la suite de la Li.mp3",
+    "start": 528.55,
+    "end": 538.43
+  },
+  {
+    "id": "79",
+    "text": "Pour les matchs à l'extérieur, les supporters ne seront pas autorisés à acheter des billets.",
+    "file": "79_Pour les matchs à l'extérieur, les supporters ne s.mp3",
+    "start": 538.43,
+    "end": 543.87
+  },
+  {
+    "id": "80",
+    "text": "La commission de discipline de l'UEFA inflige aussi au club 200 000 euros d'amende et surtout une interdiction avec sursis de participer à la prochaine Coupe d'Europe pour laquelle ils pourraient se qualifier.",
+    "file": "80_La commission de discipline de l'UEFA inflige auss.mp3",
+    "start": 544.43,
+    "end": 556.95
+  },
+  {
+    "id": "81",
+    "text": "C'est la fin d'une semaine difficile pour l'Olympique de Marseille.",
+    "file": "81_C'est la fin d'une semaine difficile pour l'Olympi.mp3",
+    "start": 557.63,
+    "end": 561.21
+  },
+  {
+    "id": "82",
+    "text": "Pour ne pas avoir respecté les règles fixées par la DNCG, le gendarme financier du football français, le club actuellement 2e de Ligue 1, a écopé d'un retrait d'un point au classement.",
+    "file": "82_Pour ne pas avoir respecté les règles fixées par l.mp3",
+    "start": 561.21,
+    "end": 572.97
+  },
+  {
+    "id": "83",
+    "text": "Victor Missistrano de la rédaction des sports de RFI.",
+    "file": "83_Victor Missistrano de la rédaction des sports de R.mp3",
+    "start": 573.23,
+    "end": 577.81
+  },
+  {
+    "id": "84",
+    "text": "Merci à vous.",
+    "file": "84_Merci à vous.mp3",
+    "start": 577.93,
+    "end": 578.51
+  },
+  {
+    "id": "85",
+    "text": "Et on restera dans le thème dans quelques instants.",
+    "file": "85_Et on restera dans le thème dans quelques instants.mp3",
+    "start": 579.07,
+    "end": 581.31
+  },
+  {
+    "id": "86",
+    "text": "Après ce journal, on retrouvera le Café des sports avec Annie Gassnier.",
+    "file": "86_Après ce journal, on retrouvera le Café des sports.mp3",
+    "start": 581.47,
+    "end": 585.59
+  },
+  {
+    "id": "87",
+    "text": "Pour l'instant, c'est la fin de cette édition.",
+    "file": "87_Pour l'instant, c'est la fin de cette édition.mp3",
+    "start": 585.73,
+    "end": 588.13
+  },
+  {
+    "id": "88",
+    "text": "Merci à vous de l'avoir suivie.",
+    "file": "88_Merci à vous de l'avoir suivie.mp3",
+    "start": 588.41,
+    "end": 589.85
+  },
+  {
+    "id": "89",
+    "text": "Vous pouvez la réécouter bien sûr sur notre site internet rfi.franceesfacile.fr",
+    "file": "89_Vous pouvez la réécouter bien sûr sur notre site i.mp3",
+    "start": 589.85,
+    "end": 595.49
+  }
+]

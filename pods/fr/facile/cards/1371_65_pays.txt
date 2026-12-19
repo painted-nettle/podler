@@ -1,0 +1,1 @@
+pays	land; region; home ground; homeland; home country; country; nation; country	noun	m	pays			65_Le pays scandinave voudrait interdire l'accès aux .mp3	Le pays scandinave voudrait interdire l'accès aux réseaux sociaux pour les adolescents de moins de 16 ans à partir du 1er juillet 2027.	2026::12::18	pays
