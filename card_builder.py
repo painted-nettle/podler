@@ -1,15 +1,13 @@
 import shutil
-from datetime import datetime
 import json
 from pathlib import Path
 
 import ablaut
+from hanziconv import HanziConv
 from mlconjug3 import Conjugator
 import pluralizefr
 import spacy
-from ollama import chat
 import pandas as pd
-import sqlite3
 from tqdm import tqdm
 
 
@@ -46,66 +44,25 @@ def build_word_segment_pairs(segments_file_fn, nlp_fn, i_fn):
     return pairs
 
 
-def translate_cached(word, context, word_class, source_lang, target_lang):
-    row = cache.execute(
-        """
-        SELECT translation FROM translations
-        WHERE word = ? AND context = ? AND word_class = ? AND source_lang = ? AND target_lang = ?
-        """,
-        (word, context, word_class, source_lang, target_lang),
-    ).fetchone()
+def find_translations(df, word):
+    required = {"word", "translation"}
+    missing = required - set(df.columns)
+    if missing:
+        raise ValueError(
+            f"Expected columns {sorted(required)}; "
+            f"found {df.columns.tolist()}"
+        )
 
-    if row:
-        return row[0]
-
-    translation_fn = translate(word, context, word_class, source_lang, target_lang)
-
-    cache.execute(
-        """
-        INSERT OR REPLACE INTO translations
-        (word, context, word_class, source_lang, target_lang, translation)
-        VALUES (?, ?, ?, ?, ?, ?)
-        """,
-        (word, context, word_class, source_lang, target_lang, translation_fn),
-    )
-    cache.commit()
-    return translation_fn
+    matches = df.loc[df["word"].astype(str).eq(str(word)), "translation"].dropna()
+    return "; ".join(matches.astype(str))
 
 
-def translate(lemma_fn, sentence_fn, pos_fn, source_fn, target_fn) -> str:
-    response = chat(
-        model="gemma3:4b",
-        messages=[
-            {
-                "role": "system",
-                "content": (
-                    f"You are an expert {source_fn}-to-{target_fn} translator. "
-                    "Translate only the specified word, using the "
-                    "sentence to determine its contextual meaning. "
-                    "Return only the single word. Nothing else. No explanations."
-                )
-            },
-            {
-                "role": "user",
-                "content": (
-                    f"Word: {lemma_fn}\n"
-                    f"Class: {pos_fn}\n"
-                    f"Sentence: {sentence_fn}"
-                )
-            }
-        ],
-        options={
-            "temperature": 0,
-            "num_predict": 32,
-            "num_ctx": 2048,
-        },
-        think=False,
-    )
+def translate_cached(dict_df_fn, word):
+    translation_fn = find_translations(dict_df_fn, word)
+    if translation_fn:
+        return translation_fn
 
-    if pos_fn != "proper noun":
-        return response.message.content.strip().lower()
-    else:
-        return response.message.content.strip()
+    return word
 
 
 def build_card(code_fn, cards_dir_fn, conjugator_fn, audio_filename_fn, gender_fn, lemma_fn, surface_fn, pos_fn,
@@ -187,26 +144,7 @@ pos_dict = {
     "SPACE": "space"
 }
 
-cache = sqlite3.connect("translations.sqlite")
-cache.execute("""
-    CREATE TABLE IF NOT EXISTS translations (
-        word TEXT NOT NULL,
-        context TEXT NOT NULL,
-        word_class TEXT NOT NULL,
-        source_lang TEXT NOT NULL,
-        target_lang TEXT NOT NULL,
-        translation TEXT NOT NULL,
-        PRIMARY KEY (word, context, word_class, source_lang, target_lang)
-    )
-""")
-cache.commit()
-
-
-# date = datetime.today().strftime("%Y::%m::%d")
-# lang_codes = [l for l in Path("pods").glob("*") if l.is_dir() and "for_transcription" not in l.stem]
-# to_process = list(lang_codes)
 AUDIO_EXTENSIONS = {".mp3", ".m4a", ".wav", ".flac", ".ogg"}
-
 
 with open("pods.json", "r", encoding="utf-8") as file:
     pod_info = json.load(file)
@@ -227,12 +165,12 @@ def matching_rows(episode_path):
 for language, info in pod_info.items():
     print(f"Processing {language}...")
     lang_code = info["code"]
+    try:
+        dict_df = pd.read_csv(f"linguistic_resources/{lang_code}_dictionary.csv", sep="¶", index_col=False, engine="python")
+    except FileNotFoundError:
+        dict_df = pd.DataFrame(columns=["word", "translation"])
     irreg_verbs = pd.read_csv(f'linguistic_resources/{lang_code}_irregular_verbs.csv')
     irreg_verbs = set(irreg_verbs["verb"])
-    # stops = pd.read_csv(f'linguistic_resources/{lang_code}_stops.csv', sep=";")
-    # stops = set(stops["token"])
-    print("Loading Spacy model...")
-    nlp = spacy.load(spacy_models[lang_code][1])
     to_build_cards_for = []
     for key, value in info.items():
         if key == "podcasts":
@@ -256,6 +194,9 @@ for language, info in pod_info.items():
         state_index = rows[-1]
         segments_dir = i / "segs"
         segments_file = segments_dir / "segments.json"
+
+        print("Loading Spacy model...")
+        nlp = spacy.load(spacy_models[lang_code][1])
         word_segment_pairs = build_word_segment_pairs(segments_file, nlp, i.stem)
 
         date = ep.stem.split("_")[0]
@@ -267,10 +208,10 @@ for language, info in pod_info.items():
             conjugator = ""
         for pair in tqdm(word_segment_pairs, desc=f"Building cards for {i.stem}"):
             audio_filename, gender, lemma, surface, pos_tag, context, token_id = pair
-            translation = translate_cached(lemma, context, pos_tag, language, "English")
+            if lang_code == "zh":
+                lemma = HanziConv.toSimplified(lemma)
+            translation = translate_cached(dict_df, lemma)
             pos = pos_dict.get(pos_tag, "other")
-
-
 
             build_card(
                 lang_code,

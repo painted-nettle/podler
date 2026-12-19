@@ -1,6 +1,7 @@
 podcast,filename,date,episode_key,status
-NHK,pods/for_transcription/20261218_nhk.mp3,20261218,https://www3.nhk.or.jp/nhkworld/upld/medias/zh/radio/news/20261218151000_chinese_1.mp3,downloaded
 早安，台灣,pods/for_transcription/20261217_zaoan.mp3,20261217,https://www.rti.org.tw/programnews?uid=4&amp;pid=120900,downloaded
-Journal en français facile,pods/for_transcription/20261217_facile.mp3,20261217,b292c424-fa34-11f1-9489-8d66dc38de0d,transcribed
-Langsam Gesprochene Nachrichten,pods/for_transcription/20261218_langsam.mp3,20261218,80261090,downloaded
-Easy Italian News,pods/for_transcription/20261217_easy.mp3,20261217,https://easyitaliannews.com/?p=21387,downloaded
+Journal en français facile,pods/for_transcription/20261217_facile.mp3,20261217,b292c424-fa34-11f1-9489-8d66dc38de0d,completed
+NHK,pods/for_transcription/20261218_nhk.mp3,20261218,https://www3.nhk.or.jp/nhkworld/upld/medias/zh/radio/news/20261218151000_chinese_1.mp3,completed
+Journal en français facile,pods/for_transcription/20261218_facile.mp3,20261218,e31278a0-fafd-11f1-9f44-197e5f774d09,completed
+Langsam Gesprochene Nachrichten,pods/for_transcription/20261218_langsam.mp3,20261218,80261090,completed
+Easy Italian News,pods/for_transcription/20261217_easy.mp3,20261217,https://easyitaliannews.com/?p=21387,completed

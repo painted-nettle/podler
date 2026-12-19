@@ -1,1085 +1,1085 @@
-token;category
-a;avoir
-à;prepositions
-abord;other
-actuellement;time
-afin;other
-ah;interjections
-ai;avoir
-aie;avoir
-aient;avoir
-aies;avoir
-ailleurs;space
-ainsi;other
-ait;avoir
-alentour;space
-alla;aller
-allai;aller
-allaient;aller
-allais;aller
-allait;aller
-allant;aller
-allas;aller
-aller;aller
-allez;aller
-alliez;aller
-allions;aller
-allo;interjections
-allons;aller
-allâmes;aller
-allâtes;aller
-allèrent;aller
-allé;aller
-allô;interjections
-alors;other
-annuel;time
-année;time
-années;time
-antérieur;time
-antérieure;time
-antérieures;time
-antérieurs;time
-août;months
-après;time
-après-demain;time
-après-midi;time
-argh;interjections
-arrière;space
-as;avoir
-assez;other
-au;other
-au-delà;space
-au-dessous;space
-au-dessus;space
-aucun;pronouns
-aucune;other
-aucuns;other
-aujourd;time
-aujourd'hui;time
-auprès;other
-auquel;pronouns
-aura;avoir
-aurai;avoir
-auraient;avoir
-aurais;avoir
-aurait;avoir
-auras;avoir
-aurez;avoir
-auriez;avoir
-aurions;avoir
-aurons;avoir
-auront;avoir
-aussi;other
-autant;other
-autour;space
-autre;other
-autrefois;time
-autres;determinants
-aux;prepositions
-auxquelles;pronouns
-auxquels;pronouns
-avaient;avoir
-avais;avoir
-avait;avoir
-avant;time
-avant-hier;time
-avec;prepositions
-avez;avoir
-aviez;avoir
-avions;avoir
-avoir;avoir
-avons;avoir
-avril;months
-ayant;avoir
-ayez;avoir
-ayons;avoir
-aïe;interjections
-badaboum;interjections
-bah;interjections
-bang;interjections
-banco;interjections
-bas;space
-basta;interjections
-beaucoup;other
-because;anglicism
-ben;interjections
-berk;interjections
-beurk;interjections
-bien;other
-bientôt;time
-bigre;interjections
-bim;interjections
-bing;interjections
-bof;interjections
-bon;interjections
-boudu;interjections
-boum;interjections
-brrr;interjections
-bye;interjections
-c;apost
-c';apost
-c'est-à-dire;other
-ça;pronouns
-çà;space
-car;coordination
-caramba;interjection
-ce;determinants
-ceci;pronouns
-cela;pronouns
-celle;pronouns
-celle-ci;pronouns
-celle-là;pronouns
-celles;pronouns
-celles-ci;pronouns
-celles-là;pronouns
-celui;pronouns
-celui-ci;pronouns
-celui-là;pronouns
-celà;other
-cent;cardinals
-centaine;cardinals
-centaines;cardinals
-centième;ordinals
-cependant;other
-certain;other
-certaine;other
-certainement;other
-certaines;other
-certains;pronouns
-certes;other
-ces;determinants
-cet;determinants
-cette;determinants
-ceux;pronouns
-ceux-ci;pronouns
-ceux-là;pronouns
-chacun;pronouns
-chacune;other
-chaque;determinants
-cher;other
-chers;other
-chez;space
-chiche;interjections
-chut;interjections
-chère;other
-chères;other
-ci;space
-ciao;interjections
-cinq;cardinals
-cinquantaine;cardinals
-cinquante;cardinals
-cinquante-cinq;cardinals
-cinquante-cinquième;ordinals
-cinquante-deux;cardinals
-cinquante-deuxième;ordinals
-cinquante-et-unième;ordinals
-cinquante-huit;cardinals
-cinquante-huitième;ordinals
-cinquante-neuf;cardinals
-cinquante-neuvième;ordinals
-cinquante-quatre;cardinals
-cinquante-quatrième;ordinals
-cinquante-sept;cardinals
-cinquante-septième;ordinals
-cinquante-six;cardinals
-cinquante-sixième;ordinals
-cinquante-trois;cardinals
-cinquante-troisième;ordinals
-cinquantième;ordinals
-cinquième;ordinals
-cinquièmement;ordinals
-clac;interjections
-clic;interjections
-combien;other
-comme;subordination
-comment;other
-concernant;prepositions
-constamment;time
-contre;space
-couic;interjections
-crac;interjections
-caramba;interjections
-côté;space
-d;apost
-d';apost
-d'abord;time
-d'ailleurs;other
-d'autant;other
-d'où;other
-d'un;other
-d'une;other
-damned;anglicism
-dans;space
-davantage;other
-de;prepositions
-dedans;space
-dehors;space
-delà;other
-demain;time
-de part en part;other
-depuis;time
-dernièrement;time
-derrière;space
-des;determinants
-desdites;other
-desdits;other
-desquelles;pronouns
-desquels;pronouns
-dessous;space
-dessus;space
-deux;cardinals
-deuxième;ordinals
-deuxièmement;ordinals
-deuxièmes;ordinals
-devaient;devoir
-devais;devoir
-devait;devoir
-devant;devoir
-devez;devoir
-deviez;devoir
-devions;devoir
-devoir;devoir
-devons;devoir
-devra;devoir
-devrai;devoir
-devraient;devoir
-devrais;devoir
-devrait;devoir
-devras;devoir
-devrez;devoir
-devriez;devoir
-devrions;devoir
-devrons;devoir
-devront;devoir
-diantre;interjections
-dimanche;days
-ding;interjections
-dira;dire
-dirai;dire
-diraient;dire
-dirais;dire
-dirait;dire
-diras;dire
-dire;dire
-dirent;dire
-direz;dire
-diriez;dire
-dirions;dire
-dirons;dire
-diront;dire
-dis;dire
-disaient;dire
-disais;dire
-disait;dire
-disant;dire
-disent;dire
-disiez;dire
-disions;dire
-disons;dire
-dit;dire
-dite;other
-dites;dire
-dix;cardinals
-dix-huit;cardinals
-dix-huitième;ordinals
-dix-neuf;cardinals
-dix-neuvième;ordinals
-dix-sept;cardinals
-dix-septième;ordinals
-dixième;ordinals
-dixièmement;ordinals
-dizaine;cardinals
-dizaines;cardinals
-dois;devoir
-doit;devoir
-doivent;devoir
-donc;coordination
-dong;interjections
-dont;pronouns
-douze;cardinals
-douzième;ordinals
-dring;interjections
-du;other
-dudit;other
-duquel;pronouns
-durant;prepositions
-dès;subordination
-décembre;months
-déjà;time
-désormais;time
-dîmes;dire
-dîtes;dire
-dû;devoir
-dûe;devoir
-dûes;devoir
-dûs;devoir
-e;apost
-également;other
-eh;interjections
-elle;pronouns
-elle-même;pronouns
-elles;pronouns
-elles-mêmes;pronouns
-en;pronouns
-encore;time
-enfin;other
-ensemble;other
-ensuite;other
-entre;space
-envers;prepositions
-environ;other
-es;etre
-ès;prepositions
-est;etre
-est-à-dire;other
-et;coordination
-étaient;etre
-étais;etre
-était;etre
-étant;etre
-etc;other
-été;etre
-étée;etre
-étées;etre
-étés;etre
-étiez;etre
-étions;etre
-êtes;etre
-être;etre
-eu;avoir
-eue;avoir
-eues;avoir
-euh;interjections
-eurent;avoir
-eurêka;interjections
-eus;avoir
-eusse;avoir
-eussent;avoir
-eusses;avoir
-eussiez;avoir
-eussions;avoir
-eut;avoir
-eux;pronouns
-eux-mêmes;pronouns
-excepté;other
-extenso;other
-extérieur;space
-eûmes;avoir
-eût;avoir
-eûtes;avoir
-face;space
-faire;faire
-fais;faire
-faisaient;faire
-faisais;faire
-faisait;faire
-faisant;faire
-faisiez;faire
-faisions;faire
-faisons;faire
-fait;faire
-faites;faire
-fallait;falloir
-falloir;falloir
-fallu;falloir
-fallut;falloir
-faudra;falloir
-faudrait;falloir
-faut;falloir
-fera;faire
-ferai;faire
-feraient;faire
-ferais;faire
-ferait;faire
-feras;faire
-ferez;faire
-feriez;faire
-ferions;faire
-ferons;faire
-feront;faire
-fi;interjections
-fichtre;interjections
-fine;other
-firent;faire
-fis;faire
-fit;faire
-flac;interjections
-floc;interjections
-fois;other
-font;faire
-fortiori;other
-fréquemment;time
-furent;etre
-fus;etre
-fusse;etre
-fussent;etre
-fusses;etre
-fussiez;etre
-fussions;etre
-fut;etre
-février;months
-fîmes;faire
-fîtes;faire
-fûmes;etre
-fût;etre
-fûtes;etre
-grand-chose;other
-grâce;other
-guère;other
-h;apost
-ha;interjections
-haut;space
-hebdomadaire;time
-hein;interjections
-hello;interjections
-hem;interjections
-hep;interjections
-heu;interjections
-heure;time
-heures;time
-hi;interjections
-hier;time
-hip;interjections
-hisse;interjections
-ho;interjections
-holà;interjections
-hop;interjections
-hormis;prepositions
-hors;space
-hou;interjections
-houhou;interjections
-houlà;interjections
-houp;interjections
-hourra;interjections
-hue;interjections
-hui;time
-huit;cardinals
-huitième;ordinals
-huitièmement;ordinals
-hum;interjections
-hurrah;interjections
-hé;interjections
-hélas;other
-ici;space
-il;pronouns
-ils;pronouns
-immédiat;time
-immédiatement;time
-in;other
-incessant;time
-instantanément;time
-intérieur;space
-ira;aller
-irai;aller
-iraient;aller
-irais;aller
-irait;aller
-iras;aller
-irez;aller
-iriez;aller
-irions;aller
-irons;aller
-iront;aller
-j;apost
-j';apost
-jamais;time
-janvier;months
-je;pronouns
-jeudi;days
-jour;time
-jours;time
-juillet;months
-juin;months
-jusqu;other
-jusqu'au;other
-jusqu'aux;other
-jusqu'en;other
-jusqu'ici;time
-jusqu'à;other
-jusque;prepositions
-juste;other
-l;apost
-l';apost
-la;determinants
-laquelle;pronouns
-le;determinants
-lendemain;time
-lendemains;time
-lequel;pronouns
-les;determinants
-lès;space
-lesquelles;pronouns
-lesquels;pronouns
-leur;pronouns
-leurs;possessive
-lez;space
-loin;space
-longtemps;time
-lors;time
-lorsque;subordination
-lui;pronouns
-lui-même;pronouns
-lundi;days
-là;space
-là-bas;space
-m;apost
-m';apost
-ma;possessive
-mai;months
-maint;other
-maintenant;time
-mais;coordination
-malgré;prepositions
-mardi;days
-mars;months
-matin;time
-mazette;interjections
-me;pronouns
-mensuel;time
-mercredi;days
-mes;possessive
-met;mettre
-mets;mettre
-mettaient;mettre
-mettais;mettre
-mettait;mettre
-mettant;mettre
-mettent;mettre
-mettez;mettre
-mettiez;mettre
-mettions;mettre
-mettons;mettre
-mettra;mettre
-mettrai;mettre
-mettraient;mettre
-mettrais;mettre
-mettrait;mettre
-mettras;mettre
-mettre;mettre
-mettrez;mettre
-mettriez;mettre
-mettrions;mettre
-mettrons;mettre
-mettront;mettre
-meuh;interjections
-mi;other
-miam;interjections
-mi-août;months
-mi-avril;months
-mi-décembre;months
-mi-février;months
-mi-janvier;months
-mi-juillet;months
-mi-juin;months
-mi-mai;months
-mi-mars;months
-mi-novembre;months
-mi-octobre;months
-mi-septembre;months
-miam;interjections
-midi;time
-mien;possessive
-mienne;possessive
-miennes;possessive
-miens;possessive
-milieu;space
-mille;cardinals
-millier;cardinals
-milliers;cardinals
-millième;ordinals
-mince;interjections
-minuit;time
-minute;time
-minutes;time
-mirent;mettre
-mis;mettre
-mit;mettre
-moi;pronouns
-moi-même;pronouns
-moins;other
-mois;time
-mon;possessive
-morbelu;interjections
-mouais;interjections
-moyennant;prepositions
-même;other
-mêmes;other
-mîmes;mettre
-mîtes;mettre
-motus;interjections
-n;apost
-n';apost
-ne;other
-neuf;cardinals
-neuvième;ordinals
-neuvièmement;ordinals
-ni;coordination
-non;other
-nonobstant;prepositions
-nos;possessive
-notamment;other
-notre;possessive
-notres;possessive
-nous;pronouns
-nous-mêmes;pronouns
-novembre;months
-nuit;time
-nul;other
-nulle;other
-nullement;other
-néanmoins;other
-nôtre;possessive
-nôtres;possessive
-ô;interjections
-octobre;months
-oh;interjections
-ohé;interjections
-olé;interjections
-ollé;interjections
-on;pronouns
-ont;avoir
-onze;cardinals
-onzième;ordinals
-or;coordination
-ou;coordination
-ouah;interjections
-ouais;interjections
-ouf;interjections
-ouh;interjections
-oui;other
-ouille;interjections
-oups;interjections
-oust;interjections
-ouste;interjections
-outre;prepositions
-où;pronouns
-paf;interjections
-pan;interjections
-par;prepositions
-parbleu;interjections
-parce;other
-pardi;interjections
-pardieu;interjections
-parfois;time
-parmi;prepositions
-partout;space
-pas;other
-passa;passer
-passai;passer
-passaient;passer
-passais;passer
-passait;passer
-passant;passer
-passas;passer
-passe;passer
-passent;passer
-passer;passer
-passera;passer
-passerai;passer
-passeraient;passer
-passerais;passer
-passerait;passer
-passeras;passer
-passerez;passer
-passeriez;passer
-passerions;passer
-passerons;passer
-passeront;passer
-passes;passer
-passez;passer
-passiez;passer
-passions;passer
-passons;passer
-passâmes;passer
-passâtes;passer
-passèrent;passer
-passé;passer
-patata;interjections
-patati;interjections
-patatras;interjections
-pendant;time
-personne;pronouns
-peu;other
-peuh;interjections
-peut;pouvoir
-peut-être;other
-peuvent;pouvoir
-peux;pouvoir
-pff;interjections
-pfft;interjections
-pif;interjections
-ploc;interjections
-plouf;interjections
-plus;other
-plusieurs;determinants
-plutôt;other
-posteriori;other
-pouah;interjections
-pouic;interjections
-pouf;interjections
-pour;prepositions
-pourquoi;other
-pourra;pouvoir
-pourrai;pouvoir
-pourraient;pouvoir
-pourrais;pouvoir
-pourrait;pouvoir
-pourras;pouvoir
-pourrez;pouvoir
-pourriez;pouvoir
-pourrions;pouvoir
-pourrons;pouvoir
-pourront;pouvoir
-pourtant;other
-pouvaient;pouvoir
-pouvais;pouvoir
-pouvait;pouvoir
-pouvant;pouvoir
-pouvez;pouvoir
-pouviez;pouvoir
-pouvions;pouvoir
-pouvoir;pouvoir
-pouvons;pouvoir
-premier;ordinals
-premiers;ordinals
-première;ordinals
-premièrement;ordinals
-premières;ordinals
-presque;other
-priori;other
-prochain;time
-proche;other
-prou;other
-près;space
-précédent;time
-pst;interjections
-psst;interjections
-pu;pouvoir
-puis;other
-puisque;subordination
-purent;pouvoir
-pus;pouvoir
-put;pouvoir
-pûmes;pouvoir
-pûtes;pouvoir
-qu;apost
-qu';apost
-qu'autant;other
-quand;subordination
-quant;other
-quarante;cardinals
-quarante-cinq;cardinals
-quarante-cinquième;ordinals
-quarante-deux;cardinals
-quarante-deuxième;ordinals
-quarante-et-unième;ordinals
-quarante-huit;cardinals
-quarante-huitième;ordinals
-quarante-neuf;cardinals
-quarante-neuvième;ordinals
-quarante-quatre;cardinals
-quarante-quatrième;ordinals
-quarante-sept;cardinals
-quarante-septième;ordinals
-quarante-six;cardinals
-quarante-sixième;ordinals
-quarante-trois;cardinals
-quarante-troisième;ordinals
-quarantième;ordinals
-quatorze;cardinals
-quatorzième;ordinals
-quatre;cardinals
-quatre-vingt;cardinals
-quatre-vingt-cinq;cardinals
-quatre-vingt-cinquième;ordinals
-quatre-vingt-deux;cardinals
-quatre-vingt-deuxième;ordinals
-quatre-vingt-dix;cardinals
-quatre-vingt-dix-huit;cardinals
-quatre-vingt-dix-huitième;ordinals
-quatre-vingt-dix-neuf;cardinals
-quatre-vingt-dix-neuvième;ordinals
-quatre-vingt-dix-sept;cardinals
-quatre-vingt-dix-septième;ordinals
-quatre-vingt-dixième;ordinals
-quatre-vingt-douze;cardinals
-quatre-vingt-douzième;ordinals
-quatre-vingt-huit;cardinals
-quatre-vingt-huitième;ordinals
-quatre-vingt-neuf;cardinals
-quatre-vingt-neuvième;ordinals
-quatre-vingt-onze;cardinals
-quatre-vingt-onzième;ordinals
-quatre-vingt-quatorze;cardinals
-quatre-vingt-quatorzième;ordinals
-quatre-vingt-quatre;cardinals
-quatre-vingt-quatrième;ordinals
-quatre-vingt-quinze;cardinals
-quatre-vingt-quinzième;ordinals
-quatre-vingt-seize;cardinals
-quatre-vingt-seizième;ordinals
-quatre-vingt-sept;cardinals
-quatre-vingt-septième;ordinals
-quatre-vingt-six;cardinals
-quatre-vingt-sixième;ordinals
-quatre-vingt-treize;cardinals
-quatre-vingt-treizième;ordinals
-quatre-vingt-trois;cardinals
-quatre-vingt-troisième;ordinals
-quatre-vingt-un;cardinals
-quatre-vingt-unième;ordinals
-quatre-vingtième;ordinals
-quatrième;ordinals
-quatrièmement;ordinals
-que;pronouns
-quel;determinants
-quelconque;other
-quelle;determinants
-quelles;determinants
-quelqu;other
-quelqu'un;other
-quelqu'une;other
-quelque;other
-quelquefois;time
-quelques;determinants
-quelques-uns;pronouns
-quels;determinants
-qui;pronouns
-quiconque;other
-quinze;cardinals
-quinzième;ordinals
-quoi;pronouns
-quoique;subordination
-quotidien;time
-rarement;time
-rien;other
-récemment;time
-régulièrement;time
-revoici;prepositions
-revoilà;prepositions
-s;apost
-s';apost
-sa;possessive
-sacrebleu;interjections
-samedi;days
-sans;prepositions
-saperlipopette;interjections
-sapristi;interjections
-sauf;prepositions
-se;pronouns
-second;ordinals
-seconde;ordinals
-secondes;ordinals
-seconds;ordinals
-seize;cardinals
-seizième;ordinals
-selon;prepositions
-semaine;time
-semaines;time
-sept;cardinals
-septembre;months
-septième;ordinals
-septièmement;ordinals
-sera;etre
-serai;etre
-seraient;etre
-serais;etre
-serait;etre
-seras;etre
-serez;etre
-seriez;etre
-serions;etre
-serons;etre
-seront;etre
-ses;possessive
-seul;other
-seulement;other
-si;subordination
-sien;possessive
-sienne;possessive
-siennes;possessive
-siens;possessive
-sinon;subordination
-sitôt;time
-six;cardinals
-sixième;ordinals
-sixièmement;ordinals
-snif;interjections
-soi;pronouns
-soi-même;pronouns
-soient;etre
-soir;time
-sois;etre
-soit;other
-soixante;cardinals
-soixante-cinq;cardinals
-soixante-cinquième;ordinals
-soixante-deux;cardinals
-soixante-deuxième;ordinals
-soixante-dix;cardinals
-soixante-dix-huit;cardinals
-soixante-dix-huitième;ordinals
-soixante-dix-neuf;cardinals
-soixante-dix-neuvième;ordinals
-soixante-dix-sept;cardinals
-soixante-dix-septième;ordinals
-soixante-dixième;ordinals
-soixante-douze;cardinals
-soixante-douzième;ordinals
-soixante-et-onzième;ordinals
-soixante-et-unième;ordinals
-soixante-huit;cardinals
-soixante-huitième;ordinals
-soixante-neuf;cardinals
-soixante-neuvième;ordinals
-soixante-quatorze;cardinals
-soixante-quatorzième;ordinals
-soixante-quatre;cardinals
-soixante-quatrième;ordinals
-soixante-quinze;cardinals
-soixante-quinzième;ordinals
-soixante-seize;cardinals
-soixante-seizième;ordinals
-soixante-sept;cardinals
-soixante-septième;ordinals
-soixante-six;cardinals
-soixante-sixième;ordinals
-soixante-treize;cardinals
-soixante-treizième;ordinals
-soixante-trois;cardinals
-soixante-troisième;ordinals
-soixantième;ordinals
-sommes;etre
-son;possessive
-sont;etre
-soudain;time
-sous;space
-souvent;time
-soyez;etre
-soyons;etre
-splash;interjections
-suis;etre
-suivant;time
-suivante;time
-suivantes;time
-suivants;time
-sur;space
-surtout;other
-t;apost
-t';apost
-ta;possessive
-tac;other
-tagada;interjections
-tandis;time
-tant;other
-taratata;interjections
-tard;time
-tardivement;time
-tchao;interjections
-te;pronouns
-tel;determinants
-telle;determinants
-tellement;other
-telles;determinants
-tels;determinants
-tes;possessive
-tic;interjections
-tien;possessive
-tienne;possessive
-tiennes;possessive
-tiens;possessive
-toc;interjections
-toi;pronouns
-toi-même;pronouns
-ton;possessive
-touchant;prepositions
-toujours;time
-tous;determinants
-tout;determinants
-toute;other
-toutefois;other
-toutes;determinants
-travers;space
-treize;cardinals
-treizième;ordinals
-trente;cardinals
-trente-cinq;cardinals
-trente-cinquième;ordinals
-trente-deux;cardinals
-trente-deuxième;ordinals
-trente-et-unième;ordinals
-trente-huit;cardinals
-trente-huitième;ordinals
-trente-neuf;cardinals
-trente-neuvième;ordinals
-trente-quatre;cardinals
-trente-quatrième;ordinals
-trente-sept;cardinals
-trente-septième;ordinals
-trente-six;cardinals
-trente-sixième;ordinals
-trente-trois;cardinals
-trente-troisième;ordinals
-trentième;ordinals
-trois;cardinals
-troisième;ordinals
-troisièmement;ordinals
-trop;other
-très;other
-tsouin;interjections
-tsoin;interjections
-tu;pronouns
-tudieu;interjections
-tôt;time
-un;determinants
-une;determinants
-unes;determinants
-uns;determinants
-va;aller
-vais;aller
-vas;aller
-veille;time
-vendredi;days
-vers;space
-versus;other
-via;prepositions
-vingt;cardinals
-vingt-cinq;cardinals
-vingt-cinquième;ordinals
-vingt-deux;cardinals
-vingt-deuxième;ordinals
-vingt-et-unième;ordinals
-vingt-huit;cardinals
-vingt-huitième;ordinals
-vingt-neuf;cardinals
-vingt-neuvième;ordinals
-vingt-quatre;cardinals
-vingt-quatrième;ordinals
-vingt-sept;cardinals
-vingt-septième;ordinals
-vingt-six;cardinals
-vingt-sixième;ordinals
-vingt-trois;cardinals
-vingt-troisième;ordinals
-vingtième;ordinals
-vive;interjections
-vlan;interjections
-voici;prepositions
-voilà;prepositions
-vont;aller
-vos;possessive
-votre;possessive
-votres;possessive
-vôtre;possessive
-vôtres;possessive
-vous;pronouns
-vous-mêmes;pronouns
-vroum;interjections
-vu;other
-wouah;interjections
-y;pronouns
-yeah;interjections
-youpi;interjections
-zou;interjections
-zut;interjections
-zéro;cardinals
+word¶category¶translation
+a¶avoir¶have;own
+à¶prepositions¶at;to
+abord¶other¶first;at first
+actuellement¶time¶at the moment;currently
+afin¶other¶in order to;so as to
+ah¶interjections¶ah;oh
+ai¶avoir¶have;own
+aie¶avoir¶have;own
+aient¶avoir¶have;own
+aies¶avoir¶have;own
+ailleurs¶space¶elsewhere;somewhere else
+ainsi¶other¶so;thus
+ait¶avoir¶have;own
+alentour¶space¶around;all around
+alla¶aller¶go;go to
+allai¶aller¶go;go to
+allaient¶aller¶go;go to
+allais¶aller¶go;go to
+allait¶aller¶go;go to
+allant¶aller¶go;go to
+allas¶aller¶go;go to
+aller¶aller¶go;go to
+allez¶aller¶go;go to
+alliez¶aller¶go;go to
+allions¶aller¶go;go to
+allo¶interjections¶hello;hi
+allons¶aller¶go;go to
+allâmes¶aller¶go;go to
+allâtes¶aller¶go;go to
+allèrent¶aller¶go;go to
+allé¶aller¶go;go to
+allô¶interjections¶hello;hi
+alors¶other¶therefore;as a result
+annuel¶time¶year;annual
+année¶time¶year;annual
+années¶time¶years
+antérieur¶time¶previous;earlier
+antérieure¶time¶previous;earlier
+antérieures¶time¶previous;earlier
+antérieurs¶time¶previous;earlier
+août¶months¶August
+après¶time¶after;behind
+après-demain¶time¶the day after tomorrow
+après-midi¶time¶afternoon;afternoon snack
+argh¶interjections¶ouch;ugh
+arrière¶space¶back;rear
+as¶avoir¶have;own
+assez¶other¶enough;quite
+au¶other¶at most;at least
+au-delà¶space¶beyond;past
+au-dessous¶space¶below;underneath
+au-dessus¶space¶above;overhead
+aucun¶pronouns¶none;no
+aucune¶other¶none;no
+aucuns¶other¶none;no
+aujourd¶time¶today
+aujourd'hui¶time¶today
+auprès¶other¶next to;beside
+auquel¶pronouns¶to whom;to which
+aura¶avoir¶have;own
+aurai¶avoir¶have;own
+auraient¶avoir¶have;own
+aurais¶avoir¶have;own
+aurait¶avoir¶have;own
+auras¶avoir¶have;own
+aurez¶avoir¶have;own
+auriez¶avoir¶have;own
+aurions¶avoir¶have;own
+aurons¶avoir¶have;own
+auront¶avoir¶have;own
+aussi¶other¶also;too
+autant¶other¶as much;so much
+autour¶space¶around;about
+autre¶other¶other;another
+autrefois¶time¶formerly;in the past
+autres¶determinants¶other;another
+aux¶prepositions¶to;at
+auxquelles¶pronouns¶to whom;to which
+auxquels¶pronouns¶to whom;to which
+avaient¶avoir¶have;own
+avais¶avoir¶have;own
+avait¶avoir¶have;own
+avant¶time¶before;in front of
+avant-hier¶time¶the day before yesterday
+avec¶prepositions¶with
+avez¶avoir¶have;own
+aviez¶avoir¶have;own
+avions¶avoir¶have;own
+avoir¶avoir¶have;own
+avons¶avoir¶have;own
+avril¶months¶April
+ayant¶avoir¶have;own
+ayez¶avoir¶have;own
+ayons¶avoir¶have;own
+aïe¶interjections¶ouch;oh dear
+badaboum¶interjections¶bang;crash
+bah¶interjections¶well;so
+bang¶interjections¶bang;pow
+banco¶interjections¶bank;deal
+bas¶space¶down;low
+basta¶interjections¶come on;enough
+beaucoup¶other¶a lot;much
+because¶anglicism¶because
+ben¶interjections¶well then;okay
+berk¶interjections¶yuck;ugh
+beurk¶interjections¶yuck;ugh
+bien¶other¶well;good
+bientôt¶time¶shortly;soon
+bigre¶interjections¶wow;goodness
+bim¶interjections¶sound of a car horn;beep
+bing¶interjections¶bang;pow
+bof¶interjections¶so-so;meh
+bon¶interjections¶well then;okay
+boudu¶interjections¶goodness;oh dear
+boum¶interjections¶boom;thud
+brrr¶interjections¶brr;shiver
+bye¶interjections¶goodbye;bye
+c¶apost¶this;it
+c'¶apost¶that;it
+c'est-à-dire¶other¶that is;in other words
+ça¶pronouns¶this;that
+çà¶space¶around;here and there
+car¶coordination¶because;for
+caramba¶interjection¶good grief;damn
+ce¶determinants¶it;that
+ceci¶pronouns¶this;that
+cela¶pronouns¶this;that
+celle¶pronouns¶who;that
+celle-ci¶pronouns¶who;that
+celle-là¶pronouns¶who;that
+celles¶pronouns¶who;that
+celles-ci¶pronouns¶who;that
+celles-là¶pronouns¶who;that
+celui¶pronouns¶who;that
+celui-ci¶pronouns¶who;that
+celui-là¶pronouns¶who;that
+celà¶other¶that;this
+cent¶cardinals¶one hundred
+centaine¶cardinals¶hundred;hundreds
+centaines¶cardinals¶hundred;hundreds
+centième¶ordinals¶hundredth
+cependant¶other¶however;nevertheless
+certain¶other¶unknown;some
+certaine¶other¶certain;some
+certainement¶other¶certainly;definitely
+certaines¶other¶certain;some
+certains¶pronouns¶certain;some
+certes¶other¶truly;indeed
+ces¶determinants¶this;that
+cet¶determinants¶this;that
+cette¶determinants¶this;that
+ceux¶pronouns¶those;these people
+ceux-ci¶pronouns¶who;that
+ceux-là¶pronouns¶who;that
+chacun¶pronouns¶each;everyone
+chacune¶other¶each;everyone
+chaque¶determinants¶each;every
+cher¶other¶dear;expensive
+chers¶other¶dear;expensive
+chez¶space¶at;at the home of
+chiche¶interjections¶if you please;cheeky
+chut¶interjections¶hush;quiet
+chère¶other¶dear;expensive
+chères¶other¶dear;expensive
+ci¶space¶here;there
+ciao¶interjections¶goodbye;bye
+cinq¶cardinals¶five
+cinquantaine¶cardinals¶approximately fifty;around fifty
+cinquante¶cardinals¶fifty
+cinquante-cinq¶cardinals¶fifty-five
+cinquante-cinquième¶ordinals¶fifty-fifth
+cinquante-deux¶cardinals¶fifty-two
+cinquante-deuxième¶ordinals¶fifty-second
+cinquante-et-unième¶ordinals¶fifty-first
+cinquante-huit¶cardinals¶fifty-eight
+cinquante-huitième¶ordinals¶fifty-eighth
+cinquante-neuf¶cardinals¶fifty-nine
+cinquante-neuvième¶ordinals¶fifty-ninth
+cinquante-quatre¶cardinals¶fifty-four
+cinquante-quatrième¶ordinals¶fifty-fourth
+cinquante-sept¶cardinals¶fifty-seven
+cinquante-septième¶ordinals¶fifty-seventh
+cinquante-six¶cardinals¶fifty-six
+cinquante-sixième¶ordinals¶fifty-sixth
+cinquante-trois¶cardinals¶fifty-three
+cinquante-troisième¶ordinals¶fifty-third
+cinquantième¶ordinals¶fiftieth
+cinquième¶ordinals¶fifth
+cinquièmement¶ordinals¶fifthly
+clac¶interjections¶bang;pow
+clic¶interjections¶click;clicking sound
+combien¶other¶how much;how many
+comme¶subordination¶as;like
+comment¶other¶how
+concernant¶prepositions¶concerning;about
+constamment¶time¶constantly;continually
+contre¶space¶against
+couic¶interjections¶sound of a cluck;cluck
+crac¶interjections¶bang;pow
+caramba¶interjections¶good grief;damn
+côté¶space¶side;coast
+d¶apost¶of;from
+d'¶apost¶from;of
+d'abord¶time¶first;at first
+d'ailleurs¶other¶besides;moreover
+d'autant¶other¶all the more;as much
+d'où¶other¶from where;where from
+d'un¶other¶of a;of an
+d'une¶other¶of a;of an
+damned¶anglicism¶damned;darn
+dans¶space¶in;inside
+davantage¶other¶much more;moreover
+de¶prepositions¶from;of
+dedans¶space¶inside;within
+dehors¶space¶outside;outdoors
+delà¶other¶beyond;over there
+demain¶time¶tomorrow
+de part en part¶other¶from end to end;throughout
+depuis¶time¶since;from
+dernièrement¶time¶recently;lately
+derrière¶space¶behind;after
+des¶determinants¶of the;from the
+desdites¶other¶aforementioned;said
+desdits¶other¶aforementioned;said
+desquelles¶pronouns¶which;whom
+desquels¶pronouns¶which;whom
+dessous¶space¶below;under
+dessus¶space¶above;over
+deux¶cardinals¶two
+deuxième¶ordinals¶second;two
+deuxièmement¶ordinals¶secondly
+deuxièmes¶ordinals¶second;two
+devaient¶devoir¶must;have to;owe
+devais¶devoir¶must;have to;owe
+devait¶devoir¶must;have to;owe
+devant¶devoir¶must;have to;owe
+devez¶devoir¶must;have to;owe
+deviez¶devoir¶must;have to;owe
+devions¶devoir¶must;have to;owe
+devoir¶devoir¶must;have to;owe
+devons¶devoir¶must;have to;owe
+devra¶devoir¶must;have to;owe
+devrai¶devoir¶must;have to;owe
+devraient¶devoir¶must;have to;owe
+devrais¶devoir¶must;have to;owe
+devrait¶devoir¶must;have to;owe
+devras¶devoir¶must;have to;owe
+devrez¶devoir¶must;have to;owe
+devriez¶devoir¶must;have to;owe
+devrions¶devoir¶must;have to;owe
+devrons¶devoir¶must;have to;owe
+devront¶devoir¶must;have to;owe
+diantre¶interjections¶damn;darn
+dimanche¶days¶day;Sunday
+ding¶interjections¶ding;ringing sound
+dira¶dire¶say;tell
+dirai¶dire¶say;tell
+diraient¶dire¶say;tell
+dirais¶dire¶say;tell
+dirait¶dire¶say;tell
+diras¶dire¶say;tell
+dire¶dire¶say;tell
+dirent¶dire¶say;tell
+direz¶dire¶say;tell
+diriez¶dire¶say;tell
+dirions¶dire¶say;tell
+dirons¶dire¶say;tell
+diront¶dire¶say;tell
+dis¶dire¶say;tell
+disaient¶dire¶say;tell
+disais¶dire¶say;tell
+disait¶dire¶say;tell
+disant¶dire¶say;tell
+disent¶dire¶say;tell
+disiez¶dire¶say;tell
+disions¶dire¶say;tell
+disons¶dire¶say;tell
+dit¶dire¶say;tell
+dite¶other¶aforementioned;said
+dites¶dire¶say;tell
+dix¶cardinals¶ten
+dix-huit¶cardinals¶eighteen
+dix-huitième¶ordinals¶eighteenth
+dix-neuf¶cardinals¶nineteen
+dix-neuvième¶ordinals¶nineteenth
+dix-sept¶cardinals¶seventeen
+dix-septième¶ordinals¶seventeenth
+dixième¶ordinals¶tenth
+dixièmement¶ordinals¶tenthly
+dizaine¶cardinals¶dozen;ten or so
+dizaines¶cardinals¶dozen;ten or so
+dois¶devoir¶must;have to;owe
+doit¶devoir¶must;have to;owe
+doivent¶devoir¶must;have to;owe
+donc¶coordination¶so;therefore
+dong¶interjections¶ding;dong
+dont¶pronouns¶whom;whose
+douze¶cardinals¶twelve
+douzième¶ordinals¶twelfth
+dring¶interjections¶ding;dong
+du¶other¶of the;from the
+dudit¶other¶aforementioned;said
+duquel¶pronouns¶which;whom
+durant¶prepositions¶throughout;during
+dès¶subordination¶as soon as;when
+décembre¶months¶December
+déjà¶time¶already;from now on
+désormais¶time¶already;from now on
+dîmes¶dire¶say;tell
+dîtes¶dire¶say;tell
+dû¶devoir¶must;have to;owe
+dûe¶devoir¶must;have to;owe
+dûes¶devoir¶must;have to;owe
+dûs¶devoir¶must;have to;owe
+e¶apost¶and
+également¶other¶also;equally
+eh¶interjections¶ah;oh
+elle¶pronouns¶she;it
+elle-même¶pronouns¶themselves;oneself
+elles¶pronouns¶they;them
+elles-mêmes¶pronouns¶themselves;oneself
+en¶pronouns¶in;by
+encore¶time¶still;yet
+enfin¶other¶finally;at last
+ensemble¶other¶whole;entire
+ensuite¶other¶later;afterwards
+entre¶space¶between;among
+envers¶prepositions¶toward;to
+environ¶other¶almost;about
+es¶etre¶be;exist
+ès¶prepositions¶in the;at the
+est¶etre¶be;exist
+est-à-dire¶other¶that is to say
+et¶coordination¶and
+étaient¶etre¶be;exist
+étais¶etre¶be;exist
+était¶etre¶be;exist
+étant¶etre¶be;exist
+etc¶other¶and so on;et cetera
+été¶etre¶be;exist
+étée¶etre¶be;exist
+étées¶etre¶be;exist
+étés¶etre¶be;exist
+étiez¶etre¶be;exist
+étions¶etre¶be;exist
+êtes¶etre¶be;exist
+être¶etre¶be;exist
+eu¶avoir¶have;own
+eue¶avoir¶have;own
+eues¶avoir¶have;own
+euh¶interjections¶huh;hey
+eurent¶avoir¶have;own
+eurêka¶interjections¶eureka;I have found it
+eus¶avoir¶have;own
+eusse¶avoir¶have;own
+eussent¶avoir¶have;own
+eusses¶avoir¶have;own
+eussiez¶avoir¶have;own
+eussions¶avoir¶have;own
+eut¶avoir¶have;own
+eux¶pronouns¶them;those
+eux-mêmes¶pronouns¶themselves;oneself
+excepté¶other¶including;except
+extenso¶other¶entirely;fully
+extérieur¶space¶outside;exterior
+eûmes¶avoir¶have;own
+eût¶avoir¶have;own
+eûtes¶avoir¶have;own
+face¶space¶face;opposite
+faire¶faire¶do;make
+fais¶faire¶do;make
+faisaient¶faire¶do;make
+faisais¶faire¶do;make
+faisait¶faire¶do;make
+faisant¶faire¶do;make
+faisiez¶faire¶do;make
+faisions¶faire¶do;make
+faisons¶faire¶do;make
+fait¶faire¶do;make
+faites¶faire¶do;make
+fallait¶falloir¶be necessary;have to
+falloir¶falloir¶be necessary;have to
+fallu¶falloir¶be necessary;have to
+fallut¶falloir¶be necessary;have to
+faudra¶falloir¶be necessary;have to
+faudrait¶falloir¶be necessary;have to
+faut¶falloir¶be necessary;have to
+fera¶faire¶do;make
+ferai¶faire¶do;make
+feraient¶faire¶do;make
+ferais¶faire¶do;make
+ferait¶faire¶do;make
+feras¶faire¶do;make
+ferez¶faire¶do;make
+feriez¶faire¶do;make
+ferions¶faire¶do;make
+ferons¶faire¶do;make
+feront¶faire¶do;make
+fi¶interjections¶ugh;oh dear
+fichtre¶interjections¶damn;darn
+fine¶other¶fine;thin;delicate
+firent¶faire¶do;make
+fis¶faire¶do;make
+fit¶faire¶do;make
+flac¶interjections¶bang;pow
+floc¶interjections¶bang;pow
+fois¶other¶once;at one time
+font¶faire¶do;make
+fortiori¶other¶all the more;a fortiori
+fréquemment¶time¶frequently;often
+furent¶etre¶be;exist
+fus¶etre¶be;exist
+fusse¶etre¶be;exist
+fussent¶etre¶be;exist
+fusses¶etre¶be;exist
+fussiez¶etre¶be;exist
+fussions¶etre¶be;exist
+fut¶etre¶be;exist
+février¶months¶February
+fîmes¶faire¶do;make
+fîtes¶faire¶do;make
+fûmes¶etre¶be;exist
+fût¶etre¶be;exist
+fûtes¶etre¶be;exist
+grand-chose¶other¶great thing;big deal
+grâce¶other¶thanks;because of
+guère¶other¶hardly;scarcely
+h¶apost¶h;the letter h
+ha¶interjections¶ah;oh
+haut¶space¶high;up
+hebdomadaire¶time¶weekly;every week
+hein¶interjections¶huh;hey
+hello¶interjections¶hello;hi
+hem¶interjections¶huh;hey
+hep¶interjections¶huh;hey
+heu¶interjections¶huh;hey
+heure¶time¶hour;time
+heures¶time¶hour;time
+hi¶interjections¶hello;hi
+hier¶time¶yesterday
+hip¶interjections¶hip;hip hip hooray
+hisse¶interjections¶sound of a horse;go on
+ho¶interjections¶hey;oh
+holà¶interjections¶hey;hey there
+hop¶interjections¶hop;there
+hormis¶prepositions¶except;apart from
+hors¶space¶outside;beyond
+hou¶interjections¶hey;oh
+houhou¶interjections¶hey;hello
+houlà¶interjections¶hey;come on
+houp¶interjections¶hey;there
+hourra¶interjections¶hurrah;hooray
+hue¶interjections¶sound of a horse;go on
+hui¶time¶here;today
+huit¶cardinals¶eight
+huitième¶ordinals¶eighth
+huitièmement¶ordinals¶eighthly
+hum¶interjections¶hmm;hum
+hurrah¶interjections¶hurrah;hooray
+hé¶interjections¶ah;oh
+hélas¶other¶alas;unfortunately
+ici¶space¶here;there
+il¶pronouns¶he;it
+ils¶pronouns¶they;them
+immédiat¶time¶instant;immediate
+immédiatement¶time¶immediately;at once
+in¶other¶in
+incessant¶time¶constantly;unceasingly
+instantanément¶time¶immediately;instantly
+intérieur¶space¶inside;interior
+ira¶aller¶go;go to
+irai¶aller¶go;go to
+iraient¶aller¶go;go to
+irais¶aller¶go;go to
+irait¶aller¶go;go to
+iras¶aller¶go;go to
+irez¶aller¶go;go to
+iriez¶aller¶go;go to
+irions¶aller¶go;go to
+irons¶aller¶go;go to
+iront¶aller¶go;go to
+j¶apost¶I
+j'¶apost¶I;me
+jamais¶time¶never;not ever
+janvier¶months¶January
+je¶pronouns¶I;me
+jeudi¶days¶day;Thursday
+jour¶time¶day;daily
+jours¶time¶morning;day
+juillet¶months¶July
+juin¶months¶June
+jusqu¶other¶to;at
+jusqu'au¶other¶until;as far as
+jusqu'aux¶other¶until;as far as
+jusqu'en¶other¶until;as far as
+jusqu'ici¶time¶until;as far as
+jusqu'à¶other¶until;as far as
+jusque¶prepositions¶until;as far as
+juste¶other¶right;correct
+l¶apost¶the;it
+l'¶apost¶the;that
+la¶determinants¶the;that
+laquelle¶pronouns¶which;what
+le¶determinants¶the;that
+lendemain¶time¶next day;following day
+lendemains¶time¶next day;following day
+lequel¶pronouns¶which;what
+les¶determinants¶the;that
+lès¶space¶near;beside
+lesquelles¶pronouns¶which;what
+lesquels¶pronouns¶which;what
+leur¶pronouns¶them;to them
+leurs¶possessive¶them;to them
+lez¶space¶near;beside
+loin¶space¶far;far away
+longtemps¶time¶long;for a long time
+lors¶time¶during;when
+lorsque¶subordination¶when;while
+lui¶pronouns¶him;her;it
+lui-même¶pronouns¶themselves;oneself
+lundi¶days¶day;Monday
+là¶space¶here;there
+là-bas¶space¶there;over there
+m¶apost¶me;my
+m'¶apost¶me;myself
+ma¶possessive¶my
+mai¶months¶May
+maint¶other¶many;several
+maintenant¶time¶now
+mais¶coordination¶but
+malgré¶prepositions¶despite;in spite of
+mardi¶days¶day;Tuesday
+mars¶months¶March
+matin¶time¶morning
+mazette¶interjections¶wow;goodness
+me¶pronouns¶me;myself
+mensuel¶time¶monthly;every month
+mercredi¶days¶day;Wednesday
+mes¶possessive¶my
+met¶mettre¶put;place
+mets¶mettre¶put;place
+mettaient¶mettre¶put;place
+mettais¶mettre¶put;place
+mettait¶mettre¶put;place
+mettant¶mettre¶put;place
+mettent¶mettre¶put;place
+mettez¶mettre¶put;place
+mettiez¶mettre¶put;place
+mettions¶mettre¶put;place
+mettons¶mettre¶put;place
+mettra¶mettre¶put;place
+mettrai¶mettre¶put;place
+mettraient¶mettre¶put;place
+mettrais¶mettre¶put;place
+mettrait¶mettre¶put;place
+mettras¶mettre¶put;place
+mettre¶mettre¶put;place
+mettrez¶mettre¶put;place
+mettriez¶mettre¶put;place
+mettrions¶mettre¶put;place
+mettrons¶mettre¶put;place
+mettront¶mettre¶put;place
+meuh¶interjections¶sound of a moo;moo
+mi¶other¶a little;half
+miam¶interjections¶sound of a munch;yum
+mi-août¶months¶mid-August
+mi-avril¶months¶mid-April
+mi-décembre¶months¶mid-December
+mi-février¶months¶mid-February
+mi-janvier¶months¶mid-January
+mi-juillet¶months¶mid-July
+mi-juin¶months¶mid-June
+mi-mai¶months¶mid-May
+mi-mars¶months¶mid-March
+mi-novembre¶months¶mid-November
+mi-octobre¶months¶mid-October
+mi-septembre¶months¶mid-September
+miam¶interjections¶sound of a munch;yum
+midi¶time¶midday;noon
+mien¶possessive¶mine;my own
+mienne¶possessive¶mine;my own
+miennes¶possessive¶mine;my own
+miens¶possessive¶mine;my own
+milieu¶space¶middle;center
+mille¶cardinals¶thousand
+millier¶cardinals¶thousand;thousands
+milliers¶cardinals¶thousand;thousands
+millième¶ordinals¶thousandth
+mince¶interjections¶damn;darn
+minuit¶time¶midnight
+minute¶time¶minute;minutes
+minutes¶time¶minute;minutes
+mirent¶mettre¶put;place
+mis¶mettre¶put;place
+mit¶mettre¶put;place
+moi¶pronouns¶me;myself
+moi-même¶pronouns¶themselves;oneself
+moins¶other¶less;minus
+mois¶time¶month
+mon¶possessive¶my
+morbelu¶interjections¶good heavens;good grief
+mouais¶interjections¶so-so;meh
+moyennant¶prepositions¶by means of;in exchange for
+même¶other¶same;even
+mêmes¶other¶same;even
+mîmes¶mettre¶put;place
+mîtes¶mettre¶put;place
+motus¶interjections¶hush;quiet
+n¶apost¶not;no
+n'¶apost¶not
+ne¶other¶not
+neuf¶cardinals¶nine
+neuvième¶ordinals¶ninth
+neuvièmement¶ordinals¶ninthly
+ni¶coordination¶nor
+non¶other¶no
+nonobstant¶prepositions¶neither;nor
+nos¶possessive¶our
+notamment¶other¶namely;in particular
+notre¶possessive¶our
+notres¶possessive¶ours;our own
+nous¶pronouns¶we;us
+nous-mêmes¶pronouns¶themselves;oneself
+novembre¶months¶November
+nuit¶time¶night;evening
+nul¶other¶none;no one
+nulle¶other¶nowhere;wherever
+nullement¶other¶not at all;in no way
+néanmoins¶other¶however;yet
+nôtre¶possessive¶ours;our own
+nôtres¶possessive¶ours;our own
+ô¶interjections¶oh
+octobre¶months¶October
+oh¶interjections¶ah;oh
+ohé¶interjections¶ah;oh
+olé¶interjections¶bravo;well done
+ollé¶interjections¶bravo;well done
+on¶pronouns¶one;we;they
+ont¶avoir¶have;own
+onze¶cardinals¶eleven
+onzième¶ordinals¶eleventh
+or¶coordination¶yet;now
+ou¶coordination¶or
+ouah¶interjections¶wow;whoa
+ouais¶interjections¶yes;yeah
+ouf¶interjections¶phew;thank goodness
+ouh¶interjections¶hey;oh
+oui¶other¶yes;yeah
+ouille¶interjections¶ouch;oh dear
+oups¶interjections¶oops;whoops
+oust¶interjections¶go away;shoo
+ouste¶interjections¶go away;shoo
+outre¶prepositions¶except;apart from
+où¶pronouns¶where;wherever
+paf¶interjections¶bang;pow
+pan¶interjections¶bang;pow
+par¶prepositions¶by;through
+parbleu¶interjections¶good heavens;goodness
+parce¶other¶because;since
+pardi¶interjections¶good heavens;goodness
+pardieu¶interjections¶good heavens;goodness
+parfois¶time¶sometimes;at times
+parmi¶prepositions¶between;among
+partout¶space¶everywhere;all over
+pas¶other¶not;never
+passa¶passer¶pass;spend;go by
+passai¶passer¶pass;spend;go by
+passaient¶passer¶pass;spend;go by
+passais¶passer¶pass;spend;go by
+passait¶passer¶pass;spend;go by
+passant¶passer¶pass;spend;go by
+passas¶passer¶pass;spend;go by
+passe¶passer¶pass;spend;go by
+passent¶passer¶pass;spend;go by
+passer¶passer¶pass;spend;go by
+passera¶passer¶pass;spend;go by
+passerai¶passer¶pass;spend;go by
+passeraient¶passer¶pass;spend;go by
+passerais¶passer¶pass;spend;go by
+passerait¶passer¶pass;spend;go by
+passeras¶passer¶pass;spend;go by
+passerez¶passer¶pass;spend;go by
+passeriez¶passer¶pass;spend;go by
+passerions¶passer¶pass;spend;go by
+passerons¶passer¶pass;spend;go by
+passeront¶passer¶pass;spend;go by
+passes¶passer¶pass;spend;go by
+passez¶passer¶pass;spend;go by
+passiez¶passer¶pass;spend;go by
+passions¶passer¶pass;spend;go by
+passons¶passer¶pass;spend;go by
+passâmes¶passer¶pass;spend;go by
+passâtes¶passer¶pass;spend;go by
+passèrent¶passer¶pass;spend;go by
+passé¶passer¶pass;spend;go by
+patata¶interjections¶blah blah;and so on
+patati¶interjections¶blah blah;and so on
+patatras¶interjections¶boom;thud
+pendant¶time¶during;for
+personne¶pronouns¶body;person
+peu¶other¶little;few
+peuh¶interjections¶pah;ugh
+peut¶pouvoir¶can;be able to
+peut-être¶other¶maybe;perhaps
+peuvent¶pouvoir¶can;be able to
+peux¶pouvoir¶can;be able to
+pff¶interjections¶nonsense;blah
+pfft¶interjections¶nonsense;blah
+pif¶interjections¶bang;pow
+ploc¶interjections¶bang;pow
+plouf¶interjections¶sound of a splash;splash
+plus¶other¶more;most
+plusieurs¶determinants¶several;many
+plutôt¶other¶rather;instead
+posteriori¶other¶afterwards;in retrospect
+pouah¶interjections¶ugh;yuck
+pouic¶interjections¶squeak;whistle
+pouf¶interjections¶pouf;poof
+pour¶prepositions¶for;to
+pourquoi¶other¶why;what for
+pourra¶pouvoir¶can;be able to
+pourrai¶pouvoir¶can;be able to
+pourraient¶pouvoir¶can;be able to
+pourrais¶pouvoir¶can;be able to
+pourrait¶pouvoir¶can;be able to
+pourras¶pouvoir¶can;be able to
+pourrez¶pouvoir¶can;be able to
+pourriez¶pouvoir¶can;be able to
+pourrions¶pouvoir¶can;be able to
+pourrons¶pouvoir¶can;be able to
+pourront¶pouvoir¶can;be able to
+pourtant¶other¶nevertheless;still
+pouvaient¶pouvoir¶can;be able to
+pouvais¶pouvoir¶can;be able to
+pouvait¶pouvoir¶can;be able to
+pouvant¶pouvoir¶can;be able to
+pouvez¶pouvoir¶can;be able to
+pouviez¶pouvoir¶can;be able to
+pouvions¶pouvoir¶can;be able to
+pouvoir¶pouvoir¶can;be able to
+pouvons¶pouvoir¶can;be able to
+premier¶ordinals¶first
+premiers¶ordinals¶first;before
+première¶ordinals¶first
+premièrement¶ordinals¶firstly;principally
+premières¶ordinals¶first;before
+presque¶other¶almost;about
+priori¶other¶beforehand;in advance
+prochain¶time¶next;upcoming
+proche¶other¶near;close
+prou¶other¶a lot;plenty
+près¶space¶near;close by
+précédent¶time¶the previous;preceding
+pst¶interjections¶hiss;shh
+psst¶interjections¶hiss;shh
+pu¶pouvoir¶can;be able to
+puis¶other¶then;next
+puisque¶subordination¶since;because
+purent¶pouvoir¶can;be able to
+pus¶pouvoir¶can;be able to
+put¶pouvoir¶can;be able to
+pûmes¶pouvoir¶can;be able to
+pûtes¶pouvoir¶can;be able to
+qu¶apost¶what;that which
+qu'¶apost¶who;that;which
+qu'autant¶other¶how much;as much
+quand¶subordination¶when;while
+quant¶other¶as for;as to
+quarante¶cardinals¶forty
+quarante-cinq¶cardinals¶forty-five
+quarante-cinquième¶ordinals¶forty-fifth
+quarante-deux¶cardinals¶forty-two
+quarante-deuxième¶ordinals¶forty-second
+quarante-et-unième¶ordinals¶forty-first
+quarante-huit¶cardinals¶forty-eight
+quarante-huitième¶ordinals¶forty-eighth
+quarante-neuf¶cardinals¶forty-nine
+quarante-neuvième¶ordinals¶forty-ninth
+quarante-quatre¶cardinals¶forty-four
+quarante-quatrième¶ordinals¶forty-fourth
+quarante-sept¶cardinals¶forty-seven
+quarante-septième¶ordinals¶forty-seventh
+quarante-six¶cardinals¶forty-six
+quarante-sixième¶ordinals¶forty-sixth
+quarante-trois¶cardinals¶forty-three
+quarante-troisième¶ordinals¶forty-third
+quarantième¶ordinals¶fortieth
+quatorze¶cardinals¶fourteen
+quatorzième¶ordinals¶fourteenth
+quatre¶cardinals¶four
+quatre-vingt¶cardinals¶eighty
+quatre-vingt-cinq¶cardinals¶eighty-five
+quatre-vingt-cinquième¶ordinals¶eighty-fifth
+quatre-vingt-deux¶cardinals¶eighty-two
+quatre-vingt-deuxième¶ordinals¶eighty-second
+quatre-vingt-dix¶cardinals¶ninety
+quatre-vingt-dix-huit¶cardinals¶ninety-eight
+quatre-vingt-dix-huitième¶ordinals¶ninety-eighth
+quatre-vingt-dix-neuf¶cardinals¶ninety-nine
+quatre-vingt-dix-neuvième¶ordinals¶ninety-ninth
+quatre-vingt-dix-sept¶cardinals¶ninety-seven
+quatre-vingt-dix-septième¶ordinals¶ninety-seventh
+quatre-vingt-dixième¶ordinals¶ninetieth
+quatre-vingt-douze¶cardinals¶ninety-two
+quatre-vingt-douzième¶ordinals¶ninety-second
+quatre-vingt-huit¶cardinals¶eighty-eight
+quatre-vingt-huitième¶ordinals¶eighty-eighth
+quatre-vingt-neuf¶cardinals¶eighty-nine
+quatre-vingt-neuvième¶ordinals¶eighty-ninth
+quatre-vingt-onze¶cardinals¶ninety-one
+quatre-vingt-onzième¶ordinals¶ninety-first
+quatre-vingt-quatorze¶cardinals¶ninety-four
+quatre-vingt-quatorzième¶ordinals¶ninety-fourth
+quatre-vingt-quatre¶cardinals¶eighty-four
+quatre-vingt-quatrième¶ordinals¶eighty-fourth
+quatre-vingt-quinze¶cardinals¶ninety-five
+quatre-vingt-quinzième¶ordinals¶ninety-fifth
+quatre-vingt-seize¶cardinals¶ninety-six
+quatre-vingt-seizième¶ordinals¶ninety-sixth
+quatre-vingt-sept¶cardinals¶eighty-seven
+quatre-vingt-septième¶ordinals¶eighty-seventh
+quatre-vingt-six¶cardinals¶eighty-six
+quatre-vingt-sixième¶ordinals¶eighty-sixth
+quatre-vingt-treize¶cardinals¶ninety-three
+quatre-vingt-treizième¶ordinals¶ninety-third
+quatre-vingt-trois¶cardinals¶eighty-three
+quatre-vingt-troisième¶ordinals¶eighty-third
+quatre-vingt-un¶cardinals¶eighty-one
+quatre-vingt-unième¶ordinals¶eighty-first
+quatre-vingtième¶ordinals¶eightieth
+quatrième¶ordinals¶fourth
+quatrièmement¶ordinals¶fourthly
+que¶pronouns¶which;that
+quel¶determinants¶which;what
+quelconque¶other¶any;whatever
+quelle¶determinants¶which;what
+quelles¶determinants¶which;what
+quelqu¶other¶someone;anyone
+quelqu'un¶other¶someone;anyone
+quelqu'une¶other¶someone;anyone
+quelque¶other¶some;several
+quelquefois¶time¶sometimes;occasionally
+quelques¶determinants¶some;several
+quelques-uns¶pronouns¶some;several
+quels¶determinants¶which;what
+qui¶pronouns¶who;whom
+quiconque¶other¶anyone;whoever
+quinze¶cardinals¶fifteen
+quinzième¶ordinals¶fifteenth
+quoi¶pronouns¶what;which
+quoique¶subordination¶although;though
+quotidien¶time¶daily;everyday
+rarement¶time¶rarely;seldom
+rien¶other¶nothing;not anything
+récemment¶time¶recently;lately
+régulièrement¶time¶repeatedly;regularly
+revoici¶prepositions¶there;here it is
+revoilà¶prepositions¶there;here it is
+s¶apost¶self;oneself
+s'¶apost¶oneself;each other
+sa¶possessive¶his;her;its
+sacrebleu¶interjections¶good heavens;good grief
+samedi¶days¶day;Saturday
+sans¶prepositions¶without
+saperlipopette¶interjections¶good heavens;good grief
+sapristi¶interjections¶good heavens;good grief
+sauf¶prepositions¶except;apart from
+se¶pronouns¶oneself;himself;herself
+second¶ordinals¶second
+seconde¶ordinals¶second
+secondes¶ordinals¶second;next
+seconds¶ordinals¶second;next
+seize¶cardinals¶sixteen
+seizième¶ordinals¶sixteenth
+selon¶prepositions¶according to;depending on
+semaine¶time¶week;weekly
+semaines¶time¶week;weeks
+sept¶cardinals¶seven
+septembre¶months¶September
+septième¶ordinals¶seventh
+septièmement¶ordinals¶seventhly
+sera¶etre¶be;exist
+serai¶etre¶be;exist
+seraient¶etre¶be;exist
+serais¶etre¶be;exist
+serait¶etre¶be;exist
+seras¶etre¶be;exist
+serez¶etre¶be;exist
+seriez¶etre¶be;exist
+serions¶etre¶be;exist
+serons¶etre¶be;exist
+seront¶etre¶be;exist
+ses¶possessive¶his;her;its
+seul¶other¶single;alone
+seulement¶other¶only;just
+si¶subordination¶provided that;if
+sien¶possessive¶his;her;their own
+sienne¶possessive¶his;her;their own
+siennes¶possessive¶his;her;their own
+siens¶possessive¶his;her;their own
+sinon¶subordination¶otherwise;if not
+sitôt¶time¶immediately;at once
+six¶cardinals¶six
+sixième¶ordinals¶sixth
+sixièmement¶ordinals¶sixthly
+snif¶interjections¶sniff;sniffle
+soi¶pronouns¶alone;oneself
+soi-même¶pronouns¶themselves;oneself
+soient¶etre¶be;exist
+soir¶time¶night;evening
+sois¶etre¶be;exist
+soit¶other¶is;be
+soixante¶cardinals¶sixty
+soixante-cinq¶cardinals¶sixty-five
+soixante-cinquième¶ordinals¶sixty-fifth
+soixante-deux¶cardinals¶sixty-two
+soixante-deuxième¶ordinals¶sixty-second
+soixante-dix¶cardinals¶seventy
+soixante-dix-huit¶cardinals¶seventy-eight
+soixante-dix-huitième¶ordinals¶seventy-eighth
+soixante-dix-neuf¶cardinals¶seventy-nine
+soixante-dix-neuvième¶ordinals¶seventy-ninth
+soixante-dix-sept¶cardinals¶seventy-seven
+soixante-dix-septième¶ordinals¶seventy-seventh
+soixante-dixième¶ordinals¶seventieth
+soixante-douze¶cardinals¶seventy-two
+soixante-douzième¶ordinals¶seventy-second
+soixante-et-onzième¶ordinals¶seventy-first
+soixante-et-unième¶ordinals¶sixty-first
+soixante-huit¶cardinals¶sixty-eight
+soixante-huitième¶ordinals¶sixty-eighth
+soixante-neuf¶cardinals¶sixty-nine
+soixante-neuvième¶ordinals¶sixty-ninth
+soixante-quatorze¶cardinals¶seventy-four
+soixante-quatorzième¶ordinals¶seventy-fourth
+soixante-quatre¶cardinals¶sixty-four
+soixante-quatrième¶ordinals¶sixty-fourth
+soixante-quinze¶cardinals¶seventy-five
+soixante-quinzième¶ordinals¶seventy-fifth
+soixante-seize¶cardinals¶seventy-six
+soixante-seizième¶ordinals¶seventy-sixth
+soixante-sept¶cardinals¶sixty-seven
+soixante-septième¶ordinals¶sixty-seventh
+soixante-six¶cardinals¶sixty-six
+soixante-sixième¶ordinals¶sixty-sixth
+soixante-treize¶cardinals¶seventy-three
+soixante-treizième¶ordinals¶seventy-third
+soixante-trois¶cardinals¶sixty-three
+soixante-troisième¶ordinals¶sixty-third
+soixantième¶ordinals¶sixtieth
+sommes¶etre¶be;exist
+son¶possessive¶his;her;its
+sont¶etre¶be;exist
+soudain¶time¶suddenly;all at once
+sous¶space¶under;below
+souvent¶time¶often;frequently
+soyez¶etre¶be;exist
+soyons¶etre¶be;exist
+splash¶interjections¶splash;splatter
+suis¶etre¶be;exist
+suivant¶time¶next;following
+suivante¶time¶next;following
+suivantes¶time¶next;following
+suivants¶time¶next;following
+sur¶space¶over;above
+surtout¶other¶above all;especially
+t¶apost¶you;your
+t'¶apost¶you;yourself
+ta¶possessive¶your
+tac¶other¶bang;pow
+tagada¶interjections¶sound of a horse;clippety-clop
+tandis¶time¶while;whereas
+tant¶other¶so much;so many
+taratata¶interjections¶nonsense;come off it
+tard¶time¶late;later
+tardivement¶time¶late;late in the day
+tchao¶interjections¶goodbye;bye
+te¶pronouns¶you;yourself
+tel¶determinants¶such;so
+telle¶determinants¶such;so
+tellement¶other¶so;so much
+telles¶determinants¶such;so
+tels¶determinants¶such;so
+tes¶possessive¶your
+tic¶interjections¶tick;ticking sound
+tien¶possessive¶yours;your own
+tienne¶possessive¶yours;your own
+tiennes¶possessive¶yours;your own
+tiens¶possessive¶yours;your own
+toc¶interjections¶bang;pow
+toi¶pronouns¶me;myself
+toi-même¶pronouns¶themselves;oneself
+ton¶possessive¶your
+touchant¶prepositions¶concerning;about
+toujours¶time¶always
+tous¶determinants¶all;everyone
+tout¶determinants¶all;everyone
+toute¶other¶all;everyone
+toutefois¶other¶nevertheless;still
+toutes¶determinants¶all;everyone
+travers¶space¶across;through
+treize¶cardinals¶thirteen
+treizième¶ordinals¶thirteenth
+trente¶cardinals¶thirty
+trente-cinq¶cardinals¶thirty-five
+trente-cinquième¶ordinals¶thirty-fifth
+trente-deux¶cardinals¶thirty-two
+trente-deuxième¶ordinals¶thirty-second
+trente-et-unième¶ordinals¶thirty-first
+trente-huit¶cardinals¶thirty-eight
+trente-huitième¶ordinals¶thirty-eighth
+trente-neuf¶cardinals¶thirty-nine
+trente-neuvième¶ordinals¶thirty-ninth
+trente-quatre¶cardinals¶thirty-four
+trente-quatrième¶ordinals¶thirty-fourth
+trente-sept¶cardinals¶thirty-seven
+trente-septième¶ordinals¶thirty-seventh
+trente-six¶cardinals¶thirty-six
+trente-sixième¶ordinals¶thirty-sixth
+trente-trois¶cardinals¶thirty-three
+trente-troisième¶ordinals¶thirty-third
+trentième¶ordinals¶thirtieth
+trois¶cardinals¶three
+troisième¶ordinals¶third
+troisièmement¶ordinals¶thirdly
+trop¶other¶too;very
+très¶other¶too;very
+tsouin¶interjections¶boing;twang
+tsoin¶interjections¶boing;twang
+tu¶pronouns¶you
+tudieu¶interjections¶damn;darn
+tôt¶time¶early;soon
+un¶determinants¶a;one
+une¶determinants¶a;one
+unes¶determinants¶ones;some
+uns¶determinants¶ones;some
+va¶aller¶go;go to
+vais¶aller¶go;go to
+vas¶aller¶go;go to
+veille¶time¶eve;day before
+vendredi¶days¶day;Friday
+vers¶space¶toward;about
+versus¶other¶versus;against
+via¶prepositions¶via;by way of
+vingt¶cardinals¶twenty
+vingt-cinq¶cardinals¶twenty-five
+vingt-cinquième¶ordinals¶twenty-fifth
+vingt-deux¶cardinals¶twenty-two
+vingt-deuxième¶ordinals¶twenty-second
+vingt-et-unième¶ordinals¶twenty-first
+vingt-huit¶cardinals¶twenty-eight
+vingt-huitième¶ordinals¶twenty-eighth
+vingt-neuf¶cardinals¶twenty-nine
+vingt-neuvième¶ordinals¶twenty-ninth
+vingt-quatre¶cardinals¶twenty-four
+vingt-quatrième¶ordinals¶twenty-fourth
+vingt-sept¶cardinals¶twenty-seven
+vingt-septième¶ordinals¶twenty-seventh
+vingt-six¶cardinals¶twenty-six
+vingt-sixième¶ordinals¶twenty-sixth
+vingt-trois¶cardinals¶twenty-three
+vingt-troisième¶ordinals¶twenty-third
+vingtième¶ordinals¶twentieth
+vive¶interjections¶long live;bravo
+vlan¶interjections¶whoosh;bang
+voici¶prepositions¶there;here it is
+voilà¶prepositions¶there;here it is
+vont¶aller¶go;go to
+vos¶possessive¶yours;your
+votre¶possessive¶yours;your
+votres¶possessive¶yours;your
+vôtre¶possessive¶yours;your
+vôtres¶possessive¶yours;your
+vous¶pronouns¶you;to you
+vous-mêmes¶pronouns¶themselves;oneself
+vroum¶interjections¶whoosh;zoom
+vu¶other¶given;in view of
+wouah¶interjections¶wow;whoa
+y¶pronouns¶there;to it
+yeah¶interjections¶yes;yeah
+youpi¶interjections¶yippee;hooray
+zou¶interjections¶hooray;yay
+zut¶interjections¶damn;darn
+zéro¶cardinals¶zero

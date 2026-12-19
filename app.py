@@ -111,8 +111,6 @@ def episode_source(podcast_dir: Path) -> tuple[str | None, str | None]:
     if not feed_info:
         return None, None
     feed_url, abbreviation = feed_info
-    print("1. Feed URL:", feed_url)
-    print("2. Abbreviation:", abbreviation)
     try:
         feed_audio = latest_episode_from_feed(feed_url, expected_date)
     except Exception:

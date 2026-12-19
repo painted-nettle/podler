@@ -1,13 +1,10 @@
 import certifi
-import csv
-from datetime import datetime
 import json
 import os
 from pathlib import Path, PosixPath
 import time
 from urllib.parse import urlparse
 
-import feedparser.util
 from audio_desilencer import AudioProcessor
 import feedparser as fp
 import pandas as pd
@@ -45,7 +42,7 @@ def check_new_eps(url_fn: str):
         print(f"No entries in RSS for {url_fn}")
         return None
 
-    entry = parsed.entries[0]  # Assumes the feed puts its latest episode first.
+    entry = parsed.entries[0]
     if not entry.enclosures:
         print(f"No enclosures found in {url_fn}")
         return None

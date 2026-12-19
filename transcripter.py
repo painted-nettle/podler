@@ -109,7 +109,6 @@ def group_segments(segments, language):
         seg_start = float(seg["start"])
         seg_end = float(seg["end"])
 
-        # For Chinese, a long pause ends the current group.
         if (
             language == "zh"
             and sentence_text
@@ -244,7 +243,6 @@ for ep in to_process:
             f"Expected a filename like '20261216_zaoan.mp3'; got {ep.name!r}"
         )
 
-    # Filenames are now date_abbreviation, with no language code prefix.
     abbreviated_name = name_parts[1].lower()
     pod_dir, language = find_podcast_dir(abbreviated_name, pod_info)
     if pod_dir.exists():
@@ -261,14 +259,10 @@ for ep in to_process:
         print(f"Skipping {ep.name}: no downloaded status in CSV.")
         continue
     print(f"Transcribing: {ep}", flush=True)
-    # Write the transcript and timestamps after clearing the old files.
     result = transcribe_ep(ep, language)
-    # save_timestamps(pod_dir, ep, result)
     split_audio(pod_dir, result, ep)
 
     state_index = rows[-1]
-
-    # Existing transcription and segment creation code...
 
     ep.rename(pod_dir / ep.name)
 
