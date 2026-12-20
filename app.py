@@ -15,6 +15,7 @@ from urllib.request import Request, urlopen
 
 import feedparser
 import genanki
+from pydub import AudioSegment
 import streamlit as st
 import streamlit.components.v1 as components
 
@@ -437,8 +438,6 @@ audio_formats = {
     ".flac": "audio/flac", ".ogg": "audio/ogg",
 }
 audio_suffix = Path(audio_filename).suffix.lower()
-st.text(language)
-st.text(podcast_dir)
 if language == "zh" and podcast_dir.stem == "nhk":
         print(f"Removing first minute of {full_name_fn}...")
         source_audio_dl = rq.get(source_audio)
