@@ -452,7 +452,7 @@ elif language == "zh" and podcast_dir.stem == "zaoan":
     with open('temp.mp3', 'wb') as f:
         f.write(source_audio_dl.content)
     source_audio_dl = AudioSegment.from_mp3("temp.mp3")
-    source_audio = source_audio_dl.set_channels(1)
+    sound_audio = source_audio_dl.set_channels(1)
     sound_audio.export("temp.mp3", format="mp3")
     st.audio("temp.mp3", format=audio_formats.get(audio_suffix, "audio/mpeg"))
 else:
