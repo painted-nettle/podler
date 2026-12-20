@@ -439,15 +439,22 @@ audio_formats = {
 }
 audio_suffix = Path(audio_filename).suffix.lower()
 if language == "zh" and podcast_dir.stem == "nhk":
-        print(f"Removing first minute of {full_name_fn}...")
-        source_audio_dl = rq.get(source_audio)
-        source_audio_dl = AudioSegment.from_mp3(source_audio_dl)
-        sound_audio = source_audio_dl.content[60000:]
-if language == "zh" and podcast_dir.stem == "zaoan":
-        source_audio_dl = rq.get(source_audio)
-        source_audio_dl = AudioSegment.from_mp3(source_audio_dl)
-        source_audio = source_audio_dl.set_channels(1)
-st.audio(str(source_audio), format=audio_formats.get(audio_suffix, "audio/mpeg"))
+    print(f"Removing first minute of {full_name_fn}...")
+    source_audio_dl = rq.get(source_audio)
+    with open('temp.mp3', 'wb') as f:
+        f.write(source_audio_dl.content)
+    source_audio_dl = AudioSegment.from_mp3("temp.mp3")
+    sound_audio = source_audio_dl.content[60000:]
+    st.audio(source_audio, format=audio_formats.get(audio_suffix, "audio/mpeg"))
+elif language == "zh" and podcast_dir.stem == "zaoan":
+    source_audio_dl = rq.get(source_audio)
+    with open('temp.mp3', 'wb') as f:
+        f.write(source_audio_dl.content)
+    source_audio_dl = AudioSegment.from_mp3("temp.mp3")
+    source_audio = source_audio_dl.set_channels(1)
+    st.audio(source_audio, format=audio_formats.get(audio_suffix, "audio/mpeg"))
+else:
+	st.audio(str(source_audio), format=audio_formats.get(audio_suffix, "audio/mpeg"))
 
 cards_by_audio: dict[str, list[dict[str, str]]] = {}
 for record in records:
