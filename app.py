@@ -442,9 +442,11 @@ st.text(podcast_dir)
 if language == "zh" and podcast_dir.stem == "nhk":
         print(f"Removing first minute of {full_name_fn}...")
         source_audio_dl = rq.get(source_audio)
+        source_audio_dl = AudioSegment.from_mp3(source_audio_dl)
         sound_audio = source_audio_dl.content[60000:]
 if language == "zh" and podcast_dir.stem == "zaoan":
         source_audio_dl = rq.get(source_audio)
+        source_audio_dl = AudioSegment.from_mp3(source_audio_dl)
         source_audio = source_audio_dl.set_channels(1)
 st.audio(str(source_audio), format=audio_formats.get(audio_suffix, "audio/mpeg"))
 
