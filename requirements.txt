@@ -4,3 +4,4 @@ imageio-ffmpeg
 streamlit>=1.38,<2
 pyarrow>=20,<26
 pydub
+audio-desilencer
