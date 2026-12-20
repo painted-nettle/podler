@@ -437,6 +437,8 @@ audio_formats = {
     ".flac": "audio/flac", ".ogg": "audio/ogg",
 }
 audio_suffix = Path(audio_filename).suffix.lower()
+st.text(language)
+st.text(podcast_dir)
 if language == "zh" and podcast_dir == "nhk":
         print(f"Removing first minute of {full_name_fn}...")
         source_audio_dl = rq.get(source_audio)
