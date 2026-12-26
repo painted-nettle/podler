@@ -439,7 +439,7 @@ audio_formats = {
 }
 audio_suffix = Path(audio_filename).suffix.lower()
 if language == "zh" and podcast_dir.stem == "nhk":
-    print(f"Removing first minute of {full_name_fn}...")
+    print(f"Removing first minute of NHK...")
     source_audio_dl = rq.get(source_audio)
     with open('temp.mp3', 'wb') as f:
         f.write(source_audio_dl.content)
