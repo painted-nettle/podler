@@ -1,625 +1,779 @@
 [
   {
     "id": "1",
-    "text": "Il est 17h à Paris, 16h en temps universel. Soyez les bienvenus sur RFI.",
-    "file": "1_Il est 17h à Paris, 16h en temps universel. Soyez .mp3",
-    "start": 8.46,
-    "end": 13.5
+    "text": "Bonjour à toutes et à tous. RFI à Paris et Kinshasa, il est 17h, 16h temps universel.",
+    "file": "1_Bonjour à toutes et à tous. RFI à Paris et Kinshas.mp3",
+    "start": 8.62,
+    "end": 14.92
   },
   {
     "id": "2",
-    "text": "Le journal en français facile.",
-    "file": "2_Le journal en français facile.mp3",
-    "start": 13.94,
-    "end": 16.3
+    "text": "Soyez les bienvenus, nous sommes le 25 décembre 2026.",
+    "file": "2_Soyez les bienvenus, nous sommes le 25 décembre 20.mp3",
+    "start": 21.06,
+    "end": 25.78
   },
   {
     "id": "3",
-    "text": "Sophie Pouserat.",
-    "file": "3_Sophie Pouserat.mp3",
-    "start": 16.58,
-    "end": 17.46
+    "text": "Au sommaire de cette édition, nous sommes dans un instant en République démocratique du Congo, où les habitants de Kinshasa, la capitale, sont victimes de très graves inondations.",
+    "file": "3_Au sommaire de cette édition, nous sommes dans un .mp3",
+    "start": 26.12,
+    "end": 36.72
   },
   {
     "id": "4",
-    "text": "À la une de cette nouvelle édition, le Congrès américain contourne une décision de Donald Trump sur l'affaire Epstein, ce qui pourrait marquer une rupture entre le président et le camp des Républicains.",
-    "file": "4_À la une de cette nouvelle édition, le Congrès amé.mp3",
-    "start": 18.28,
-    "end": 29.24
+    "text": "Il y a de très nombreux morts et plusieurs disparus.",
+    "file": "4_Il y a de très nombreux morts et plusieurs disparu.mp3",
+    "start": 37.12,
+    "end": 40.1
   },
   {
     "id": "5",
-    "text": "Le nouveau gouvernement israélien approuve la création de nouveaux logements en Cisjordanie occupés, un signal préoccupant pour la diplomatie française.",
-    "file": "5_Le nouveau gouvernement israélien approuve la créa.mp3",
-    "start": 29.78,
-    "end": 38.44
+    "text": "Ukraine et Russie, les deux pays vont-ils s'entendre, se mettre d'accord pour prolonger, pour faire durer encore quelques jours un arrêt des combats ?",
+    "file": "5_Ukraine et Russie, les deux pays vont-ils s'entend.mp3",
+    "start": 40.74,
+    "end": 50.0
   },
   {
     "id": "6",
-    "text": "À la une, également, cette amende record pour TikTok, près de 2 milliards d'euros infligés par la Commission européenne à la plateforme chinoise.",
-    "file": "6_À la une, également, cette amende record pour TikT.mp3",
-    "start": 39.1,
-    "end": 48.78
+    "text": "C'est ce que nous verrons dans un instant avec Sofia Katsenkova.",
+    "file": "6_C'est ce que nous verrons dans un instant avec Sof.mp3",
+    "start": 50.0,
+    "end": 53.44
   },
   {
     "id": "7",
-    "text": "Autre sanction, celle infligée à l'Olympique de Marseille, le club français de football.",
-    "file": "7_Autre sanction, celle infligée à l'Olympique de Ma.mp3",
-    "start": 49.02,
-    "end": 54.16
+    "text": "Le retour à haut risque de Cheikh Asina au Bangladesh, l'ancienne première ministre, est attendu dans son pays lundi prochain.",
+    "file": "7_Le retour à haut risque de Cheikh Asina au Banglad.mp3",
+    "start": 54.0,
+    "end": 63.18
   },
   {
     "id": "8",
-    "text": "Il devra jouer ses matchs de Ligue Europa à huis clos. On vous expliquera pourquoi.",
-    "file": "8_Il devra jouer ses matchs de Ligue Europa à huis c.mp3",
-    "start": 54.4,
-    "end": 58.78
+    "text": "En France, quand la période de Noël est aussi un terrain de campagne électorale, c'est ce que nous verrons avec Marie Lecoq.",
+    "file": "8_En France, quand la période de Noël est aussi un t.mp3",
+    "start": 63.66,
+    "end": 70.4
   },
   {
     "id": "9",
-    "text": "Aux Etats-Unis, entre Donald Trump et les Républicains, le divorce est-il confirmé ?",
-    "file": "9_Aux Etats-Unis, entre Donald Trump et les Républic.mp3",
-    "start": 59.22,
-    "end": 66.51
+    "text": "Et puis enfin, le verbe haut, l'hypercute facile.",
+    "file": "9_Et puis enfin, le verbe haut, l'hypercute facile.mp3",
+    "start": 70.48,
+    "end": 74.66
   },
   {
     "id": "10",
-    "text": "La question peut se poser, car ce jeudi, le Congrès américain a formellement voté pour contourner le veto du président sur une loi qui demande plus de transparence dans l'affaire Epstein.",
-    "file": "10_La question peut se poser, car ce jeudi, le Congrè.mp3",
-    "start": 66.51,
-    "end": 78.35
+    "text": "Le boxeur-tchatcher Cédric Doumbé a mis KO la nuit dernière, Jack Paul.",
+    "file": "10_Le boxeur-tchatcher Cédric Doumbé a mis KO la nuit.mp3",
+    "start": 75.16,
+    "end": 80.08
   },
   {
     "id": "11",
-    "text": "On le rappelle, c'est une affaire de trafic sexuel impliquant des centaines de mineurs dont l'impact est mondial et dans laquelle le nom de Donald Trump est cité.",
-    "file": "11_On le rappelle, c'est une affaire de trafic sexuel.mp3",
-    "start": 78.35,
-    "end": 87.89
+    "text": "Et nous entendrons dans ce journal Cédric Doumbé commenter cette victoire.",
+    "file": "11_Et nous entendrons dans ce journal Cédric Doumbé c.mp3",
+    "start": 80.52,
+    "end": 84.88
   },
   {
     "id": "12",
-    "text": "Le veto, c'est le pouvoir donné au président des Etats-Unis de refuser une loi adoptée par le Congrès.",
-    "file": "12_Le veto, c'est le pouvoir donné au président des E.mp3",
-    "start": 88.11,
-    "end": 94.47
+    "text": "De l'eau devrait encore tomber du ciel sur Kinshasa dans la soirée, ce qui ne va pas faciliter les recherches.",
+    "file": "12_De l'eau devrait encore tomber du ciel sur Kinshas.mp3",
+    "start": 84.88,
+    "end": 94.42
   },
   {
     "id": "13",
-    "text": "Alors en contournant ce veto de Donald Trump, le Congrès lui inflige donc un revers particulièrement humiliant.",
-    "file": "13_Alors en contournant ce veto de Donald Trump, le C.mp3",
-    "start": 94.47,
-    "end": 101.81
+    "text": "12 personnes sont toujours portées disparues.",
+    "file": "13_12 personnes sont toujours portées disparues.mp3",
+    "start": 94.84,
+    "end": 97.56
   },
   {
     "id": "14",
-    "text": "Et ce n'est pas tout.",
-    "file": "14_Et ce n'est pas tout.mp3",
-    "start": 102.31,
-    "end": 103.09
+    "text": "Elles ne répondent pas à l'appel.",
+    "file": "14_Elles ne répondent pas à l'appel.mp3",
+    "start": 97.68,
+    "end": 99.14
   },
   {
     "id": "15",
-    "text": "Les Républicains ont également fait échouer la tentative du président de nommer un de ses fidèles à la tête du Bureau de la responsabilité gouvernementale.",
-    "file": "15_Les Républicains ont également fait échouer la ten.mp3",
-    "start": 103.57,
-    "end": 112.95
+    "text": "Depuis ces inondations du début de semaine à Kinshasa, 12 disparus et au moins 115 morts, selon un bilan encore provisoire des autorités.",
+    "file": "15_Depuis ces inondations du début de semaine à Kinsh.mp3",
+    "start": 99.14,
+    "end": 108.86
   },
   {
     "id": "16",
-    "text": "Et dans tout cela, ce qui ressort, Alice Froussard, c'est que peu de Républicains, tant à la Chambre des représentants qu'au Sénat, ne semblaient craindre de s'attirer les foudres de Donald Trump.",
-    "file": "16_Et dans tout cela, ce qui ressort, Alice Froussard.mp3",
-    "start": 113.45,
-    "end": 123.53
+    "text": "De fortes pluies, des trombes d'eau se sont abattues sur la capitale congolaise, provoquant des inondations meurtrières.",
+    "file": "16_De fortes pluies, des trombes d'eau se sont abattu.mp3",
+    "start": 109.46,
+    "end": 116.46
   },
   {
     "id": "17",
-    "text": "Seulement cinq Républicains de la Chambre des représentants se sont mis du côté de Donald Trump dans l'affaire Epstein.",
-    "file": "17_Seulement cinq Républicains de la Chambre des repr.mp3",
-    "start": 123.53,
-    "end": 130.45
+    "text": "Les dégâts matériels sont aussi impressionnants.",
+    "file": "17_Les dégâts matériels sont aussi impressionnants.mp3",
+    "start": 116.98,
+    "end": 119.8
   },
   {
     "id": "18",
-    "text": "Et c'est assez rare pour cette Chambre parce que les deux dernières années, elle n'a fait que suivre à la lettre, autrement dit faire pareil, que ce que demandait Donald Trump.",
-    "file": "18_Et c'est assez rare pour cette Chambre parce que l.mp3",
-    "start": 130.89,
-    "end": 139.59
+    "text": "Des maisons se sont effondrées.",
+    "file": "18_Des maisons se sont effondrées.mp3",
+    "start": 119.92,
+    "end": 121.52
   },
   {
     "id": "19",
-    "text": "Au Sénat, un seul Républicain l'a soutenu.",
-    "file": "19_Au Sénat, un seul Républicain l'a soutenu.mp3",
-    "start": 139.83,
-    "end": 142.07
+    "text": "Des routes ont été coupées.",
+    "file": "19_Des routes ont été coupées.mp3",
+    "start": 121.98,
+    "end": 123.46
   },
   {
     "id": "20",
-    "text": "En contournant ainsi son veto, les Républicains n'ont pas seulement défié le président des Etats-Unis, ils ont aussi ignoré les appels lancés par le conseiller juridique de la Maison-Blanche et par le procureur général.",
-    "file": "20_En contournant ainsi son veto, les Républicains n'.mp3",
-    "start": 142.63,
-    "end": 155.11
+    "text": "Témoignage à présent de Jacques Isongo.",
+    "file": "20_Témoignage à présent de Jacques Isongo.mp3",
+    "start": 123.46,
+    "end": 126.22
   },
   {
     "id": "21",
-    "text": "Tous deux avaient écrit aux dirigeants républicains de chaque chambre pour leur demander de s'associer à l'administration Trump.",
-    "file": "21_Tous deux avaient écrit aux dirigeants républicain.mp3",
-    "start": 155.77,
-    "end": 161.99
+    "text": "Il habite un des quartiers de Mossoso, dans la commune de Limité, près de Kinshasa.",
+    "file": "21_Il habite un des quartiers de Mossoso, dans la com.mp3",
+    "start": 126.7,
+    "end": 131.88
   },
   {
     "id": "22",
-    "text": "C'est donc un aveu de faiblesse, estiment des analystes, surtout pour Donald Trump, parce qu'il avait le pouvoir avant de faire obéir son propre parti, comme si tout cela était le signe d'une rébellion républicaine à Washington.",
-    "file": "22_C'est donc un aveu de faiblesse, estiment des anal.mp3",
-    "start": 162.53,
-    "end": 175.87
+    "text": "Et il nous raconte ce qu'il a vécu.",
+    "file": "22_Et il nous raconte ce qu'il a vécu.mp3",
+    "start": 132.32,
+    "end": 134.32
   },
   {
     "id": "23",
-    "text": "Les Républicains commencent donc à prendre leur distance avec Trump, surtout après la lourde défaite de leur parti aux élections de mi-mandat et à l'approche de sa succession en 2028.",
-    "file": "23_Les Républicains commencent donc à prendre leur di.mp3",
-    "start": 175.87,
-    "end": 188.09
+    "text": "Hier la nuit, aux alentours de 22h, la rivière avait déjà commencé à quitter son lit et les eaux commençaient à attaquer les domiciles.",
+    "file": "23_Hier la nuit, aux alentours de 22h, la rivière ava.mp3",
+    "start": 134.7,
+    "end": 143.14
   },
   {
     "id": "24",
-    "text": "Pour le président des Etats-Unis, le risque est surtout de perdre sa majorité au Congrès et donc sa capacité à imposer son agenda, alors qu'il lui reste encore deux années de mandat.",
-    "file": "24_Pour le président des Etats-Unis, le risque est su.mp3",
-    "start": 188.53,
-    "end": 200.23
+    "text": "Aux alentours de 23h, beaucoup de murs ont cédé et des eaux sont montées jusqu'au niveau des épaules dans certaines résidences, comme chez moi par exemple, où j'ai presque tout perdu parce que je n'ai pas eu le temps d'évacuer quoi que ce soit.",
+    "file": "24_Aux alentours de 23h, beaucoup de murs ont cédé et.mp3",
+    "start": 143.24,
+    "end": 157.28
   },
   {
     "id": "25",
-    "text": "Alice Froussard. Dans l'actualité, également une nouvelle attaque ukrainienne a eu lieu.",
-    "file": "25_Alice Froussard. Dans l'actualité, également une n.mp3",
-    "start": 200.23,
-    "end": 205.93
+    "text": "Heureusement, madame et les enfants ont quitté la maison sous cette forte pluie avec le risque d'électrofication et même de pouvoir être emporté par le courant des eaux qui passaient sur l'avenue.",
+    "file": "25_Heureusement, madame et les enfants ont quitté la .mp3",
+    "start": 157.46,
+    "end": 170.1
   },
   {
     "id": "26",
-    "text": "Aujourd'hui, elle a visé le pont qui relie la Crimée annexée à la Russie.",
-    "file": "26_Aujourd'hui, elle a visé le pont qui relie la Crim.mp3",
-    "start": 206.15,
-    "end": 210.09
+    "text": "Et nous, cette nuit, on n'a pas fermé l'oeil parce qu'on ne pouvait nulle part où aller.",
+    "file": "26_Et nous, cette nuit, on n'a pas fermé l'oeil parce.mp3",
+    "start": 170.36,
+    "end": 174.9
   },
   {
     "id": "27",
-    "text": "C'est un pont très symbolique, souvent la cible des frappes de Kiev.",
-    "file": "27_C'est un pont très symbolique, souvent la cible de.mp3",
-    "start": 210.75,
-    "end": 214.43
+    "text": "On était coincés parce que partout, il y avait des eaux.",
+    "file": "27_On était coincés parce que partout, il y avait des.mp3",
+    "start": 175.26,
+    "end": 177.88
   },
   {
     "id": "28",
-    "text": "Il a d'ailleurs été frappé à trois reprises au mois de novembre.",
-    "file": "28_Il a d'ailleurs été frappé à trois reprises au moi.mp3",
-    "start": 214.97,
-    "end": 218.27
+    "text": "Non, mais à ce moment-ci, il n'y a plus d'eau.",
+    "file": "28_Non, mais à ce moment-ci, il n'y a plus d'eau.mp3",
+    "start": 178.16,
+    "end": 180.36
   },
   {
     "id": "29",
-    "text": "Mais en parallèle de ces attaques, les deux pays se préparent à respecter trois jours de trêve pour les fêtes de fin d'année et pour le président ukrainien Volodymyr Zelensky.",
-    "file": "29_Mais en parallèle de ces attaques, les deux pays s.mp3",
-    "start": 218.47,
-    "end": 228.95
+    "text": "Elle a baissé.",
+    "file": "29_Elle a baissé.mp3",
+    "start": 180.9,
+    "end": 181.54
   },
   {
     "id": "30",
-    "text": "Cela donne de très bonnes chances à un possible cesser le feu permanent entre les deux armées.",
-    "file": "30_Cela donne de très bonnes chances à un possible ce.mp3",
-    "start": 229.29,
-    "end": 234.55
+    "text": "On sort matelas et chaise.",
+    "file": "30_On sort matelas et chaise.mp3",
+    "start": 181.54,
+    "end": 183.7
   },
   {
     "id": "31",
-    "text": "L'armée israélienne, elle ne quittera pas Gaza dans un avenir proche.",
-    "file": "31_L'armée israélienne, elle ne quittera pas Gaza dan.mp3",
-    "start": 235.29,
-    "end": 239.81
+    "text": "On tente de récupérer ce qu'on peut.",
+    "file": "31_On tente de récupérer ce qu'on peut.mp3",
+    "start": 184.1,
+    "end": 185.94
   },
   {
     "id": "32",
-    "text": "C'est le nouveau Premier ministre, Gadi Heisenkot, qui le dit ce vendredi, après une visite près du territoire palestinien.",
-    "file": "32_C'est le nouveau Premier ministre, Gadi Heisenkot,.mp3",
-    "start": 240.01,
-    "end": 247.21
+    "text": "Les enfants qui devaient aujourd'hui fêter Noël, ils ne le peuvent pas.",
+    "file": "32_Les enfants qui devaient aujourd'hui fêter Noël, i.mp3",
+    "start": 186.32,
+    "end": 190.3
   },
   {
     "id": "33",
-    "text": "Plus tôt dans la semaine, son nouveau gouvernement a donné mercredi son feu vert à la construction de plus de 3000 nouveaux logements dans les colonies de Cisjordanie occupées, ainsi que la reconnaissance de trois nouvelles colonies.",
-    "file": "33_Plus tôt dans la semaine, son nouveau gouvernement.mp3",
-    "start": 247.75,
-    "end": 261.25
+    "text": "Témoignages de cet habitant qui vit près de Kinshasa recueilli par Lisa Fabian.",
+    "file": "33_Témoignages de cet habitant qui vit près de Kinsha.mp3",
+    "start": 190.3,
+    "end": 196.12
   },
   {
     "id": "34",
-    "text": "Un signal préoccupant pour le ministère français des Affaires étrangères qui appelle à un changement de cap Martin Dumas-Primbo.",
-    "file": "34_Un signal préoccupant pour le ministère français d.mp3",
-    "start": 261.83,
-    "end": 269.67
+    "text": "Une situation toujours très évolutive sur place.",
+    "file": "34_Une situation toujours très évolutive sur place.mp3",
+    "start": 196.34,
+    "end": 199.34
   },
   {
     "id": "35",
-    "text": "Pour Alan Cohen-Liefschitz de l'ONG israélienne de défense des droits humains BIMCOM, on est pour l'instant bien loin du changement de cap.",
-    "file": "35_Pour Alan Cohen-Liefschitz de l'ONG israélienne de.mp3",
-    "start": 270.01,
-    "end": 277.23
+    "text": "Et nous serons à Kinshasa, notamment dans Afrique soir, 18h30, temps universel.",
+    "file": "35_Et nous serons à Kinshasa, notamment dans Afrique .mp3",
+    "start": 199.9,
+    "end": 205.74
   },
   {
     "id": "36",
-    "text": "Il n'y a aucun vent de changement.",
-    "file": "36_Il n'y a aucun vent de changement.mp3",
-    "start": 277.45,
-    "end": 280.01
+    "text": "Au Vatican, il a lancé un appel à la paix et à la solidarité.",
+    "file": "36_Au Vatican, il a lancé un appel à la paix et à la .mp3",
+    "start": 206.08,
+    "end": 210.26
   },
   {
     "id": "37",
-    "text": "Certains de ces projets étaient déjà dans les tuyaux et viennent simplement de recevoir leur approbation définitive.",
-    "file": "37_Certains de ces projets étaient déjà dans les tuya.mp3",
-    "start": 280.01,
-    "end": 285.61
+    "text": "Pour Noël, le pape Léon XIV dénonce les guerres et les souffrances des populations civiles, celles et ceux qui n'ont rien à voir avec les guerres.",
+    "file": "37_Pour Noël, le pape Léon XIV dénonce les guerres et.mp3",
+    "start": 210.26,
+    "end": 220.44
   },
   {
     "id": "38",
-    "text": "Il ne s'agit donc même pas d'un changement de politique, mais plutôt d'une amélioration de certaines des idées les plus effroyables du gouvernement précédent.",
-    "file": "38_Il ne s'agit donc même pas d'un changement de poli.mp3",
-    "start": 286.19,
-    "end": 293.17
+    "text": "Il a notamment évoqué l'Ukraine, Gaza, mais aussi le Soudan.",
+    "file": "38_Il a notamment évoqué l'Ukraine, Gaza, mais aussi .mp3",
+    "start": 220.88,
+    "end": 225.02
   },
   {
     "id": "39",
-    "text": "Officiellement, tous les projets sont situés en zone C de six Jordaniens occupés, placés sous contrôle israélien en vertu des accords d'Oslo.",
-    "file": "39_Officiellement, tous les projets sont situés en zo.mp3",
-    "start": 295.55,
-    "end": 302.55
+    "text": "Il a aussi alerté sur les dangers de l'intelligence artificielle.",
+    "file": "39_Il a aussi alerté sur les dangers de l'intelligenc.mp3",
+    "start": 225.52,
+    "end": 228.94
   },
   {
     "id": "40",
-    "text": "Mais il y a une route qui relie deux colonies et qui se trouve entièrement en zone A.",
-    "file": "40_Mais il y a une route qui relie deux colonies et q.mp3",
-    "start": 302.55,
-    "end": 308.73
+    "text": "Ou encore, il a appelé à placer la dignité humaine au-dessus des intérêts économiques.",
+    "file": "40_Ou encore, il a appelé à placer la dignité humaine.mp3",
+    "start": 228.94,
+    "end": 235.86
   },
   {
     "id": "41",
-    "text": "Dans le même temps, le ministre de la Défense à Victor Lieberman a ordonné la démolition des avant-postes de colons situés en zone A, sous contrôle de l'autorité palestinienne, et en zone B.",
-    "file": "41_Dans le même temps, le ministre de la Défense à Vi.mp3",
-    "start": 308.73,
-    "end": 319.27
+    "text": "Autrement dit que l'humain doit toujours passer avant les intérêts financiers.",
+    "file": "41_Autrement dit que l'humain doit toujours passer av.mp3",
+    "start": 236.56,
+    "end": 241.2
   },
   {
     "id": "42",
-    "text": "Ce n'est pas suffisant.",
-    "file": "42_Ce n'est pas suffisant.mp3",
-    "start": 319.41,
-    "end": 321.93
+    "text": "Russie-Ukraine, le cessez-le-feu temporaire, cette trêve de Noël doit prendre fin ce soir, 21h, temps universel.",
+    "file": "42_Russie-Ukraine, le cessez-le-feu temporaire, cette.mp3",
+    "start": 245.28,
+    "end": 255.38
   },
   {
     "id": "43",
-    "text": "Il faudrait faire bien davantage.",
-    "file": "43_Il faudrait faire bien davantage.mp3",
-    "start": 322.21,
-    "end": 323.69
+    "text": "Après plusieurs heures d'accalmie sur le front, les Européens appellent à prolonger, à faire durer cette pause dans les combats jusqu'à la fin des fêtes de fin d'année.",
+    "file": "43_Après plusieurs heures d'accalmie sur le front, le.mp3",
+    "start": 255.38,
+    "end": 266.18
   },
   {
     "id": "44",
-    "text": "Et vous savez, Lieberman est lui-même un colom.",
-    "file": "44_Et vous savez, Lieberman est lui-même un colom.mp3",
-    "start": 324.21,
-    "end": 326.51
+    "text": "Sofia Katsenkova, bonjour.",
+    "file": "44_Sofia Katsenkova, bonjour.mp3",
+    "start": 266.84,
+    "end": 268.64
   },
   {
     "id": "45",
-    "text": "Il vit dans la colonie de Nogdim.",
-    "file": "45_Il vit dans la colonie de Nogdim.mp3",
-    "start": 327.19,
-    "end": 328.81
+    "text": "Bonjour.",
+    "file": "45_Bonjour.mp3",
+    "start": 268.9,
+    "end": 269.06
   },
   {
     "id": "46",
-    "text": "Les colons peuvent donc simplement aller le voir et discuter directement avec lui.",
-    "file": "46_Les colons peuvent donc simplement aller le voir e.mp3",
-    "start": 329.25,
-    "end": 333.53
+    "text": "La question est désormais de savoir si Moscou et Kiev peuvent s'accorder pour prolonger, faire durer cette trêve jusqu'au 8 janvier.",
+    "file": "46_La question est désormais de savoir si Moscou et K.mp3",
+    "start": 269.38,
+    "end": 278.16
   },
   {
     "id": "47",
-    "text": "C'est ainsi que fonctionne ce gouvernement.",
-    "file": "47_C'est ainsi que fonctionne ce gouvernement.mp3",
-    "start": 333.53,
-    "end": 335.49
+    "text": "Écoutez, pour le moment, aucun accord n'a été annoncé pour prolonger cette pause dans les combats.",
+    "file": "47_Écoutez, pour le moment, aucun accord n'a été anno.mp3",
+    "start": 278.7,
+    "end": 284.24
   },
   {
     "id": "48",
-    "text": "Dans un communiqué, Avigdor Lieberman a salué l'avancement de ses projets et s'est dit déterminé à renforcer la colonisation.",
-    "file": "48_Dans un communiqué, Avigdor Lieberman a salué l'av.mp3",
-    "start": 337.33,
-    "end": 344.53
+    "text": "L'Union Européenne et plusieurs pays, dont la France, demandent que les armes se taisent pendant toute la période des fêtes de fin d'année.",
+    "file": "48_L'Union Européenne et plusieurs pays, dont la Fran.mp3",
+    "start": 284.44,
+    "end": 292.38
   },
   {
     "id": "49",
-    "text": "Martin Dumas-Rimbaud, Ramallah RFI.",
-    "file": "49_Martin Dumas-Rimbaud, Ramallah RFI.mp3",
-    "start": 345.11,
-    "end": 347.23
+    "text": "Mais le président russe, Vladimir Poutine, affirme que cette possibilité n'a pas été discutée.",
+    "file": "49_Mais le président russe, Vladimir Poutine, affirme.mp3",
+    "start": 292.98,
+    "end": 298.74
   },
   {
     "id": "50",
-    "text": "Je vous en parlais dans les titres.",
-    "file": "50_Je vous en parlais dans les titres.mp3",
-    "start": 347.61,
-    "end": 349.15
+    "text": "Depuis mercredi soir, la situation est plus calme en Ukraine, même si les deux pays s'accusent d'avoir continué certaines attaques, malgré leur accord.",
+    "file": "50_Depuis mercredi soir, la situation est plus calme .mp3",
+    "start": 299.4,
+    "end": 308.52
   },
   {
     "id": "51",
-    "text": "Un avertissement envoyé à tous les géants de la tech.",
-    "file": "51_Un avertissement envoyé à tous les géants de la te.mp3",
-    "start": 349.35,
-    "end": 352.53
+    "text": "Ces deux jours de calme relatifs ont permis à certains Ukrainiens de célébrer Noël plus tranquillement.",
+    "file": "51_Ces deux jours de calme relatifs ont permis à cert.mp3",
+    "start": 309.2,
+    "end": 315.14
   },
   {
     "id": "52",
-    "text": "L'Union européenne a infligé jeudi une amende record à TikTok.",
-    "file": "52_L'Union européenne a infligé jeudi une amende reco.mp3",
-    "start": 352.71,
-    "end": 356.87
+    "text": "Un moment de calme qui risque de ne pas durer très longtemps.",
+    "file": "52_Un moment de calme qui risque de ne pas durer très.mp3",
+    "start": 315.78,
+    "end": 318.56
   },
   {
     "id": "53",
-    "text": "Près de 2 milliards d'euros pour avoir nuit au bien-être de ses utilisateurs.",
-    "file": "53_Près de 2 milliards d'euros pour avoir nuit au bie.mp3",
-    "start": 357.55,
-    "end": 361.99
+    "text": "En l'absence de cette prolongation, les Ukrainiens devront attendre le 31 décembre pour bénéficier d'une nouvelle pause de 48 heures avant un troisième arrêt des combats à l'occasion du Noël orthodoxe du 6 au 8 janvier.",
+    "file": "53_En l'absence de cette prolongation, les Ukrainiens.mp3",
+    "start": 319.28,
+    "end": 333.22
   },
   {
     "id": "54",
-    "text": "Une sanction vivement contestée par la plateforme chinoise qui va faire appel.",
-    "file": "54_Une sanction vivement contestée par la plateforme .mp3",
-    "start": 361.99,
-    "end": 366.65
+    "text": "– Sofia Katsenkova dans votre journal en français facile.",
+    "file": "54_– Sofia Katsenkova dans votre journal en français .mp3",
+    "start": 333.22,
+    "end": 336.68
   },
   {
     "id": "55",
-    "text": "Mais il s'agit de l'amende la plus élevée prononcée par Bruxelles au nom du règlement européen sur les services numériques appliqués depuis 2024.",
-    "file": "55_Mais il s'agit de l'amende la plus élevée prononcé.mp3",
-    "start": 367.41,
-    "end": 375.91
+    "text": "Merci Sofia.",
+    "file": "55_Merci Sofia.mp3",
+    "start": 336.78,
+    "end": 337.38
   },
   {
     "id": "56",
-    "text": "Et pour Inès Le Gendre, chargée de plaidoyer au sein de l'association E-Enfance 3018 qui lutte contre les violences numériques, cette décision de la Commission européenne constitue un tournant.",
-    "file": "56_Et pour Inès Le Gendre, chargée de plaidoyer au se.mp3",
-    "start": 376.69,
-    "end": 388.15
+    "text": "Le retour à haut risque de Sheikh Hassina au Bangladesh.",
+    "file": "56_Le retour à haut risque de Sheikh Hassina au Bangl.mp3",
+    "start": 338.26,
+    "end": 341.88
   },
   {
     "id": "57",
-    "text": "Au-delà même du montant de cette amende, ce qui est particulièrement important, c'est que la Commission européenne intervient directement sur les choix de conception de modèles économiques des plateformes puisqu'elle demande en plus à TikTok de modifier son service, de modifier son fonctionnement.",
-    "file": "57_Au-delà même du montant de cette amende, ce qui es.mp3",
-    "start": 388.15,
-    "end": 402.99
+    "text": "Deux ans après avoir été chassée du pouvoir, l'ancienne première ministre du Bangladesh veut rentrer dans son pays.",
+    "file": "57_Deux ans après avoir été chassée du pouvoir, l'anc.mp3",
+    "start": 342.34,
+    "end": 349.86
   },
   {
     "id": "58",
-    "text": "TikTok, c'est un réseau social où on va avoir un défilement infini de vidéos.",
-    "file": "58_TikTok, c'est un réseau social où on va avoir un d.mp3",
-    "start": 403.21,
-    "end": 407.11
+    "text": "Elle est à l'heure actuelle en Inde, où elle a trouvé refuge.",
+    "file": "58_Elle est à l'heure actuelle en Inde, où elle a tro.mp3",
+    "start": 350.12,
+    "end": 353.22
   },
   {
     "id": "59",
-    "text": "On va avoir des lectures automatiques, des vidéos courtes aussi et des vidéos qui vont être virales.",
-    "file": "59_On va avoir des lectures automatiques, des vidéos .mp3",
-    "start": 407.33,
-    "end": 412.29
+    "text": "Sheikh Hassina a été condamnée à mort par son pays pour le rôle qu'elle aurait joué dans des manifestations étudiantes où il y a eu de nombreux morts.",
+    "file": "59_Sheikh Hassina a été condamnée à mort par son pays.mp3",
+    "start": 353.76,
+    "end": 362.28
   },
   {
     "id": "60",
-    "text": "On va avoir des systèmes de recommandations qui vont parfois permettre malheureusement à l'utilisateur de tomber dans ce qu'on appelle des rabbit holes, c'est-à-dire des vidéos qui parfois vont pouvoir lui porter des préjudices néfastes sur sa santé mentale ou physique.",
-    "file": "60_On va avoir des systèmes de recommandations qui vo.mp3",
-    "start": 412.61,
-    "end": 424.45
+    "text": "Son retour au Bangladesh est annoncé pour lundi prochain, le 28 décembre.",
+    "file": "60_Son retour au Bangladesh est annoncé pour lundi pr.mp3",
+    "start": 362.28,
+    "end": 366.22
   },
   {
     "id": "61",
-    "text": "Je pense notamment à l'ensemble des vidéos qui vont être liées à la dépression, à l'automutilation, aux troubles du comportement alimentaire.",
-    "file": "61_Je pense notamment à l'ensemble des vidéos qui von.mp3",
-    "start": 424.69,
-    "end": 430.51
+    "text": "Mais les autorités préviennent qu'elle sera arrêtée dès qu'elle posera le pied dans le pays.",
+    "file": "61_Mais les autorités préviennent qu'elle sera arrêté.mp3",
+    "start": 366.64,
+    "end": 371.72
   },
   {
     "id": "62",
-    "text": "Nous aussi, en Europe, en France, on a la possibilité de faire respecter les règles et de protéger nos enfants.",
-    "file": "62_Nous aussi, en Europe, en France, on a la possibil.mp3",
-    "start": 430.99,
-    "end": 436.23
+    "text": "Une perspective qui fait craindre de nouvelles violences.",
+    "file": "62_Une perspective qui fait craindre de nouvelles vio.mp3",
+    "start": 372.22,
+    "end": 375.38
   },
   {
     "id": "63",
-    "text": "Des propos recueillis par Jeanne Bartoli.",
-    "file": "63_Des propos recueillis par Jeanne Bartoli.mp3",
-    "start": 436.23,
-    "end": 438.71
+    "text": "En France, c'est le dernier Noël avant l'élection présidentielle.",
+    "file": "63_En France, c'est le dernier Noël avant l'élection .mp3",
+    "start": 375.96,
+    "end": 379.66
   },
   {
     "id": "64",
-    "text": "Les réseaux sociaux dans l'actualité également en Norvège.",
-    "file": "64_Les réseaux sociaux dans l'actualité également en .mp3",
-    "start": 438.99,
-    "end": 442.01
+    "text": "Élection prévue dans un peu plus de 4 mois pour rappel les 11 et 25 avril prochains.",
+    "file": "64_Élection prévue dans un peu plus de 4 mois pour ra.mp3",
+    "start": 379.76,
+    "end": 385.3
   },
   {
     "id": "65",
-    "text": "Le pays scandinave voudrait interdire l'accès aux réseaux sociaux pour les adolescents de moins de 16 ans à partir du 1er juillet 2027.",
-    "file": "65_Le pays scandinave voudrait interdire l'accès aux .mp3",
-    "start": 442.61,
-    "end": 451.31
+    "text": "Alors, les candidates et les candidats comptent bien profiter des fêtes de fin d'année pour continuer à faire entendre leur voix.",
+    "file": "65_Alors, les candidates et les candidats comptent bi.mp3",
+    "start": 385.42,
+    "end": 392.76
   },
   {
     "id": "66",
-    "text": "La Norvège suit donc l'exemple de plusieurs autres pays comme l'Australie, le Royaume-Uni, l'Italie ou encore la Grèce et la France qui ont annoncé eux aussi des mesures pour interdire ou restreindre l'usage des réseaux sociaux aux plus jeunes.",
-    "file": "66_La Norvège suit donc l'exemple de plusieurs autres.mp3",
-    "start": 451.55,
-    "end": 467.27
+    "text": "Marie Lecoq.",
+    "file": "66_Marie Lecoq.mp3",
+    "start": 393.02,
+    "end": 393.68
   },
   {
     "id": "67",
-    "text": "Du football à présent, l'Olympique de Marseille, club français vient décoper d'une lourde sanction.",
-    "file": "67_Du football à présent, l'Olympique de Marseille, c.mp3",
-    "start": 467.89,
-    "end": 474.17
+    "text": "Même à Noël, la course à l'Elysée ne connaît pas de trêve.",
+    "file": "67_Même à Noël, la course à l'Elysée ne connaît pas d.mp3",
+    "start": 394.04,
+    "end": 396.86
   },
   {
     "id": "68",
-    "text": "Le club jouera tous ses matchs de la saison européenne à 8 clots, donc sans public dans les stades.",
-    "file": "68_Le club jouera tous ses matchs de la saison europé.mp3",
-    "start": 474.59,
-    "end": 479.71
+    "text": "Les candidats profitent des fêtes pour occuper le terrain au sens propre comme au figuré pour le candidat communiste Fabien Roussel.",
+    "file": "68_Les candidats profitent des fêtes pour occuper le .mp3",
+    "start": 397.28,
+    "end": 403.48
   },
   {
     "id": "69",
-    "text": "Et il est aussi exclu avec sursis de Coupe d'Europe pour sa prochaine qualification.",
-    "file": "69_Et il est aussi exclu avec sursis de Coupe d'Europ.mp3",
-    "start": 480.21,
-    "end": 485.09
+    "text": "Et voilà, un beau footing, 10 kilomètres en 49 minutes 30.",
+    "file": "69_Et voilà, un beau footing, 10 kilomètres en 49 min.mp3",
+    "start": 403.78,
+    "end": 408.16
   },
   {
     "id": "70",
-    "text": "Cela fait suite aux violences.",
-    "file": "70_Cela fait suite aux violences.mp3",
-    "start": 485.93,
-    "end": 487.31
+    "text": "Un beau défi, une belle compétition avec soi-même.",
+    "file": "70_Un beau défi, une belle compétition avec soi-même.mp3",
+    "start": 408.66,
+    "end": 410.7
   },
   {
     "id": "71",
-    "text": "En marge du match entre l'OM et le Levski-Sofia, le 26 novembre dernier, alors après cette décision de l'UEFA, la réaction du club ne s'est pas faite attendre.",
-    "file": "71_En marge du match entre l'OM et le Levski-Sofia, l.mp3",
-    "start": 487.31,
-    "end": 498.07
+    "text": "Je vous souhaite un joyeux Noël.",
+    "file": "71_Je vous souhaite un joyeux Noël.mp3",
+    "start": 411.2,
+    "end": 413.34
   },
   {
     "id": "72",
-    "text": "Victor-Missistrano, l'OM va contester cette décision.",
-    "file": "72_Victor-Missistrano, l'OM va contester cette décisi.mp3",
-    "start": 498.17,
-    "end": 501.13
+    "text": "Pour le candidat Renaissance Gabriel Attal, l'heure est aux confidences.",
+    "file": "72_Pour le candidat Renaissance Gabriel Attal, l'heur.mp3",
+    "start": 413.34,
+    "end": 417.26
   },
   {
     "id": "73",
-    "text": "Oui, le club annonce déposer un recours devant le tribunal arbitral du sport.",
-    "file": "73_Oui, le club annonce déposer un recours devant le .mp3",
-    "start": 501.29,
-    "end": 506.15
+    "text": "J'ai toujours aimé Noël et je crois que plus les années passent, plus je l'aime pour des raisons différentes.",
+    "file": "73_J'ai toujours aimé Noël et je crois que plus les a.mp3",
+    "start": 417.48,
+    "end": 421.98
   },
   {
     "id": "74",
-    "text": "Trop sévère selon l'OM.",
-    "file": "74_Trop sévère selon l'OM.mp3",
-    "start": 506.69,
-    "end": 508.25
+    "text": "Bon plus solennel pour Raphaël Glucksmann, c'est dans un bureau stylo à la main que le candidat Place Publique se prête au jeu avec un mot-clé, la fraternité.",
+    "file": "74_Bon plus solennel pour Raphaël Glucksmann, c'est d.mp3",
+    "start": 422.12,
+    "end": 430.1
   },
   {
     "id": "75",
-    "text": "La sanction fait suite à ces bagarres violentes avant le match contre le Levski-Sofia il y a trois semaines.",
-    "file": "75_La sanction fait suite à ces bagarres violentes av.mp3",
-    "start": 508.39,
-    "end": 514.53
+    "text": "Frapper chez le voisin qui n'attend plus personne, appeler l'ami qui va mal, réchauffer la relation qui s'est distendue avec vos proches, posez vos téléphones, soyez vraiment là.",
+    "file": "75_Frapper chez le voisin qui n'attend plus personne,.mp3",
+    "start": 430.28,
+    "end": 439.8
   },
   {
     "id": "76",
-    "text": "11 ressortissants bulgares avaient été blessés, selon le ministère bulgare des Affaires étrangères.",
-    "file": "76_11 ressortissants bulgares avaient été blessés, se.mp3",
-    "start": 514.53,
-    "end": 520.55
+    "text": "4 minutes de vidéo pour Marine Le Pen, la candidate du RN, de s'en prendre sans le nommer à Jean-Luc Mélenchon.",
+    "file": "76_4 minutes de vidéo pour Marine Le Pen, la candidat.mp3",
+    "start": 439.84,
+    "end": 446.0
   },
   {
     "id": "77",
-    "text": "Comme face au Celta Vigo la semaine dernière, le stade Vélodrome sera donc vide le 28 janvier contre Anderlecht.",
-    "file": "77_Comme face au Celta Vigo la semaine dernière, le s.mp3",
-    "start": 521.11,
-    "end": 528.03
+    "text": "À l'heure où le recours à la violence est devenu pour certains une stratégie, voire un programme politique où les appels à pourrir volontairement les liens sociaux ou familiaux s'expriment de manière décomplexée.",
+    "file": "77_À l'heure où le recours à la violence est devenu p.mp3",
+    "start": 446.06,
+    "end": 455.9
   },
   {
     "id": "78",
-    "text": "Pas de spectateurs non plus pour la suite de la Ligue Europa en cas de qualification, alors que les Marseillais sont pour l'instant 24e et dernier qualifié pour les barrages.",
-    "file": "78_Pas de spectateurs non plus pour la suite de la Li.mp3",
-    "start": 528.55,
-    "end": 538.43
+    "text": "Pas de vidéo pour le leader insoumis, mais un tweet.",
+    "file": "78_Pas de vidéo pour le leader insoumis, mais un twee.mp3",
+    "start": 455.98,
+    "end": 458.36
   },
   {
     "id": "79",
-    "text": "Pour les matchs à l'extérieur, les supporters ne seront pas autorisés à acheter des billets.",
-    "file": "79_Pour les matchs à l'extérieur, les supporters ne s.mp3",
-    "start": 538.43,
-    "end": 543.87
+    "text": "Les débats de Noël ont porté leurs fruits, se félicitant d'avoir atteint les 550 000 parrainages citoyens.",
+    "file": "79_Les débats de Noël ont porté leurs fruits, se féli.mp3",
+    "start": 458.74,
+    "end": 464.7
   },
   {
     "id": "80",
-    "text": "La commission de discipline de l'UEFA inflige aussi au club 200 000 euros d'amende et surtout une interdiction avec sursis de participer à la prochaine Coupe d'Europe pour laquelle ils pourraient se qualifier.",
-    "file": "80_La commission de discipline de l'UEFA inflige auss.mp3",
-    "start": 544.43,
-    "end": 556.95
+    "text": "Bref, chacun, à sa manière, tente de s'imposer entre la dinde et la bûche, comme le veut l'expression.",
+    "file": "80_Bref, chacun, à sa manière, tente de s'imposer ent.mp3",
+    "start": 464.7,
+    "end": 470.06
   },
   {
     "id": "81",
-    "text": "C'est la fin d'une semaine difficile pour l'Olympique de Marseille.",
-    "file": "81_C'est la fin d'une semaine difficile pour l'Olympi.mp3",
-    "start": 557.63,
-    "end": 561.21
+    "text": "En sport, parlons boxe.",
+    "file": "81_En sport, parlons boxe.mp3",
+    "start": 470.26,
+    "end": 472.52
   },
   {
     "id": "82",
-    "text": "Pour ne pas avoir respecté les règles fixées par la DNCG, le gendarme financier du football français, le club actuellement 2e de Ligue 1, a écopé d'un retrait d'un point au classement.",
-    "file": "82_Pour ne pas avoir respecté les règles fixées par l.mp3",
-    "start": 561.21,
-    "end": 572.97
+    "text": "Dans un combat à l'enjeu plus médiatique que sportif, le français Cédric Doumbé a battu l'américain Jack Paul d'un chaos spectaculaire.",
+    "file": "82_Dans un combat à l'enjeu plus médiatique que sport.mp3",
+    "start": 472.66,
+    "end": 481.82
   },
   {
     "id": "83",
-    "text": "Victor Missistrano de la rédaction des sports de RFI.",
-    "file": "83_Victor Missistrano de la rédaction des sports de R.mp3",
-    "start": 573.23,
-    "end": 577.81
+    "text": "C'était la nuit dernière à Dubaï.",
+    "file": "83_C'était la nuit dernière à Dubaï.mp3",
+    "start": 481.94,
+    "end": 483.42
   },
   {
     "id": "84",
-    "text": "Merci à vous.",
-    "file": "84_Merci à vous.mp3",
-    "start": 577.93,
-    "end": 578.51
+    "text": "Le spécialiste du MMA n'a fait qu'une bouchée de l'ancien influenceur.",
+    "file": "84_Le spécialiste du MMA n'a fait qu'une bouchée de l.mp3",
+    "start": 483.96,
+    "end": 488.28
   },
   {
     "id": "85",
-    "text": "Et on restera dans le thème dans quelques instants.",
-    "file": "85_Et on restera dans le thème dans quelques instants.mp3",
-    "start": 579.07,
-    "end": 581.31
+    "text": "Même si cette victoire n'a qu'une valeur symbolique sur le plan sportif, filmé, Cédric Doumbé encore un peu plus sur le devant de la scène.",
+    "file": "85_Même si cette victoire n'a qu'une valeur symboliqu.mp3",
+    "start": 488.42,
+    "end": 496.12
   },
   {
     "id": "86",
-    "text": "Après ce journal, on retrouvera le Café des sports avec Annie Gassnier.",
-    "file": "86_Après ce journal, on retrouvera le Café des sports.mp3",
-    "start": 581.47,
-    "end": 585.59
+    "text": "Réputé pour son franc-parler, son sens de la formule, le français n'a pas manqué l'occasion de frimer.",
+    "file": "86_Réputé pour son franc-parler, son sens de la formu.mp3",
+    "start": 496.94,
+    "end": 503.1
   },
   {
     "id": "87",
-    "text": "Pour l'instant, c'est la fin de cette édition.",
-    "file": "87_Pour l'instant, c'est la fin de cette édition.mp3",
-    "start": 585.73,
-    "end": 588.13
+    "text": "C'est ce que j'ai toujours dit, mais à chaque fois que je dis ça, les gens rient.",
+    "file": "87_C'est ce que j'ai toujours dit, mais à chaque fois.mp3",
+    "start": 503.1,
+    "end": 507.04
   },
   {
     "id": "88",
-    "text": "Merci à vous de l'avoir suivie.",
-    "file": "88_Merci à vous de l'avoir suivie.mp3",
-    "start": 588.41,
-    "end": 589.85
+    "text": "Il y a des médias qui disent que je ne suis pas une légende.",
+    "file": "88_Il y a des médias qui disent que je ne suis pas un.mp3",
+    "start": 507.68,
+    "end": 509.78
   },
   {
     "id": "89",
-    "text": "Vous pouvez la réécouter bien sûr sur notre site internet rfi.franceesfacile.fr",
-    "file": "89_Vous pouvez la réécouter bien sûr sur notre site i.mp3",
-    "start": 589.85,
-    "end": 595.49
+    "text": "Il y a des médias qui doutent de moi.",
+    "file": "89_Il y a des médias qui doutent de moi.mp3",
+    "start": 511.1,
+    "end": 513.0
+  },
+  {
+    "id": "90",
+    "text": "C'est toute ma carrière, ça.",
+    "file": "90_C'est toute ma carrière, ça.mp3",
+    "start": 513.84,
+    "end": 515.3
+  },
+  {
+    "id": "91",
+    "text": "Je pensais que ce serait plus au début de ma carrière, parce que c'est vrai que je n'avais pas beaucoup prouvé.",
+    "file": "91_Je pensais que ce serait plus au début de ma carri.mp3",
+    "start": 515.72,
+    "end": 519.38
+  },
+  {
+    "id": "92",
+    "text": "Mais maintenant qu'à chaque fois que je dis que je vais mettre KO, je vais gagner et je le fais, je ne comprends pas ceux qui doutent.",
+    "file": "92_Mais maintenant qu'à chaque fois que je dis que je.mp3",
+    "start": 519.76,
+    "end": 525.1
+  },
+  {
+    "id": "93",
+    "text": "Mais oui, je le dis et je re-le-dis.",
+    "file": "93_Mais oui, je le dis et je re-le-dis.mp3",
+    "start": 525.1,
+    "end": 528.32
+  },
+  {
+    "id": "94",
+    "text": "Je suis le visage du sport de combat en France aujourd'hui.",
+    "file": "94_Je suis le visage du sport de combat en France auj.mp3",
+    "start": 528.7,
+    "end": 532.28
+  },
+  {
+    "id": "95",
+    "text": "Ça n'empêche qu'il y a de très très bons combattants français.",
+    "file": "95_Ça n'empêche qu'il y a de très très bons combattan.mp3",
+    "start": 532.74,
+    "end": 535.38
+  },
+  {
+    "id": "96",
+    "text": "Et je pense même qu'on a les meilleurs combattants au monde.",
+    "file": "96_Et je pense même qu'on a les meilleurs combattants.mp3",
+    "start": 535.7,
+    "end": 538.04
+  },
+  {
+    "id": "97",
+    "text": "L'image de Cyril Gannes, de Nasourdine, de Saladine Parnasse.",
+    "file": "97_L'image de Cyril Gannes, de Nasourdine, de Saladin.mp3",
+    "start": 538.2,
+    "end": 541.9
+  },
+  {
+    "id": "98",
+    "text": "Nous, les francophones, on est les meilleurs dans le monde.",
+    "file": "98_Nous, les francophones, on est les meilleurs dans .mp3",
+    "start": 542.56,
+    "end": 544.72
+  },
+  {
+    "id": "99",
+    "text": "Et je suis celui qui les représente tous, le capitaine.",
+    "file": "99_Et je suis celui qui les représente tous, le capit.mp3",
+    "start": 545.04,
+    "end": 547.9
+  },
+  {
+    "id": "100",
+    "text": "Le capitaine, parole de Cédric Dumbé, qui affirme aussi qu'il sera bientôt de retour sur un ring de boxe ou dans une cage de MMA.",
+    "file": "100_Le capitaine, parole de Cédric Dumbé, qui affirme .mp3",
+    "start": 547.9,
+    "end": 559.16
+  },
+  {
+    "id": "101",
+    "text": "Un dernier mot de basketball.",
+    "file": "101_Un dernier mot de basketball.mp3",
+    "start": 559.76,
+    "end": 561.54
+  },
+  {
+    "id": "102",
+    "text": "Dans moins d'une heure aux Etats-Unis, c'est l'un des matchs les plus attendus de l'année.",
+    "file": "102_Dans moins d'une heure aux Etats-Unis, c'est l'un .mp3",
+    "start": 562.08,
+    "end": 567.2
+  },
+  {
+    "id": "103",
+    "text": "Le traditionnel Christmas Day va démarrer.",
+    "file": "103_Le traditionnel Christmas Day va démarrer.mp3",
+    "start": 567.5,
+    "end": 570.4
+  },
+  {
+    "id": "104",
+    "text": "Entre d'une part les champions en titre, les New York Knicks, contre les San Antonio Spurs.",
+    "file": "104_Entre d'une part les champions en titre, les New Y.mp3",
+    "start": 571.0,
+    "end": 576.46
+  },
+  {
+    "id": "105",
+    "text": "Le coup d'envoi de cette rencontre est prévu à partir de 17h.",
+    "file": "105_Le coup d'envoi de cette rencontre est prévu à par.mp3",
+    "start": 576.46,
+    "end": 581.26
+  },
+  {
+    "id": "106",
+    "text": "Temps universel.",
+    "file": "106_Temps universel.mp3",
+    "start": 581.58,
+    "end": 582.38
+  },
+  {
+    "id": "107",
+    "text": "Ainsi se referme ce journal en français facile.",
+    "file": "107_Ainsi se referme ce journal en français facile.mp3",
+    "start": 582.62,
+    "end": 585.0
+  },
+  {
+    "id": "108",
+    "text": "Où que vous soyez sur la planète, merci de l'avoir écouté.",
+    "file": "108_Où que vous soyez sur la planète, merci de l'avoir.mp3",
+    "start": 585.66,
+    "end": 588.1
+  },
+  {
+    "id": "109",
+    "text": "Toute la semaine prochaine à 7h-ci, derrière ce micro, vous retrouverez Diane Berger.",
+    "file": "109_Toute la semaine prochaine à 7h-ci, derrière ce mi.mp3",
+    "start": 588.52,
+    "end": 593.1
+  },
+  {
+    "id": "110",
+    "text": "Et d'ici là, je vous dis à bientôt.",
+    "file": "110_Et d'ici là, je vous dis à bientôt.mp3",
+    "start": 593.62,
+    "end": 594.98
+  },
+  {
+    "id": "111",
+    "text": "Sous-titrage Société Radio-Canada",
+    "file": "111_Sous-titrage Société Radio-Canada.mp3",
+    "start": 594.98,
+    "end": 624.96
   }
 ]

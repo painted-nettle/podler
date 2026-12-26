@@ -1,1 +1,1 @@
-il	the; the	determiner	m				43_Nei ristoranti, gli stufati e le grigliate di carn.mp3	Nei ristoranti, gli stufati e le grigliate di carne di orso sono diventati molto richiesti.	2026::12::19	gli
+il	the; the	determiner	f				43_Ha vinto 5 premi Oscar e si è distinto per una car.mp3	Ha vinto 5 premi Oscar e si è distinto per una carriera straordinariamente lunga, durante la quale ha affrontato generi cinematografici molto diversi.	2026::12::24	la

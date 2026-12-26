@@ -1,0 +1,1 @@
+route	road (sometimes route like "Route 66"); route, way, path	noun	f	routes			19_Des routes ont été coupées.mp3	Des routes ont été coupées.	2026::12::25	routes

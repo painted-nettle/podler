@@ -1,380 +1,478 @@
 [
   {
     "id": "1",
-    "text": "EasyItalianNews.com, sabato 19 dicembre 2026.",
-    "file": "1_EasyItalianNews.com, sabato 19 dicembre 2026.mp3",
+    "text": "easyitaliannews.com, giovedì 24 dicembre 2026.",
+    "file": "1_easyitaliannews.com, giovedì 24 dicembre 2026.mp3",
     "start": 0.0,
-    "end": 6.66
+    "end": 6.92
   },
   {
     "id": "2",
-    "text": "Esteri, G20 nella dichiarazione conclusiva, nessun riferimento all'Ucraina.",
-    "file": "2_Esteri, G20 nella dichiarazione conclusiva, nessun.mp3",
-    "start": 7.62,
-    "end": 14.28
+    "text": "Esteri, un'altra protesta dei sostenitori di Netanyahu a Tel Aviv.",
+    "file": "2_Esteri, un'altra protesta dei sostenitori di Netan.mp3",
+    "start": 7.96,
+    "end": 13.38
   },
   {
     "id": "3",
-    "text": "Il vertice del G20 di Miami, ospitato dal presidente USA Donald Trump, si è concluso con una dichiarazione finale firmata da tutti i paesi, compresa la Russia.",
-    "file": "3_Il vertice del G20 di Miami, ospitato dal presiden.mp3",
-    "start": 15.54,
-    "end": 29.38
+    "text": "A Tel Aviv, migliaia di sostenitori dell'ex premier Benjamin Netanyahu sono scesi in piazza per la seconda volta contro il nuovo governo guidato da Gadi e Isencott.",
+    "file": "3_A Tel Aviv, migliaia di sostenitori dell'ex premie.mp3",
+    "start": 14.1,
+    "end": 29.2
   },
   {
     "id": "4",
-    "text": "Nel documento si parla della necessità di fermare le guerre per favorire la crescita economica, ma manca qualsiasi riferimento diretto al conflitto in Ucraina.",
-    "file": "4_Nel documento si parla della necessità di fermare .mp3",
-    "start": 30.3,
-    "end": 43.84
+    "text": "Durante la protesta i manifestanti hanno bloccato un'importante autostrada e una stazione ferroviaria provocando pesanti scontri con la polizia, decine di feriti tra gli agenti e numerosi arresti.",
+    "file": "4_Durante la protesta i manifestanti hanno bloccato .mp3",
+    "start": 29.2,
+    "end": 45.92
   },
   {
     "id": "5",
-    "text": "Secondo il ministro degli esteri russo, Sergei Lavrov, questa scelta è stata voluta dagli USA.",
-    "file": "5_Secondo il ministro degli esteri russo, Sergei Lav.mp3",
-    "start": 44.28,
-    "end": 52.98
+    "text": "La tensione politica in Israele è molto alta.",
+    "file": "5_La tensione politica in Israele è molto alta.mp3",
+    "start": 46.58,
+    "end": 50.32
   },
   {
     "id": "6",
-    "text": "Nel suo intervento, in videocollegamento, il presidente russo Vladimir Putin ha sostenuto che il conflitto in corso non è un'invasione.",
-    "file": "6_Nel suo intervento, in videocollegamento, il presi.mp3",
-    "start": 53.76,
-    "end": 65.26
+    "text": "Netanyahu ha appoggiato la mobilitazione definendo il nuovo esecutivo un governo di tradimento poiché è nato grazie al sostegno esterno dei partiti arabi.",
+    "file": "6_Netanyahu ha appoggiato la mobilitazione definendo.mp3",
+    "start": 51.04,
+    "end": 65.16
   },
   {
     "id": "7",
-    "text": "Ha inoltre messo in discussione la legittimità del governo e della Corte Costituzionale Ucraina, chiedendo nuove elezioni prima di qualsiasi accordo di pace.",
-    "file": "7_Ha inoltre messo in discussione la legittimità del.mp3",
-    "start": 66.04,
-    "end": 80.48
+    "text": "Dall'altra parte, il ministro della sicurezza nazionale, Yair Golan, ha accusato l'ex premier di incitare alla violenza contro lo Stato.",
+    "file": "7_Dall'altra parte, il ministro della sicurezza nazi.mp3",
+    "start": 65.74,
+    "end": 77.56
   },
   {
     "id": "8",
-    "text": "I paesi europei e il Regno Unito hanno criticato la posizione di Mosca, chiedendo la fine immediata delle ostilità.",
-    "file": "8_I paesi europei e il Regno Unito hanno criticato l.mp3",
-    "start": 80.48,
-    "end": 91.72
+    "text": "Il primo ministro Isencott ha invece assicurato che il governo non cederà alle proteste.",
+    "file": "8_Il primo ministro Isencott ha invece assicurato ch.mp3",
+    "start": 77.56,
+    "end": 86.38
   },
   {
     "id": "9",
-    "text": "L'Ucraina, esclusa dal vertice per decisione americana, ha invece rinnovato la richiesta di aiuti militari agli alleati.",
-    "file": "9_L'Ucraina, esclusa dal vertice per decisione ameri.mp3",
-    "start": 92.48,
-    "end": 102.54
+    "text": "Esteri Cuba Trump manda centinaia di Marines a Guantanamo Bay.",
+    "file": "9_Esteri Cuba Trump manda centinaia di Marines a Gua.mp3",
+    "start": 87.94,
+    "end": 94.52
   },
   {
     "id": "10",
-    "text": "Esteri, Epstein Files, Camera e Senato annullano il veto imposto da Trump.",
-    "file": "10_Esteri, Epstein Files, Camera e Senato annullano i.mp3",
-    "start": 102.54,
-    "end": 112.08
+    "text": "Secondo i media americani, gli Stati Uniti manderanno centinaia di Marines a Guantanamo Bay, la loro base militare, a Cuba.",
+    "file": "10_Secondo i media americani, gli Stati Uniti mandera.mp3",
+    "start": 95.42,
+    "end": 105.86
   },
   {
     "id": "11",
-    "text": "Il congresso americano ha annullato il veto del presidente Donald Trump che riguarda i file Epstein.",
-    "file": "11_Il congresso americano ha annullato il veto del pr.mp3",
-    "start": 112.42,
-    "end": 121.74
+    "text": "Dovranno partecipare a un'esercitazione di circa un mese.",
+    "file": "11_Dovranno partecipare a un'esercitazione di circa u.mp3",
+    "start": 106.56,
+    "end": 111.66
   },
   {
     "id": "12",
-    "text": "La legge obbliga il Dipartimento di Giustizia a pubblicare altri documenti sul suo caso.",
-    "file": "12_La legge obbliga il Dipartimento di Giustizia a pu.mp3",
-    "start": 121.74,
-    "end": 130.84
+    "text": "Il comando sud americano ha confermato alla CNN che sono in corso esercitazioni nei Caraibi, vicino a Cuba.",
+    "file": "12_Il comando sud americano ha confermato alla CNN ch.mp3",
+    "start": 111.66,
+    "end": 122.8
   },
   {
     "id": "13",
-    "text": "Trump aveva posto il veto mercoledì sera, poco prima della scadenza.",
-    "file": "13_Trump aveva posto il veto mercoledì sera, poco pri.mp3",
-    "start": 131.5,
-    "end": 138.16
+    "text": "Le fonti, però, danno motivi diversi.",
+    "file": "13_Le fonti, però, danno motivi diversi.mp3",
+    "start": 123.5,
+    "end": 126.58
   },
   {
     "id": "14",
-    "text": "Alla Camera i voti per annullare il veto sono stati 415 contro 5.",
-    "file": "14_Alla Camera i voti per annullare il veto sono stat.mp3",
-    "start": 138.62,
-    "end": 145.94
+    "text": "Un funzionario afferma che l'esercitazione riguarda la lotta ai narcotrafficanti.",
+    "file": "14_Un funzionario afferma che l'esercitazione riguard.mp3",
+    "start": 127.18,
+    "end": 133.56
   },
   {
     "id": "15",
-    "text": "Al Senato sono stati 98 contro 1.",
-    "file": "15_Al Senato sono stati 98 contro 1.mp3",
-    "start": 146.64,
-    "end": 150.6
+    "text": "Un'altra fonte dice, invece, che fa parte della pressione sul governo cubano.",
+    "file": "15_Un'altra fonte dice, invece, che fa parte della pr.mp3",
+    "start": 133.56,
+    "end": 140.88
   },
   {
     "id": "16",
-    "text": "Hanno votato così anche molti repubblicani, come lo speaker Mike Johnson.",
-    "file": "16_Hanno votato così anche molti repubblicani, come l.mp3",
-    "start": 150.6,
-    "end": 157.3
+    "text": "L'arrivo dei Marines avviene in un momento di forte tensione tra Washington e l'Havana.",
+    "file": "16_L'arrivo dei Marines avviene in un momento di fort.mp3",
+    "start": 141.6,
+    "end": 148.26
   },
   {
     "id": "17",
-    "text": "È la prima volta che il congresso supera un veto di Trump nel suo secondo mandato.",
-    "file": "17_È la prima volta che il congresso supera un veto d.mp3",
-    "start": 158.04,
-    "end": 164.86
+    "text": "Trump ha detto che a Cuba, entro due anni, accadrà qualcosa di molto drammatico.",
+    "file": "17_Trump ha detto che a Cuba, entro due anni, accadrà.mp3",
+    "start": 149.06,
+    "end": 155.96
   },
   {
     "id": "18",
-    "text": "Trump ha detto di non avere nulla da nascondere e che la legge è incostituzionale.",
-    "file": "18_Trump ha detto di non avere nulla da nascondere e .mp3",
-    "start": 165.52,
-    "end": 172.96
+    "text": "Funzionari statunitensi non hanno escluso la possibilità che Trump ordini un'operazione militare camuffandola da esercitazione.",
+    "file": "18_Funzionari statunitensi non hanno escluso la possi.mp3",
+    "start": 156.18,
+    "end": 166.64
   },
   {
     "id": "19",
-    "text": "Il Dipartimento di Giustizia la contesterà davanti a un tribunale federale.",
-    "file": "19_Il Dipartimento di Giustizia la contesterà davanti.mp3",
-    "start": 172.96,
-    "end": 180.06
+    "text": "Al momento, tuttavia, un attacco non sembra imminente.",
+    "file": "19_Al momento, tuttavia, un attacco non sembra immine.mp3",
+    "start": 167.36,
+    "end": 171.84
   },
   {
     "id": "20",
-    "text": "Italia.",
-    "file": "20_Italia.mp3",
-    "start": 180.6,
-    "end": 182.14
+    "text": "Italia Italia, dal 2027, stipendio solo sul conto personale.",
+    "file": "20_Italia Italia, dal 2027, stipendio solo sul conto .mp3",
+    "start": 173.54,
+    "end": 180.26
   },
   {
     "id": "21",
-    "text": "La torre di Pisa 25 anni dopo la riapertura.",
-    "file": "21_La torre di Pisa 25 anni dopo la riapertura.mp3",
-    "start": 182.8,
-    "end": 186.84
+    "text": "In Italia si discute di una novità contenuta nella legge di bilancio.",
+    "file": "21_In Italia si discute di una novità contenuta nella.mp3",
+    "start": 181.32,
+    "end": 186.64
   },
   {
     "id": "22",
-    "text": "25 anni fa, il 15 dicembre 2001, la torre di Pisa è stata riaperta ai visitatori dopo il completamento dei lavori per metterla in sicurezza.",
-    "file": "22_25 anni fa, il 15 dicembre 2001, la torre di Pisa .mp3",
-    "start": 186.84,
-    "end": 203.32
+    "text": "Dal luglio 2027, lo stipendio dovrà arrivare su un conto intestato solo a chi lavora.",
+    "file": "22_Dal luglio 2027, lo stipendio dovrà arrivare su un.mp3",
+    "start": 186.64,
+    "end": 195.82
   },
   {
     "id": "23",
-    "text": "Oggi la torre è stabile e la sua inclinazione originaria continua a diminuire.",
-    "file": "23_Oggi la torre è stabile e la sua inclinazione orig.mp3",
-    "start": 203.32,
-    "end": 211.76
+    "text": "Non si potrà più usare un conto in comune, per esempio con il marito o la moglie.",
+    "file": "23_Non si potrà più usare un conto in comune, per ese.mp3",
+    "start": 196.56,
+    "end": 202.42
   },
   {
     "id": "24",
-    "text": "Dal 1993 la sua pendenza è diminuita di poco più di mezzo grado.",
-    "file": "24_Dal 1993 la sua pendenza è diminuita di poco più d.mp3",
-    "start": 211.76,
-    "end": 220.7
+    "text": "L'obiettivo è aiutare le donne a essere indipendenti.",
+    "file": "24_L'obiettivo è aiutare le donne a essere indipenden.mp3",
+    "start": 203.08,
+    "end": 207.56
   },
   {
     "id": "25",
-    "text": "Negli ultimi 5 anni la cima si è spostata di meno di mezzo millimetro all'anno.",
-    "file": "25_Negli ultimi 5 anni la cima si è spostata di meno .mp3",
-    "start": 221.1,
-    "end": 228.7
+    "text": "Alcune, infatti, non possono gestire i soldi che guadagnano perché questi sono controllati da un familiare.",
+    "file": "25_Alcune, infatti, non possono gestire i soldi che g.mp3",
+    "start": 207.56,
+    "end": 216.98
   },
   {
     "id": "26",
-    "text": "Per fermare il pericolo gli esperti hanno tolto con molta cura un po' di terra sotto il lato nord delle fondamenta.",
-    "file": "26_Per fermare il pericolo gli esperti hanno tolto co.mp3",
-    "start": 228.7,
-    "end": 240.12
+    "text": "Questa situazione spesso sfocia nella cosiddetta violenza economica.",
+    "file": "26_Questa situazione spesso sfocia nella cosiddetta v.mp3",
+    "start": 217.78,
+    "end": 223.94
   },
   {
     "id": "27",
-    "text": "La torre non è stata raddrizzata ma ha ritrovato il suo equilibrio.",
-    "file": "27_La torre non è stata raddrizzata ma ha ritrovato i.mp3",
-    "start": 240.78,
-    "end": 246.52
+    "text": "La norma, però, ha creato molte polemiche.",
+    "file": "27_La norma, però, ha creato molte polemiche.mp3",
+    "start": 224.74,
+    "end": 227.96
   },
   {
     "id": "28",
-    "text": "Da allora è stata tenuta sotto stretto controllo.",
-    "file": "28_Da allora è stata tenuta sotto stretto controllo.mp3",
-    "start": 246.52,
-    "end": 251.58
+    "text": "Secondo molti, infatti, le famiglie spenderanno di più per aprire nuovi conti bancari.",
+    "file": "28_Secondo molti, infatti, le famiglie spenderanno di.mp3",
+    "start": 227.96,
+    "end": 234.94
   },
   {
     "id": "29",
-    "text": "24 sensori misurano le vibrazioni.",
-    "file": "29_24 sensori misurano le vibrazioni.mp3",
-    "start": 251.58,
-    "end": 256.18
+    "text": "Inoltre, tra le altre cose, non tutti pensano che i politici debbano decidere come viene gestito il denaro all'interno delle famiglie.",
+    "file": "29_Inoltre, tra le altre cose, non tutti pensano che .mp3",
+    "start": 235.5,
+    "end": 245.54
   },
   {
     "id": "30",
-    "text": "10 strumenti sorvegliano le crepe nel marmo e 125 punti di riferimento mostrano ogni piccolo movimento.",
-    "file": "30_10 strumenti sorvegliano le crepe nel marmo e 125 .mp3",
-    "start": 256.92,
-    "end": 267.76
+    "text": "La proposta iniziale prevedeva conti gratuiti, ma questa parte è stata successivamente cancellata.",
+    "file": "30_La proposta iniziale prevedeva conti gratuiti, ma .mp3",
+    "start": 245.54,
+    "end": 253.78
   },
   {
     "id": "31",
-    "text": "Ad agosto di quest'anno i sensori hanno registrato alcune scosse di terremoto molto leggere ma la torre non ha subito danni permanenti.",
-    "file": "31_Ad agosto di quest'anno i sensori hanno registrato.mp3",
-    "start": 267.76,
-    "end": 281.16
+    "text": "La Camera ha già approvato la legge e ora tocca al Senato.",
+    "file": "31_La Camera ha già approvato la legge e ora tocca al.mp3",
+    "start": 253.78,
+    "end": 259.18
   },
   {
     "id": "32",
-    "text": "Italia, Bologna il 23 dicembre il tram percorrerà una tratta fino al centro storico.",
-    "file": "32_Italia, Bologna il 23 dicembre il tram percorrerà .mp3",
-    "start": 282.38,
-    "end": 291.98
+    "text": "Essendo inserita nella legge di bilancio, deve essere approvata entro il 31 dicembre.",
+    "file": "32_Essendo inserita nella legge di bilancio, deve ess.mp3",
+    "start": 259.96,
+    "end": 267.36
   },
   {
     "id": "33",
-    "text": "Il comune di Bologna ha ufficializzato per la notte di mercoledì 23 dicembre una prova su strada per il tram.",
-    "file": "33_Il comune di Bologna ha ufficializzato per la nott.mp3",
-    "start": 291.98,
-    "end": 302.82
+    "text": "Il governo, però, vuole già cambiarla e ha promesso di farlo nei prossimi mesi.",
+    "file": "33_Il governo, però, vuole già cambiarla e ha promess.mp3",
+    "start": 268.02,
+    "end": 274.3
   },
   {
     "id": "34",
-    "text": "Si tratterà della più lunga effettuata fino ad ora e comprenderà la partenza dal deposito di Borgo Panigale, l'attraversamento di via San Felice e la continuazione dell'anello su via Marconi, via delle Lame e via Riva di Reno prima di tornare al deposito.",
-    "file": "34_Si tratterà della più lunga effettuata fino ad ora.mp3",
-    "start": 303.54,
-    "end": 327.14
+    "text": "Italia, vetrina online per prodotti fabbricati da detenuti.",
+    "file": "34_Italia, vetrina online per prodotti fabbricati da .mp3",
+    "start": 275.76,
+    "end": 280.86
   },
   {
     "id": "35",
-    "text": "Questa operazione rappresenta un nuovo passo nei test dell'infrastruttura tramviaria che fino a questo momento si erano concentrati nel quartiere Santa Viola senza mai spingersi in centro.",
-    "file": "35_Questa operazione rappresenta un nuovo passo nei t.mp3",
-    "start": 327.14,
-    "end": 343.94
+    "text": "In occasione delle feste natalizie, il notiziario online del Ministero della Giustizia ha pubblicato una vetrina dedicata ai prodotti realizzati nei laboratori degli istituti carcerari.",
+    "file": "35_In occasione delle feste natalizie, il notiziario .mp3",
+    "start": 280.86,
+    "end": 297.26
   },
   {
     "id": "36",
-    "text": "In preparazione a questo, lunedì 21 dicembre verranno effettuati rilievi topografici di via San Felice, mentre agli alunni di 34 scuole primarie è stato assegnato il compito di votare un nome per le linee.",
-    "file": "36_In preparazione a questo, lunedì 21 dicembre verra.mp3",
-    "start": 343.94,
-    "end": 363.78
+    "text": "Il notiziario, che è stato recentemente rimodernato, pubblicizza adesso un vasto numero di articoli.",
+    "file": "36_Il notiziario, che è stato recentemente rimodernat.mp3",
+    "start": 298.08,
+    "end": 306.7
   },
   {
     "id": "37",
-    "text": "Cultura e società, Giappone. Nei ristoranti arriva la carne di orso.",
-    "file": "37_Cultura e società, Giappone. Nei ristoranti arriva.mp3",
-    "start": 365.08,
-    "end": 371.62
+    "text": "Si tratta per lo più di prodotti della tradizione locale, come panettoni, frollini e taralli, ma si possono trovare anche capi di vestiario e vini.",
+    "file": "37_Si tratta per lo più di prodotti della tradizione .mp3",
+    "start": 306.7,
+    "end": 320.22
   },
   {
     "id": "38",
-    "text": "In Giappone gli orsi sono sempre più numerosi e sempre più spesso si avvicinano alle zone abitate.",
-    "file": "38_In Giappone gli orsi sono sempre più numerosi e se.mp3",
-    "start": 371.62,
-    "end": 381.88
+    "text": "I prodotti sono esposti con nomi spesso basati su giochi di parole, come, per esempio, cotti in fragranza, per il corso di pasticceria dell'Istituto Minorile di Palermo, basato sull'espressione giuridica colto in flagranza di reato, oppure banda biscotti per le produzioni della Casa Circondariale di Verbania, che si rifà alla banda Bassotti.",
+    "file": "38_I prodotti sono esposti con nomi spesso basati su .mp3",
+    "start": 320.92,
+    "end": 350.88
   },
   {
     "id": "39",
-    "text": "Negli ultimi due anni ci sono stati 50.000 avvistamenti, il numero più alto da quando vengono contati, e 13 attacchi mortali. Per questo, soprattutto al nord del paese, molti orsi vengono abbattuti.",
-    "file": "39_Negli ultimi due anni ci sono stati 50.000 avvista.mp3",
-    "start": 382.64,
-    "end": 401.38
+    "text": "Cultura e società È morto Clint Eastwood Clint Eastwood, attore e regista statunitense, è morto a 96 anni.",
+    "file": "39_Cultura e società È morto Clint Eastwood Clint Eas.mp3",
+    "start": 350.88,
+    "end": 362.24
   },
   {
     "id": "40",
-    "text": "Il problema è che in alcune zone del Giappone l'orso è un animale sacro.",
-    "file": "40_Il problema è che in alcune zone del Giappone l'or.mp3",
-    "start": 401.62,
-    "end": 408.44
+    "text": "È diventato famoso negli anni Sessanta, grazie ai western di Sergio Leone, interpretando il leggendario Uomo senza nome, e successivamente vestendo i panni dell'ispettore Harry Callaghan.",
+    "file": "40_È diventato famoso negli anni Sessanta, grazie ai .mp3",
+    "start": 362.96,
+    "end": 379.08
   },
   {
     "id": "41",
-    "text": "Ucciderne così tanti per molti non è giusto.",
-    "file": "41_Ucciderne così tanti per molti non è giusto.mp3",
-    "start": 409.24,
-    "end": 413.04
+    "text": "Negli anni Settanta iniziò a dirigere i propri film, ottenendo importanti riconoscimenti.",
+    "file": "41_Negli anni Settanta iniziò a dirigere i propri fil.mp3",
+    "start": 379.82,
+    "end": 387.06
   },
   {
     "id": "42",
-    "text": "Per questo inizia ad avere sempre più seguito l'idea che il modo più rispettoso di onorare questi animali sia di non sprecarli, ma di usare la loro carne come cibo.",
-    "file": "42_Per questo inizia ad avere sempre più seguito l'id.mp3",
-    "start": 413.04,
-    "end": 427.9
+    "text": "Tra le sue opere più celebri ci sono Gli Spietati, I ponti di Madison County, Mystic River, Million Dollar Baby e Gran Torino.",
+    "file": "42_Tra le sue opere più celebri ci sono Gli Spietati,.mp3",
+    "start": 387.54,
+    "end": 397.5
   },
   {
     "id": "43",
-    "text": "Nei ristoranti, gli stufati e le grigliate di carne di orso sono diventati molto richiesti.",
-    "file": "43_Nei ristoranti, gli stufati e le grigliate di carn.mp3",
-    "start": 428.66,
-    "end": 436.42
+    "text": "Ha vinto 5 premi Oscar e si è distinto per una carriera straordinariamente lunga, durante la quale ha affrontato generi cinematografici molto diversi.",
+    "file": "43_Ha vinto 5 premi Oscar e si è distinto per una car.mp3",
+    "start": 397.5,
+    "end": 411.38
   },
   {
     "id": "44",
-    "text": "Lo chef Koji Suzuki racconta che il suo locale è sempre pieno.",
-    "file": "44_Lo chef Koji Suzuki racconta che il suo locale è s.mp3",
-    "start": 436.42,
-    "end": 442.84
+    "text": "Negli ultimi anni ha continuato a lavorare come regista, realizzando film indipendenti.",
+    "file": "44_Negli ultimi anni ha continuato a lavorare come re.mp3",
+    "start": 412.08,
+    "end": 418.9
   },
   {
     "id": "45",
-    "text": "Chi l'ha provata dice che la carne è tenera e non ha un cattivo odore.",
-    "file": "45_Chi l'ha provata dice che la carne è tenera e non .mp3",
-    "start": 443.48,
-    "end": 449.42
+    "text": "La sua ultima opera, Giurato numero 2, è uscita nel 2024.",
+    "file": "45_La sua ultima opera, Giurato numero 2, è uscita ne.mp3",
+    "start": 419.52,
+    "end": 424.84
   },
   {
     "id": "46",
-    "text": "Tuttavia non è facile trovarla.",
-    "file": "46_Tuttavia non è facile trovarla.mp3",
-    "start": 450.12,
-    "end": 452.64
+    "text": "Sport. La Lazio vince la Supercoppa Italiana.",
+    "file": "46_Sport. La Lazio vince la Supercoppa Italiana.mp3",
+    "start": 424.84,
+    "end": 430.82
   },
   {
     "id": "47",
-    "text": "Infatti al nord mancano i laboratori autorizzati per prepararla e per questo ancora molta carne finisce per essere buttata.",
-    "file": "47_Infatti al nord mancano i laboratori autorizzati p.mp3",
-    "start": 453.26,
-    "end": 464.4
+    "text": "La sera del 22 dicembre, allo Stadio San Siro di Milano, la Lazio ha battuto l'Inter 2-1 e ha conquistato la Supercoppa Italiana.",
+    "file": "47_La sera del 22 dicembre, allo Stadio San Siro di M.mp3",
+    "start": 431.4,
+    "end": 443.44
   },
   {
     "id": "48",
-    "text": "Cultura e società.",
-    "file": "48_Cultura e società.mp3",
-    "start": 465.84,
-    "end": 467.64
+    "text": "Questo trofeo si decide in una sola partita, tra chi ha vinto il campionato di Serie A e chi ha vinto la Coppa Italia.",
+    "file": "48_Questo trofeo si decide in una sola partita, tra c.mp3",
+    "start": 444.18,
+    "end": 453.3
   },
   {
     "id": "49",
-    "text": "Svelato il trailer della serie tv di Harry Potter.",
-    "file": "49_Svelato il trailer della serie tv di Harry Potter.mp3",
-    "start": 468.08,
-    "end": 472.26
+    "text": "La scorsa stagione l'Inter li aveva vinti entrambi, quindi in questa occasione ha giocato contro la Lazio, seconda in Coppa Italia.",
+    "file": "49_La scorsa stagione l'Inter li aveva vinti entrambi.mp3",
+    "start": 453.3,
+    "end": 464.76
   },
   {
     "id": "50",
-    "text": "È uscito il trailer di Harry Potter che dà così inizio alla prima stagione della serie televisiva tratta dai romanzi di J.K. Rowling.",
-    "file": "50_È uscito il trailer di Harry Potter che dà così in.mp3",
-    "start": 472.26,
-    "end": 485.3
+    "text": "Il protagonista della serata è stato Gustav Isaacsen, un attaccante danese che ha segnato due gol.",
+    "file": "50_Il protagonista della serata è stato Gustav Isaacs.mp3",
+    "start": 465.6,
+    "end": 473.94
   },
   {
     "id": "51",
-    "text": "Girata negli storici studios di Leavesden, la serie è rinnovata per la stagione 2.",
-    "file": "51_Girata negli storici studios di Leavesden, la seri.mp3",
-    "start": 485.82,
-    "end": 493.38
+    "text": "Per l'Inter ha giocato bene l'inglese Jed Spence.",
+    "file": "51_Per l'Inter ha giocato bene l'inglese Jed Spence.mp3",
+    "start": 473.94,
+    "end": 479.16
   },
   {
     "id": "52",
-    "text": "La serie su Harry Potter nasce con l'obiettivo di dedicare un'intera stagione a ciascuno dei sette libri per raccontare le sottotrame e i dettagli quotidiani del mondo magico che il cinema aveva dovuto sacrificare.",
-    "file": "52_La serie su Harry Potter nasce con l'obiettivo di .mp3",
-    "start": 493.38,
-    "end": 514.2
+    "text": "Nel finale i nerazzurri hanno cercato il pareggio, ma il portiere greco Christos Mandas ha fatto parate decisive.",
+    "file": "52_Nel finale i nerazzurri hanno cercato il pareggio,.mp3",
+    "start": 479.96,
+    "end": 489.74
   },
   {
     "id": "53",
-    "text": "Il debutto del Paul Geister Peaks accanto al gigantesco cane a tre teste Fuffi, il troll nella scuola e le prove finali dedicate alla pietra filosofale.",
-    "file": "53_Il debutto del Paul Geister Peaks accanto al gigan.mp3",
-    "start": 514.2,
-    "end": 527.98
+    "text": "Dal 2023 al 2025 il torneo si è giocato in Arabia Saudita, con quattro squadre.",
+    "file": "53_Dal 2023 al 2025 il torneo si è giocato in Arabia .mp3",
+    "start": 491.1,
+    "end": 500.22
   },
   {
     "id": "54",
-    "text": "Il trailer svela anche sequenze inedite rispetto al cinema, tra cui un confronto teso tra Albus Silente e Minerva McGonagall, gli intrighi tra Raptor e Severus Piton e un'indagine condotta dallo stesso Silente sull'effrazione alla banca Gringotts.",
-    "file": "54_Il trailer svela anche sequenze inedite rispetto a.mp3",
-    "start": 528.7,
-    "end": 552.9
+    "text": "Ora è tornata la partita secca, cioè una sfida unica e decisiva.",
+    "file": "54_Ora è tornata la partita secca, cioè una sfida uni.mp3",
+    "start": 500.86,
+    "end": 506.94
+  },
+  {
+    "id": "55",
+    "text": "Per la Lazio è la sesta Supercoppa, la prima dal 2019.",
+    "file": "55_Per la Lazio è la sesta Supercoppa, la prima dal 2.mp3",
+    "start": 507.72,
+    "end": 512.64
+  },
+  {
+    "id": "56",
+    "text": "Cultura e società.",
+    "file": "56_Cultura e società.mp3",
+    "start": 514.06,
+    "end": 515.76
+  },
+  {
+    "id": "57",
+    "text": "In arrivo il tradizionale pranzo di Natale italiano.",
+    "file": "57_In arrivo il tradizionale pranzo di Natale italian.mp3",
+    "start": 516.38,
+    "end": 520.58
+  },
+  {
+    "id": "58",
+    "text": "In Italia il pranzo di Natale rappresenta una vera e propria tradizione.",
+    "file": "58_In Italia il pranzo di Natale rappresenta una vera.mp3",
+    "start": 520.58,
+    "end": 527.4
+  },
+  {
+    "id": "59",
+    "text": "In verità al nord è di maggiore importanza il pranzo del 25, mentre al sud della penisola è molto festeggiata la cena della vigilia.",
+    "file": "59_In verità al nord è di maggiore importanza il pran.mp3",
+    "start": 528.16,
+    "end": 540.22
+  },
+  {
+    "id": "60",
+    "text": "Natale è uno dei pochi giorni dell'anno in cui il cibo presentato a tavola è sempre lo stesso, anche se ogni regione ha specialità diverse.",
+    "file": "60_Natale è uno dei pochi giorni dell'anno in cui il .mp3",
+    "start": 541.02,
+    "end": 552.8
+  },
+  {
+    "id": "61",
+    "text": "L'unica cosa che accomuna tutta la penisola è il dolce.",
+    "file": "61_L'unica cosa che accomuna tutta la penisola è il d.mp3",
+    "start": 553.62,
+    "end": 557.88
+  },
+  {
+    "id": "62",
+    "text": "Sono tipici sia il pandoro che il panettone.",
+    "file": "62_Sono tipici sia il pandoro che il panettone.mp3",
+    "start": 558.44,
+    "end": 562.16
+  },
+  {
+    "id": "63",
+    "text": "Inoltre, un po' dappertutto, si trova il brodo, comunissimi soprattutto al nord e al centro, i cappelletti in brodo.",
+    "file": "63_Inoltre, un po' dappertutto, si trova il brodo, co.mp3",
+    "start": 562.94,
+    "end": 572.9
+  },
+  {
+    "id": "64",
+    "text": "Al sud sono molto frequenti il brodo di cappone, gli spaghetti alle vongole, le friselle.",
+    "file": "64_Al sud sono molto frequenti il brodo di cappone, g.mp3",
+    "start": 573.66,
+    "end": 580.52
+  },
+  {
+    "id": "65",
+    "text": "Nonostante sia così variabile in base al luogo d'origine, tutta l'Italia è accomunata dal piacere di condividere cibo speciale con tutti i membri della famiglia.",
+    "file": "65_Nonostante sia così variabile in base al luogo d'o.mp3",
+    "start": 581.34,
+    "end": 594.04
+  },
+  {
+    "id": "66",
+    "text": "La redazione di EasyItalianNews.com fa una piccola pausa.",
+    "file": "66_La redazione di EasyItalianNews.com fa una piccola.mp3",
+    "start": 595.08,
+    "end": 600.4
+  },
+  {
+    "id": "67",
+    "text": "Il prossimo bollettino sarà martedì 29 dicembre.",
+    "file": "67_Il prossimo bollettino sarà martedì 29 dicembre.mp3",
+    "start": 600.82,
+    "end": 604.88
+  },
+  {
+    "id": "68",
+    "text": "Buone feste da tutti noi!",
+    "file": "68_Buone feste da tutti noi!.mp3",
+    "start": 604.88,
+    "end": 607.14
   }
 ]

@@ -1,0 +1,1 @@
+pays	land; region; home ground; homeland; home country; country; nation; country	noun	m	pays			59_Sheikh Hassina a été condamnée à mort par son pays.mp3	Sheikh Hassina a été condamnée à mort par son pays pour le rôle qu'elle aurait joué dans des manifestations étudiantes où il y a eu de nombreux morts.	2026::12::25	pays
