@@ -6,7 +6,7 @@ import shutil
 import pandas as pd
 from tqdm import tqdm
 
-os.environ["OMP_NUM_THREADS"] = "1"
+os.environ["OMP_NUM_THREADS"] = "2"
 os.environ["MKL_NUM_THREADS"] = "1"
 os.environ["NUMBA_NUM_THREADS"] = "1"
 os.environ["PATH"] += os.pathsep + "/opt/homebrew/bin"
@@ -33,7 +33,7 @@ model = WhisperModel(
 def transcribe_ep(ep_fn, language_fn):
     segment_generator, info_fn = model.transcribe(
         str(ep_fn),
-        beam_size=5,
+        beam_size=1,
         language=language_fn,
         vad_filter=True,
     )
