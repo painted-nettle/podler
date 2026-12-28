@@ -21,6 +21,11 @@
                 "https://www.rfi.fr/fr/podcasts/journal-français-facile/podcast",
                 "facile",
                 "pods/fr/facile"
+            ],
+            "Inner French": [
+            		"https://podcast.innerfrench.com/feed.xml",
+                "inner",
+                "pods/fr/inner"
             ]
         }
     },
