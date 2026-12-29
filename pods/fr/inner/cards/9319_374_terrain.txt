@@ -1,0 +1,1 @@
+terrain	ground, landscape; field (as in soccer field); lot, plot, parcel	noun	m	terrains			374_Ouais, d'être sur le terrain.mp3	Ouais, d'être sur le terrain.	2026::09::14	terrain

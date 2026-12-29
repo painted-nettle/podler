@@ -1,0 +1,1 @@
+phrase	sentence	noun	f	phrases			264_Et je me disais, mais ce n'est pas possible, pourq.mp3	Et je me disais, mais ce n'est pas possible, pourquoi tu n'as pas fini ta phrase ?	2026::09::14	phrase

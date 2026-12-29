@@ -1,0 +1,1 @@
+phrase	sentence	noun	f	phrases			275_Normalement, quand on termine une phrase, on la te.mp3	Normalement, quand on termine une phrase, on la termine comme ça.	2026::09::14	phrase
