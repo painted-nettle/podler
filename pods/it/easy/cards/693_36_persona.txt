@@ -1,0 +1,1 @@
+persona	person, pl people, persons	noun	f	personas			36_Meta, con la decisione del Tribunale distrittuale .mp3	Meta, con la decisione del Tribunale distrittuale di Amsterdam, non potrà più elaborare le registrazioni di persone residenti nei Paesi Bassi, oppure utilizzarle per addestrare modelli di intelligenza artificiale.	2026::12::29	persone

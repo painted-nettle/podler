@@ -1,1 +1,0 @@
-temps	time (in general); weather; tense	noun	m	temps			15_Oui, l'opération s'est déroulée à 3h du matin, heu.mp3	Oui, l'opération s'est déroulée à 3h du matin, heure locale, 6h en temps universel.	2026::12::28	temps

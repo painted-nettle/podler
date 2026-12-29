@@ -1,1 +1,0 @@
-pays	land; region; home ground; homeland; home country; country; nation; country	noun	m	pays			62_Le chef de l'ONU, Antonio Guterres, réclame l'arrê.mp3	Le chef de l'ONU, Antonio Guterres, réclame l'arrêt des attaques à la frontière entre le pays et l'Ethiopie.	2026::12::28	pays

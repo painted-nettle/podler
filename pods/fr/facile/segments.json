@@ -1,639 +1,702 @@
 [
   {
     "id": "1",
-    "text": "Bonjour à toutes et à tous, nous sommes le lundi 28 décembre, il est 17h ici à Paris, une heure de moins en temps universel.",
-    "file": "1_Bonjour à toutes et à tous, nous sommes le lundi 2.mp3",
-    "start": 9.52,
-    "end": 17.8
+    "text": "Nous sommes le mardi 29 décembre. Il est 17h à Paris, midi à la Havane.",
+    "file": "1_Nous sommes le mardi 29 décembre. Il est 17h à Par.mp3",
+    "start": 8.3,
+    "end": 15.34
   },
   {
     "id": "2",
-    "text": "À la une, le bombardement américain à Cuba.",
-    "file": "2_À la une, le bombardement américain à Cuba.mp3",
-    "start": 24.57,
-    "end": 29.65
+    "text": "Le Conseil de sécurité des Nations Unies se réunit en urgence après les frappes américaines sur Cuba.",
+    "file": "2_Le Conseil de sécurité des Nations Unies se réunit.mp3",
+    "start": 19.52,
+    "end": 29.1
   },
   {
     "id": "3",
-    "text": "Donald Trump se félicite malgré les critiques nombreuses partout sur la planète.",
-    "file": "3_Donald Trump se félicite malgré les critiques nomb.mp3",
-    "start": 29.97,
-    "end": 35.19
+    "text": "Sur place, la répression politique devient plus forte.",
+    "file": "3_Sur place, la répression politique devient plus fo.mp3",
+    "start": 29.84,
+    "end": 32.84
   },
   {
     "id": "4",
-    "text": "D'après le président des Etats-Unis, Cuba développait des armes sophistiquées et l'île servait de base pour des puissances étrangères menaçantes.",
-    "file": "4_D'après le président des Etats-Unis, Cuba développ.mp3",
-    "start": 35.19,
-    "end": 45.13
+    "text": "Des opposants au régime communiste ont été arrêtés.",
+    "file": "4_Des opposants au régime communiste ont été arrêtés.mp3",
+    "start": 33.26,
+    "end": 36.38
   },
   {
     "id": "5",
-    "text": "Un faux prétexte, répond le gouvernement cubain.",
-    "file": "5_Un faux prétexte, répond le gouvernement cubain.mp3",
-    "start": 45.59,
-    "end": 48.45
+    "text": "On écoutera le témoignage d'un cubain soulagé de voir les Etats-Unis intervenir.",
+    "file": "5_On écoutera le témoignage d'un cubain soulagé de v.mp3",
+    "start": 36.38,
+    "end": 42.52
   },
   {
     "id": "6",
-    "text": "Les enquêteurs essayent de comprendre ce qui a mené au drame samedi dernier au concert du rappeur Tiacola à Yaoundé, quand une bousculade a fait 21 morts parmi les fans de l'artiste.",
-    "file": "6_Les enquêteurs essayent de comprendre ce qui a men.mp3",
-    "start": 49.19,
-    "end": 61.15
+    "text": "Mais il a peur pour la suite.",
+    "file": "6_Mais il a peur pour la suite.mp3",
+    "start": 42.74,
+    "end": 44.56
   },
   {
     "id": "7",
-    "text": "Et puis, comment montrer sur une carte météo qu'il fait par exemple 45 degrés, quand le rouge foncé sert déjà pour les 40 degrés ?",
-    "file": "7_Et puis, comment montrer sur une carte météo qu'il.mp3",
-    "start": 61.15,
-    "end": 71.37
+    "text": "Quand l'intelligence artificielle remplit les poches de la Corée du Nord, les pirates nord-coréens utilisent en effet ces nouveaux logiciels pour améliorer leur vol de crypto-monnaies.",
+    "file": "7_Quand l'intelligence artificielle remplit les poch.mp3",
+    "start": 45.42,
+    "end": 56.24
   },
   {
     "id": "8",
-    "text": "Avec le réchauffement climatique, les spécialistes ont dû revoir leur nuancée, la palette des couleurs qu'ils utilisent.",
-    "file": "8_Avec le réchauffement climatique, les spécialistes.mp3",
-    "start": 71.37,
-    "end": 78.23
+    "text": "Cette année, ils ont dérobé l'équivalent de 7 milliards de dollars.",
+    "file": "8_Cette année, ils ont dérobé l'équivalent de 7 mill.mp3",
+    "start": 56.92,
+    "end": 61.26
   },
   {
     "id": "9",
-    "text": "Jusqu'où iront les Etats-Unis à Cuba ?",
-    "file": "9_Jusqu'où iront les Etats-Unis à Cuba.mp3",
-    "start": 80.96,
-    "end": 84.14
+    "text": "Et puis au Kenya, un artiste a réalisé une performance hors du commun.",
+    "file": "9_Et puis au Kenya, un artiste a réalisé une perform.mp3",
+    "start": 61.26,
+    "end": 67.38
   },
   {
     "id": "10",
-    "text": "Quelques heures après une première attaque contre le port de la Havane, Donald Trump vient d'annoncer en conférence de presse qu'il n'exclut pas d'aller jusqu'au bout, je cite, avec le régime communiste.",
-    "file": "10_Quelques heures après une première attaque contre .mp3",
-    "start": 84.14,
-    "end": 97.08
+    "text": "Il a peint des toiles pendant plus de 250 heures consécutives, avec juste de très courtes pauses pour souffler.",
+    "file": "10_Il a peint des toiles pendant plus de 250 heures c.mp3",
+    "start": 67.96,
+    "end": 76.22
   },
   {
     "id": "11",
-    "text": "Bonjour Daniel Vallaud.",
-    "file": "11_Bonjour Daniel Vallaud.mp3",
-    "start": 97.56,
-    "end": 98.2
+    "text": "La réunion a été organisée en urgence.",
+    "file": "11_La réunion a été organisée en urgence.mp3",
+    "start": 79.32,
+    "end": 81.86
   },
   {
     "id": "12",
-    "text": "Bonjour.",
-    "file": "12_Bonjour.mp3",
-    "start": 98.2,
-    "end": 98.5
+    "text": "Le Conseil de sécurité des Nations Unies est réuni en ce moment après le bombardement américain contre le port de la Havana à Cuba dans la nuit de dimanche à lundi.",
+    "file": "12_Le Conseil de sécurité des Nations Unies est réuni.mp3",
+    "start": 81.86,
+    "end": 94.12
   },
   {
     "id": "13",
-    "text": "Commençons par les faits, par le déroulé de l'attaque des F-35.",
-    "file": "13_Commençons par les faits, par le déroulé de l'atta.mp3",
-    "start": 98.96,
-    "end": 103.2
+    "text": "À cette réunion, la Chine appelle les Etats-Unis à cesser immédiatement les opérations militaires contre Cuba.",
+    "file": "13_À cette réunion, la Chine appelle les Etats-Unis à.mp3",
+    "start": 94.78,
+    "end": 103.28
   },
   {
     "id": "14",
-    "text": "Des avions de combat furtifs, discrets, ont frappé le port de la Havane dans la nuit.",
-    "file": "14_Des avions de combat furtifs, discrets, ont frappé.mp3",
-    "start": 103.44,
-    "end": 108.16
+    "text": "Et sur l'île, la situation se tend.",
+    "file": "14_Et sur l'île, la situation se tend.mp3",
+    "start": 103.28,
+    "end": 106.58
   },
   {
     "id": "15",
-    "text": "Oui, l'opération s'est déroulée à 3h du matin, heure locale, 6h en temps universel.",
-    "file": "15_Oui, l'opération s'est déroulée à 3h du matin, heu.mp3",
-    "start": 108.36,
-    "end": 114.48
+    "text": "Plusieurs voix critiques du pouvoir cubain ont été arrêtés depuis hier matin, dont une figure de l'opposition, Manuel Cuesta.",
+    "file": "15_Plusieurs voix critiques du pouvoir cubain ont été.mp3",
+    "start": 107.06,
+    "end": 116.04
   },
   {
     "id": "16",
-    "text": "Et selon le président américain Donald Trump, ce sont 32 bombes guidées qui ont été utilisées par les avions américains.",
-    "file": "16_Et selon le président américain Donald Trump, ce s.mp3",
-    "start": 114.48,
-    "end": 122.86
+    "text": "Ses opposants, ils étaient déjà en difficulté avant l'attaque, car à Cuba, il n'y a qu'un seul parti autorisé, le parti communiste cubain.",
+    "file": "16_Ses opposants, ils étaient déjà en difficulté avan.mp3",
+    "start": 116.68,
+    "end": 125.4
   },
   {
     "id": "17",
-    "text": "Les frappes ont ciblé des installations militaires et le chantier naval du port de la Havane, où Cuba construisait et testait des drones d'attaque, selon Donald Trump.",
-    "file": "17_Les frappes ont ciblé des installations militaires.mp3",
-    "start": 123.22,
-    "end": 134.4
+    "text": "Une partie de la population soutient le pouvoir en particulier en ce moment.",
+    "file": "17_Une partie de la population soutient le pouvoir en.mp3",
+    "start": 126.08,
+    "end": 130.14
   },
   {
     "id": "18",
-    "text": "Dans une conférence de presse donnée depuis sa résidence de Mar-a-Lago en Floride, le président américain a également accusé Cuba de servir, je cite, « de base pour l'espionnage et d'autres activités menaçantes de puissances étrangères contre les Etats-Unis ».",
-    "file": "18_Dans une conférence de presse donnée depuis sa rés.mp3",
-    "start": 134.96,
-    "end": 153.5
+    "text": "Mais que pensent de la situation ceux qui sont contre le régime ?",
+    "file": "18_Mais que pensent de la situation ceux qui sont con.mp3",
+    "start": 130.14,
+    "end": 135.32
   },
   {
     "id": "19",
-    "text": "De son côté, Cuba a dénoncé une attaque illégale et totalement injustifiée.",
-    "file": "19_De son côté, Cuba a dénoncé une attaque illégale e.mp3",
-    "start": 153.5,
-    "end": 158.34
+    "text": "Justine Fontaine a pu téléphoner à l'un d'entre eux dans la capitale cubaine.",
+    "file": "19_Justine Fontaine a pu téléphoner à l'un d'entre eu.mp3",
+    "start": 135.32,
+    "end": 139.62
   },
   {
     "id": "20",
-    "text": "Oui, Cuba n'a jamais cherché à se doter d'armes offensives, menaçant les Etats-Unis, a déclaré le président cubain Miguel Diaz-Canel, le dirigeant cubain qui dénonce un faux prétexte pour attaquer son pays et qui demande une réunion d'urgence de l'Assemblée Générale et du Conseil de Sécurité de l'ONU.",
-    "file": "20_Oui, Cuba n'a jamais cherché à se doter d'armes of.mp3",
-    "start": 158.54,
-    "end": 180.72
+    "text": "Au bout du fil, ce cubain tient d'abord à préciser qu'en principe, il est contre l'idée d'une intervention militaire étrangère.",
+    "file": "20_Au bout du fil, ce cubain tient d'abord à préciser.mp3",
+    "start": 139.94,
+    "end": 145.5
   },
   {
     "id": "21",
-    "text": "Pour leur part, les Etats-Unis n'ont pas l'intention de lancer de nouvelles frappes, c'est du moins ce qu'a déclaré Donald Trump qui souhaite l'ouverture de négociations, mais sous un délai court.",
-    "file": "21_Pour leur part, les Etats-Unis n'ont pas l'intenti.mp3",
-    "start": 181.4,
-    "end": 192.36
+    "text": "Aucun Etat ne devrait s'ingérer dans les affaires d'autres pays.",
+    "file": "21_Aucun Etat ne devrait s'ingérer dans les affaires .mp3",
+    "start": 146.3,
+    "end": 149.24
   },
   {
     "id": "22",
-    "text": "Selon le président américain, des discussions vont avoir lieu dès aujourd'hui et demain.",
-    "file": "22_Selon le président américain, des discussions vont.mp3",
-    "start": 192.8,
-    "end": 198.0
+    "text": "Mais tout de suite après, il compare le peuple cubain à une personne retenue par un ravisseur armé, autrement dit par le régime communiste au pouvoir sur l'île depuis la révolution de 1959.",
+    "file": "22_Mais tout de suite après, il compare le peuple cub.mp3",
+    "start": 150.06,
+    "end": 160.36
   },
   {
     "id": "23",
-    "text": "C'est le chef de la diplomatie américaine, Marco Rubio, qui sera chargé de ces discussions.",
-    "file": "23_C'est le chef de la diplomatie américaine, Marco R.mp3",
-    "start": 198.54,
-    "end": 204.44
+    "text": "Si quelqu'un a été séquestré, pourquoi les autres devraient attendre qu'il se libère seul ?",
+    "file": "23_Si quelqu'un a été séquestré, pourquoi les autres .mp3",
+    "start": 160.36,
+    "end": 166.88
   },
   {
     "id": "24",
-    "text": "Si les dirigeants cubains n'apportent pas les bonnes réponses, nous n'en resterons pas là, a menacé Donald Trump qui s'est dit prêt à aller jusqu'au bout.",
-    "file": "24_Si les dirigeants cubains n'apportent pas les bonn.mp3",
-    "start": 205.0,
-    "end": 213.9
+    "text": "Une manière de justifier l'intervention militaire.",
+    "file": "24_Une manière de justifier l'intervention militaire.mp3",
+    "start": 166.88,
+    "end": 169.14
   },
   {
     "id": "25",
-    "text": "Daniel Vallaud du service international.",
-    "file": "25_Daniel Vallaud du service international.mp3",
-    "start": 213.9,
-    "end": 216.62
+    "text": "Cet habitant souhaite donc impérativement rester anonyme.",
+    "file": "25_Cet habitant souhaite donc impérativement rester a.mp3",
+    "start": 169.7,
+    "end": 173.14
   },
   {
     "id": "26",
-    "text": "Les frappes américaines sont très critiquées et pas juste à Cuba.",
-    "file": "26_Les frappes américaines sont très critiquées et pa.mp3",
-    "start": 217.02,
-    "end": 221.22
+    "text": "Et il poursuit.",
+    "file": "26_Et il poursuit.mp3",
+    "start": 173.66,
+    "end": 174.32
   },
   {
     "id": "27",
-    "text": "Les voisins des Etats-Unis pour commencer.",
-    "file": "27_Les voisins des Etats-Unis pour commencer.mp3",
-    "start": 221.9,
-    "end": 223.82
+    "text": "Pour beaucoup de gens, voir que le bourreau a été frappé, c'est un soulagement.",
+    "file": "27_Pour beaucoup de gens, voir que le bourreau a été .mp3",
+    "start": 174.32,
+    "end": 178.74
   },
   {
     "id": "28",
-    "text": "Le Canada se dit fortement préoccupé, inquiet.",
-    "file": "28_Le Canada se dit fortement préoccupé, inquiet.mp3",
-    "start": 224.06,
-    "end": 227.46
+    "text": "Puis d'un coup, il baisse la voix.",
+    "file": "28_Puis d'un coup, il baisse la voix.mp3",
+    "start": 179.36,
+    "end": 180.66
   },
   {
     "id": "29",
-    "text": "La présidente du Mexique, Claudia Schenbaum, demande quant à elle le respect sans condition de la souveraineté de l'île.",
-    "file": "29_La présidente du Mexique, Claudia Schenbaum, deman.mp3",
-    "start": 227.94,
-    "end": 235.16
+    "text": "Il a la fenêtre ouverte, alors il s'inquiète qu'on puisse l'entendre depuis l'extérieur.",
+    "file": "29_Il a la fenêtre ouverte, alors il s'inquiète qu'on.mp3",
+    "start": 182.98,
+    "end": 186.52
   },
   {
     "id": "30",
-    "text": "Plus loin, le Kremlin condamne une agression flagrante, évidente des Etats-Unis.",
-    "file": "30_Plus loin, le Kremlin condamne une agression flagr.mp3",
-    "start": 235.8,
-    "end": 240.76
+    "text": "Si vous publiez ça avec mon nom, je risque la prison.",
+    "file": "30_Si vous publiez ça avec mon nom, je risque la pris.mp3",
+    "start": 187.42,
+    "end": 190.28
   },
   {
     "id": "31",
-    "text": "L'Union européenne appelle à la retenue.",
-    "file": "31_L'Union européenne appelle à la retenue.mp3",
-    "start": 240.76,
-    "end": 244.24
+    "text": "Il s'attend à une plus forte répression politique dans les prochains jours.",
+    "file": "31_Il s'attend à une plus forte répression politique .mp3",
+    "start": 191.34,
+    "end": 194.44
   },
   {
     "id": "32",
-    "text": "Emmanuel Macron, le président français, souligne que l'attaque a été menée en violation, contrairement aux droits internationaux.",
-    "file": "32_Emmanuel Macron, le président français, souligne q.mp3",
-    "start": 244.44,
-    "end": 252.0
+    "text": "D'après des organisations cubaines de défense des droits humains, plusieurs voix critiques du régime ont été arrêtées.",
+    "file": "32_D'après des organisations cubaines de défense des .mp3",
+    "start": 195.0,
+    "end": 200.46
   },
   {
     "id": "33",
-    "text": "Nous n'avons pas besoin d'une nouvelle guerre, ajoute de son côté le ministre italien des Affaires étrangères.",
-    "file": "33_Nous n'avons pas besoin d'une nouvelle guerre, ajo.mp3",
-    "start": 252.66,
-    "end": 258.74
+    "text": "L'opposition est donc étouffée et beaucoup de questions n'ont pas encore de réponses à Cuba.",
+    "file": "33_L'opposition est donc étouffée et beaucoup de ques.mp3",
+    "start": 200.46,
+    "end": 206.64
   },
   {
     "id": "34",
-    "text": "Parmi les quelques pays qui prennent la défense de Washington, la Colombie pour Abelardo de la Espriella, le président très à droite du pays.",
-    "file": "34_Parmi les quelques pays qui prennent la défense de.mp3",
-    "start": 259.34,
-    "end": 268.66
+    "text": "Notamment concernant le bilan humain, le nombre de victimes tuées ou blessées.",
+    "file": "34_Notamment concernant le bilan humain, le nombre de.mp3",
+    "start": 207.26,
+    "end": 212.04
   },
   {
     "id": "35",
-    "text": "Le monde libre, je cite, ne peut continuer à tolérer cette dictature communiste et meurtrière.",
-    "file": "35_Le monde libre, je cite, ne peut continuer à tolér.mp3",
-    "start": 269.22,
-    "end": 275.24
+    "text": "Dans ce brouillard de guerre, de nombreuses images mensongères sont devenues virales sur les réseaux sociaux.",
+    "file": "35_Dans ce brouillard de guerre, de nombreuses images.mp3",
+    "start": 212.84,
+    "end": 219.6
   },
   {
     "id": "36",
-    "text": "L'évolution de la situation à Cuba, c'est aussi à suivre sur notre site internet.",
-    "file": "36_L'évolution de la situation à Cuba, c'est aussi à .mp3",
-    "start": 275.96,
-    "end": 280.92
+    "text": "Grégory Genévrier.",
+    "file": "36_Grégory Genévrier.mp3",
+    "start": 219.7,
+    "end": 220.58
   },
   {
     "id": "37",
-    "text": "Avec un fil d'actualité en direct, rendez-vous sur www.rfi.fr.",
-    "file": "37_Avec un fil d'actualité en direct, rendez-vous sur.mp3",
-    "start": 281.4,
-    "end": 287.12
+    "text": "Oui, c'est le cas de ce clip assez impressionnant.",
+    "file": "37_Oui, c'est le cas de ce clip assez impressionnant.mp3",
+    "start": 221.02,
+    "end": 223.36
   },
   {
     "id": "38",
-    "text": "RFI, il est maintenant quasiment 17h05 à Yaoundé, au Cameroun.",
-    "file": "38_RFI, il est maintenant quasiment 17h05 à Yaoundé, .mp3",
-    "start": 287.12,
-    "end": 296.36
+    "text": "Vu plus de 5 millions de fois, on y voit des missiles balistiques frapper plusieurs cibles au sol en pleine nuit.",
+    "file": "38_Vu plus de 5 millions de fois, on y voit des missi.mp3",
+    "start": 223.54,
+    "end": 229.98
   },
   {
     "id": "39",
-    "text": "Tiakola annonce l'annulation du reste de sa tournée africaine après le drame de samedi dernier.",
-    "file": "39_Tiakola annonce l'annulation du reste de sa tourné.mp3",
-    "start": 296.52,
-    "end": 303.32
+    "text": "La légende parle d'explosions survenues ces dernières heures à Cuba.",
+    "file": "39_La légende parle d'explosions survenues ces derniè.mp3",
+    "start": 230.5,
+    "end": 236.95
   },
   {
     "id": "40",
-    "text": "Une bousculade, un mouvement de foule a fait 21 morts et 31 blessés juste avant son concert.",
-    "file": "40_Une bousculade, un mouvement de foule a fait 21 mo.mp3",
-    "start": 303.92,
-    "end": 310.96
+    "text": "Sauf qu'en réalité, cette vidéo n'a rien à voir avec la situation sur l'île des Caraïbes.",
+    "file": "40_Sauf qu'en réalité, cette vidéo n'a rien à voir av.mp3",
+    "start": 237.51,
+    "end": 242.29
   },
   {
     "id": "41",
-    "text": "Le gouvernement camerounais annonce l'arrestation des organisateurs de l'événement.",
-    "file": "41_Le gouvernement camerounais annonce l'arrestation .mp3",
-    "start": 311.54,
-    "end": 315.44
+    "text": "Ces images, nous les avons retrouvées en ligne dès le mois d'octobre 2024.",
+    "file": "41_Ces images, nous les avons retrouvées en ligne dès.mp3",
+    "start": 242.81,
+    "end": 246.47
   },
   {
     "id": "42",
-    "text": "Une enquête est ouverte pour comprendre ce qui s'est passé.",
-    "file": "42_Une enquête est ouverte pour comprendre ce qui s'e.mp3",
-    "start": 315.44,
-    "end": 319.14
+    "text": "Elles documentent les frappes iraniennes qui avaient ciblé Israël et sa base aérienne de Nevatim.",
+    "file": "42_Elles documentent les frappes iraniennes qui avaie.mp3",
+    "start": 246.97,
+    "end": 251.91
   },
   {
     "id": "43",
-    "text": "Et sur internet, Richard Onanena, beaucoup racontent une situation chaotique.",
-    "file": "43_Et sur internet, Richard Onanena, beaucoup raconte.mp3",
-    "start": 319.84,
-    "end": 324.98
+    "text": "Aux vidéos détournées s'ajoutent aussi les contenus générés par intelligence artificielle.",
+    "file": "43_Aux vidéos détournées s'ajoutent aussi les contenu.mp3",
+    "start": 252.53,
+    "end": 256.95
   },
   {
     "id": "44",
-    "text": "Deux jours après le drame, les internautes ne décollèrent pas.",
-    "file": "44_Deux jours après le drame, les internautes ne déco.mp3",
-    "start": 325.52,
-    "end": 327.78
+    "text": "Exemple avec ce clip de 10 secondes censé montrer des milliers de Cubains dans les rues célébrant l'opération américaine.",
+    "file": "44_Exemple avec ce clip de 10 secondes censé montrer .mp3",
+    "start": 256.95,
+    "end": 263.87
   },
   {
     "id": "45",
-    "text": "Ils grignent un chapelet de mise en cause.",
-    "file": "45_Ils grignent un chapelet de mise en cause.mp3",
-    "start": 327.92,
-    "end": 329.98
+    "text": "En y regardant de plus près, on note rapidement plusieurs incohérences comme un slogan sur une pancarte qui change comme par magie.",
+    "file": "45_En y regardant de plus près, on note rapidement pl.mp3",
+    "start": 267.17,
+    "end": 273.61
   },
   {
     "id": "46",
-    "text": "D'abord l'ouverture tardive des portes autour de 17h alors que la foule s'impatientait depuis plus de deux heures.",
-    "file": "46_D'abord l'ouverture tardive des portes autour de 1.mp3",
-    "start": 330.08,
-    "end": 335.8
+    "text": "Vu des millions de fois, ces infos se saturent les réseaux sociaux et compliquent le suivi de la situation sur place.",
+    "file": "46_Vu des millions de fois, ces infos se saturent les.mp3",
+    "start": 274.29,
+    "end": 280.65
   },
   {
     "id": "47",
-    "text": "Les réseaux sociaux questionnent notamment le comportement des militaires chargés de la sécurité.",
-    "file": "47_Les réseaux sociaux questionnent notamment le comp.mp3",
-    "start": 336.22,
-    "end": 340.7
+    "text": "Difficile donc de connaître avec précision la situation sur place.",
+    "file": "47_Difficile donc de connaître avec précision la situ.mp3",
+    "start": 280.65,
+    "end": 285.83
   },
   {
     "id": "48",
-    "text": "Ils sont accusés d'avoir acquetté des spectateurs détenteurs de billets pour les laisser entrer alors même qu'ils laissaient passer d'autres personnes non détentrices de billets contre un peu d'argent.",
-    "file": "48_Ils sont accusés d'avoir acquetté des spectateurs .mp3",
-    "start": 340.7,
-    "end": 350.66
+    "text": "Le chef du gouvernement britannique, Andy Burnham, estime ne pas avoir suffisamment d'éléments justifiant ces frappes américaines à Cuba.",
+    "file": "48_Le chef du gouvernement britannique, Andy Burnham,.mp3",
+    "start": 286.43,
+    "end": 296.39
   },
   {
     "id": "49",
-    "text": "Des internautes parlent aussi d'un problème de gestion de la foule à l'entrée du portail principal.",
-    "file": "49_Des internautes parlent aussi d'un problème de ges.mp3",
-    "start": 350.92,
-    "end": 355.7
+    "text": "Et dans ce cas, son pays allié traditionnel de Washington ne peut pas soutenir, je cite, cette attaque.",
+    "file": "49_Et dans ce cas, son pays allié traditionnel de Was.mp3",
+    "start": 297.13,
+    "end": 304.07
   },
   {
     "id": "50",
-    "text": "Où a eu lieu le drame ?",
-    "file": "50_Où a eu lieu le drame.mp3",
-    "start": 356.34,
-    "end": 357.6
+    "text": "Autre réaction aujourd'hui, celle de Vladimir Poutine.",
+    "file": "50_Autre réaction aujourd'hui, celle de Vladimir Pout.mp3",
+    "start": 304.07,
+    "end": 308.25
   },
   {
     "id": "51",
-    "text": "Ils décrivent des portails fermés puis ouverts dans le chaos.",
-    "file": "51_Ils décrivent des portails fermés puis ouverts dan.mp3",
-    "start": 357.6,
-    "end": 360.16
+    "text": "Le président russe a téléphoné au président cubain pour lui dire sa ferme solidarité.",
+    "file": "51_Le président russe a téléphoné au président cubain.mp3",
+    "start": 308.45,
+    "end": 315.03
   },
   {
     "id": "52",
-    "text": "Ce qui aurait engendré des poussées vers l'intérieur et la violente bousculade qui a coûté la vie à 21 personnes.",
-    "file": "52_Ce qui aurait engendré des poussées vers l'intérie.mp3",
-    "start": 360.66,
-    "end": 365.58
+    "text": "Vladimir Poutine, dont le pays, est toujours en guerre contre l'Ukraine.",
+    "file": "52_Vladimir Poutine, dont le pays, est toujours en gu.mp3",
+    "start": 315.79,
+    "end": 319.79
   },
   {
     "id": "53",
-    "text": "Le choix du stade militaire est par ailleurs critiqué avant l'événement déjà.",
-    "file": "53_Le choix du stade militaire est par ailleurs criti.mp3",
-    "start": 365.58,
-    "end": 369.86
+    "text": "Une nouvelle trêve.",
+    "file": "53_Une nouvelle trêve.mp3",
+    "start": 319.93,
+    "end": 321.03
   },
   {
     "id": "54",
-    "text": "Plusieurs internautes attiraient l'attention sur la capacité limitée de ce stade pour un artiste du niveau de Tiakola.",
-    "file": "54_Plusieurs internautes attiraient l'attention sur l.mp3",
-    "start": 370.28,
-    "end": 376.16
+    "text": "Un arrêt des combats de 48 heures doit commencer bientôt pour le nouvel an.",
+    "file": "54_Un arrêt des combats de 48 heures doit commencer b.mp3",
+    "start": 321.23,
+    "end": 325.93
   },
   {
     "id": "55",
-    "text": "Le stade militaire a une capacité de 5000 places selon le gouvernement alors que les organisateurs attendaient 15000 spectateurs.",
-    "file": "55_Le stade militaire a une capacité de 5000 places s.mp3",
-    "start": 376.54,
-    "end": 382.68
+    "text": "Mais d'ici là, les bombardements sont toujours aussi intenses.",
+    "file": "55_Mais d'ici là, les bombardements sont toujours aus.mp3",
+    "start": 326.49,
+    "end": 330.31
   },
   {
     "id": "56",
-    "text": "Le ministre de la Communication a annoncé hier que les organisateurs avaient été appréhendés et que des enquêtes ont été ouvertes.",
-    "file": "56_Le ministre de la Communication a annoncé hier que.mp3",
-    "start": 383.1,
-    "end": 388.82
+    "text": "Les autorités ukrainiennes ont compté 4 morts et 9 blessés ce mardi après des frappes russes contre la ville de Zaporizhia.",
+    "file": "56_Les autorités ukrainiennes ont compté 4 morts et 9.mp3",
+    "start": 330.31,
+    "end": 338.47
   },
   {
     "id": "57",
-    "text": "Des internautes comme le rappeur engagé Xafran craignent que la procédure ne conduise pas à sanctionner les responsables.",
-    "file": "57_Des internautes comme le rappeur engagé Xafran cra.mp3",
-    "start": 389.14,
-    "end": 394.8
+    "text": "Et Volodymyr Zelensky, le président ukrainien, alerte.",
+    "file": "57_Et Volodymyr Zelensky, le président ukrainien, ale.mp3",
+    "start": 339.17,
+    "end": 342.71
   },
   {
     "id": "58",
-    "text": "Le journaliste Bonifilippe lancé lui dans son émission des débats dominicales.",
-    "file": "58_Le journaliste Bonifilippe lancé lui dans son émis.mp3",
-    "start": 394.8,
-    "end": 398.86
+    "text": "Il s'attend à une attaque massive juste avant le début de la trêve.",
+    "file": "58_Il s'attend à une attaque massive juste avant le d.mp3",
+    "start": 343.01,
+    "end": 347.79
   },
   {
     "id": "59",
-    "text": "Il ne se passera rien.",
-    "file": "59_Il ne se passera rien.mp3",
-    "start": 398.86,
-    "end": 399.9
+    "text": "Ça avait été le cas juste avant la pause de Noël.",
+    "file": "59_Ça avait été le cas juste avant la pause de Noël.mp3",
+    "start": 348.33,
+    "end": 351.27
   },
   {
     "id": "60",
-    "text": "Richard Onanena, Yaoundé, RFI.",
-    "file": "60_Richard Onanena, Yaoundé, RFI.mp3",
-    "start": 400.1,
-    "end": 401.98
+    "text": "Vous écoutez toujours Radio France Internationale.",
+    "file": "60_Vous écoutez toujours Radio France Internationale.mp3",
+    "start": 354.0,
+    "end": 357.62
   },
   {
     "id": "61",
-    "text": "On reste sur le continent africain avec l'inquiétude de l'ONU concernant la situation au Soudan.",
-    "file": "61_On reste sur le continent africain avec l'inquiétu.mp3",
-    "start": 402.34,
-    "end": 408.34
+    "text": "Il est maintenant 16h06 en temps universel.",
+    "file": "61_Il est maintenant 16h06 en temps universel.mp3",
+    "start": 357.66,
+    "end": 360.92
   },
   {
     "id": "62",
-    "text": "Le chef de l'ONU, Antonio Guterres, réclame l'arrêt des attaques à la frontière entre le pays et l'Ethiopie.",
-    "file": "62_Le chef de l'ONU, Antonio Guterres, réclame l'arrê.mp3",
-    "start": 408.8,
-    "end": 414.96
+    "text": "7 milliards de dollars.",
+    "file": "62_7 milliards de dollars.mp3",
+    "start": 360.92,
+    "end": 363.44
   },
   {
     "id": "63",
-    "text": "Après notamment une attaque vendredi à la ville de Galabat, tout à l'est du Soudan.",
-    "file": "63_Après notamment une attaque vendredi à la ville de.mp3",
-    "start": 415.56,
-    "end": 420.58
+    "text": "C'est ce que des hackers nord-coréens ont réussi à voler en crypto-monnaie cette année, selon le rapport annuel des renseignements sud-coréens.",
+    "file": "63_C'est ce que des hackers nord-coréens ont réussi à.mp3",
+    "start": 363.64,
+    "end": 372.52
   },
   {
     "id": "64",
-    "text": "Le gouvernement soudanais accuse régulièrement l'Ethiopie d'abriter et de soutenir des troupes des FSR, les forces de soutien rapide, le groupe paramilitaire en guerre contre l'armée officielle.",
-    "file": "64_Le gouvernement soudanais accuse régulièrement l'E.mp3",
-    "start": 420.58,
-    "end": 432.52
+    "text": "Un chiffre qui monte chaque année.",
+    "file": "64_Un chiffre qui monte chaque année.mp3",
+    "start": 373.12,
+    "end": 375.32
   },
   {
     "id": "65",
-    "text": "Refoulée à la frontière, l'ancienne première ministre du Bangladesh, Sheikh Hassina, reste en Inde.",
-    "file": "65_Refoulée à la frontière, l'ancienne première minis.mp3",
-    "start": 433.5,
-    "end": 439.36
+    "text": "Nicolas Roca, cette année, la Corée du Nord a réussi le casse du siècle.",
+    "file": "65_Nicolas Roca, cette année, la Corée du Nord a réus.mp3",
+    "start": 375.8,
+    "end": 380.16
   },
   {
     "id": "66",
-    "text": "Elle n'a pas pu revenir dans son pays tout à l'heure.",
-    "file": "66_Elle n'a pas pu revenir dans son pays tout à l'heu.mp3",
-    "start": 439.5,
-    "end": 442.12
+    "text": "Des portefeuilles de crypto-monnaies vidées en une vingtaine de minutes.",
+    "file": "66_Des portefeuilles de crypto-monnaies vidées en une.mp3",
+    "start": 380.56,
+    "end": 384.44
   },
   {
     "id": "67",
-    "text": "D'après son récit, le portail est resté fermé au poste frontière.",
-    "file": "67_D'après son récit, le portail est resté fermé au p.mp3",
-    "start": 442.12,
-    "end": 446.24
+    "text": "En tout, la plateforme d'échange de devises numériques Binance a vu s'envoler l'équivalent de 6,3 milliards de dollars lors d'une attaque menée en octobre.",
+    "file": "67_En tout, la plateforme d'échange de devises numéri.mp3",
+    "start": 384.44,
+    "end": 394.44
   },
   {
     "id": "68",
-    "text": "Des camions et des conteneurs ont été installés pour l'empêcher de passer.",
-    "file": "68_Des camions et des conteneurs ont été installés po.mp3",
-    "start": 446.7,
-    "end": 450.64
+    "text": "Ce coup attribué par le FBI aux hackers du régime nord-coréen a remis sur le devant de la scène les capacités de piratage hors normes de Pyongyang.",
+    "file": "68_Ce coup attribué par le FBI aux hackers du régime .mp3",
+    "start": 395.12,
+    "end": 403.46
   },
   {
     "id": "69",
-    "text": "Une révolte étudiante l'avait chassé du pouvoir et du pays il y a deux ans et demi.",
-    "file": "69_Une révolte étudiante l'avait chassé du pouvoir et.mp3",
-    "start": 451.44,
-    "end": 455.88
+    "text": "Depuis 2007, différents groupes, souvent rassemblés sous le nom de Lazarus, opèrent pour la famille de Kim Jong-un.",
+    "file": "69_Depuis 2007, différents groupes, souvent rassemblé.mp3",
+    "start": 403.46,
+    "end": 410.08
   },
   {
     "id": "70",
-    "text": "Des manifestations violemment réprimées.",
-    "file": "70_Des manifestations violemment réprimées.mp3",
-    "start": 456.46,
-    "end": 458.7
+    "text": "La mission ? Ramener des devises dont manque cruellement un pays, dont l'économie est largement handicapée par les sanctions de l'ONU.",
+    "file": "70_La mission  Ramener des devises dont manque cruell.mp3",
+    "start": 410.48,
+    "end": 418.26
   },
   {
     "id": "71",
-    "text": "Il y avait eu au moins 1400 personnes tuées.",
-    "file": "71_Il y avait eu au moins 1400 personnes tuées.mp3",
-    "start": 458.8,
-    "end": 461.66
+    "text": "Et malgré l'isolement quasi total du pays, les méthodes des hackers ne cessent de s'améliorer, notamment grâce aux moyens de l'intelligence artificielle américaine.",
+    "file": "71_Et malgré l'isolement quasi total du pays, les mét.mp3",
+    "start": 418.26,
+    "end": 428.04
   },
   {
     "id": "72",
-    "text": "Et depuis, un tribunal spécial du Bangladesh a condamné à mort, Sheikh Hassina, par contumasse, c'est-à-dire à distance, sans qu'elle soit là.",
-    "file": "72_Et depuis, un tribunal spécial du Bangladesh a con.mp3",
-    "start": 462.22,
-    "end": 470.22
+    "text": "D'après une enquête du Wall Street Journal, les hackers utilisent ChatGPT, Gemini ou encore Anthropik pour générer de fausses images du visage d'une personne qui se trouve parmi la liste de contacts d'une cible, afin de puiser ensuite dans son ordinateur et de récupérer ses données comme son portefeuille virtuel.",
+    "file": "72_D'après une enquête du Wall Street Journal, les ha.mp3",
+    "start": 428.4,
+    "end": 448.4
   },
   {
     "id": "73",
-    "text": "Rouge vif, corail, tomate, bordeaux, vous l'avez sûrement constaté sur les cartes météo, il y a de plus en plus de rouges et des rouges différents.",
-    "file": "73_Rouge vif, corail, tomate, bordeaux, vous l'avez s.mp3",
-    "start": 470.22,
-    "end": 480.14
+    "text": "Nicolas Roca, c'est confirmé en Espagne. Le roi Felipe VI vient de charger le chef de la droite de former le prochain gouvernement.",
+    "file": "73_Nicolas Roca, c'est confirmé en Espagne. Le roi Fe.mp3",
+    "start": 448.76,
+    "end": 457.26
   },
   {
     "id": "74",
-    "text": "Les spécialistes essayent de s'adapter alors qu'on n'arrête pas d'enregistrer des records de chaleur partout sur la planète.",
-    "file": "74_Les spécialistes essayent de s'adapter alors qu'on.mp3",
-    "start": 480.4,
-    "end": 486.8
+    "text": "C'était attendu, un mois après la victoire aux législatives d'Alberto Nunez-Ferro et de son parti, le Parti Populaire.",
+    "file": "74_C'était attendu, un mois après la victoire aux lég.mp3",
+    "start": 458.0,
+    "end": 465.06
   },
   {
     "id": "75",
-    "text": "C'est le résultat du changement climatique auquel il faut ajouter cette année l'influence du phénomène météo El Niño.",
-    "file": "75_C'est le résultat du changement climatique auquel .mp3",
-    "start": 486.8,
-    "end": 494.54
+    "text": "Mais pour avoir une vraie majorité, il va devoir s'appuyer sur Vox, le parti espagnol d'extrême droite.",
+    "file": "75_Mais pour avoir une vraie majorité, il va devoir s.mp3",
+    "start": 465.06,
+    "end": 472.26
   },
   {
     "id": "76",
-    "text": "Sauf que les scientifiques ont un problème.",
-    "file": "76_Sauf que les scientifiques ont un problème.mp3",
-    "start": 495.22,
-    "end": 497.12
+    "text": "On termine ce journal en français facile avec un marathon bien surprenant.",
+    "file": "76_On termine ce journal en français facile avec un m.mp3",
+    "start": 472.8,
+    "end": 477.82
   },
   {
     "id": "77",
-    "text": "Jeanne Richard, les rouges ne vont bientôt plus suffire.",
-    "file": "77_Jeanne Richard, les rouges ne vont bientôt plus su.mp3",
-    "start": 497.12,
-    "end": 500.56
+    "text": "Ce n'est pas de la course à pied, mais de la peinture.",
+    "file": "77_Ce n'est pas de la course à pied, mais de la peint.mp3",
+    "start": 478.32,
+    "end": 480.98
   },
   {
     "id": "78",
-    "text": "Sur les cartes météo, quand on voit du rouge, on sait qu'il va faire chaud et plus ce rouge est foncé, plus les températures sont élevées.",
-    "file": "78_Sur les cartes météo, quand on voit du rouge, on s.mp3",
-    "start": 501.12,
-    "end": 507.72
+    "text": "Un artiste kenyan de 30 ans, Alfred Moitica, a peint pendant, accrochez-vous, plus de 250 heures d'affilée.",
+    "file": "78_Un artiste kenyan de 30 ans, Alfred Moitica, a pei.mp3",
+    "start": 481.06,
+    "end": 489.72
   },
   {
     "id": "79",
-    "text": "Problème, toute la palette des rouges est déjà déployée.",
-    "file": "79_Problème, toute la palette des rouges est déjà dép.mp3",
-    "start": 507.94,
-    "end": 510.56
+    "text": "C'est un record. Notre correspondante à Nairobi, Alban Tiroir, est allée à sa rencontre hier, quelques heures avant la fin de sa performance.",
+    "file": "79_C'est un record. Notre correspondante à Nairobi, A.mp3",
+    "start": 489.72,
+    "end": 497.36
   },
   {
     "id": "80",
-    "text": "Les douze dernières années ont en effet été les plus chaudes jamais enregistrées, selon l'Organisation mondiale de la météorologie.",
-    "file": "80_Les douze dernières années ont en effet été les pl.mp3",
-    "start": 511.06,
-    "end": 517.24
+    "text": "Dans la salle où il travaille, des proches sont venus encourager Alfred Moitica pour ses dernières heures de peinture, pour manger, se dégourdir, faire ses besoins.",
+    "file": "80_Dans la salle où il travaille, des proches sont ve.mp3",
+    "start": 497.92,
+    "end": 506.3
   },
   {
     "id": "81",
-    "text": "Et 2026 est en bonne position pour être dans le trio de tête après un été caniculaire dans l'hémisphère nord et des mois d'octobre et de novembre qui ont eux aussi battu des records.",
-    "file": "81_Et 2026 est en bonne position pour être dans le tr.mp3",
-    "start": 517.24,
-    "end": 527.36
+    "text": "Il gagne le droit à 5 minutes de pause par heure de travail, qu'il peut choisir d'accumuler pour des pauses plus longues de 25 minutes par exemple, qu'il utilise pour dormir de temps en temps, mais après plus de 10 jours à peindre, la fatigue se fait ressentir.",
+    "file": "81_Il gagne le droit à 5 minutes de pause par heure d.mp3",
+    "start": 506.72,
+    "end": 520.4
   },
   {
     "id": "82",
-    "text": "Nous sommes entrés dans une nouvelle ère d'extrême climatique, alerté récemment le secrétaire général de l'ONU, Antonio Guterres.",
-    "file": "82_Nous sommes entrés dans une nouvelle ère d'extrême.mp3",
-    "start": 527.88,
-    "end": 534.52
+    "text": "J'ai mal aux genoux, aux jambes, mes pieds sont gonflés.",
+    "file": "82_J'ai mal aux genoux, aux jambes, mes pieds sont go.mp3",
+    "start": 521.78,
+    "end": 524.54
   },
   {
     "id": "83",
-    "text": "Pour en témoigner, les scientifiques du programme Copernicus ont donc revu leur nuancier qu'ils ne jugeaient plus à la hauteur.",
-    "file": "83_Pour en témoigner, les scientifiques du programme .mp3",
-    "start": 534.52,
-    "end": 541.24
+    "text": "Mais c'est aussi très éprouvant mentalement, à cause du manque de sommeil.",
+    "file": "83_Mais c'est aussi très éprouvant mentalement, à cau.mp3",
+    "start": 525.06,
+    "end": 528.38
   },
   {
     "id": "84",
-    "text": "Désormais sur les cartes est apparu un mauve grisâtre qui tend vers le blanc à mesure que le mercure grimpe.",
-    "file": "84_Désormais sur les cartes est apparu un mauve grisâ.mp3",
-    "start": 541.76,
-    "end": 547.56
+    "text": "Je n'ai pas le temps de me poser et de me détendre.",
+    "file": "84_Je n'ai pas le temps de me poser et de me détendre.mp3",
+    "start": 528.9,
+    "end": 531.16
   },
   {
     "id": "85",
-    "text": "Un violet boueux selon le média américain spécialisé griste, un rouge lait pour l'agence de presse AP, qui recouvre déjà ces derniers mois de larges pans de l'hémisphère nord et de l'équateur.",
-    "file": "85_Un violet boueux selon le média américain spéciali.mp3",
-    "start": 548.08,
-    "end": 559.02
+    "text": "Ça a été très difficile mentalement.",
+    "file": "85_Ça a été très difficile mentalement.mp3",
+    "start": 531.76,
+    "end": 533.34
   },
   {
     "id": "86",
-    "text": "Pas très joli à voir en effet, à l'image des conséquences du réchauffement planétaire.",
-    "file": "86_Pas très joli à voir en effet, à l'image des consé.mp3",
-    "start": 559.48,
-    "end": 563.76
+    "text": "Mais en même temps, j'ai le sentiment que cette expérience m'a permis de repousser mes limites mentales et de renforcer ma résilience.",
+    "file": "86_Mais en même temps, j'ai le sentiment que cette ex.mp3",
+    "start": 533.96,
+    "end": 540.24
   },
   {
     "id": "87",
-    "text": "Jeanne Richard du service Environnement pour terminer ce journal en français facile.",
-    "file": "87_Jeanne Richard du service Environnement pour termi.mp3",
-    "start": 563.76,
-    "end": 569.6
+    "text": "Sa motivation pour ce défi fait rayonner le Kenya, dit-il.",
+    "file": "87_Sa motivation pour ce défi fait rayonner le Kenya,.mp3",
+    "start": 540.24,
+    "end": 545.64
   },
   {
     "id": "88",
-    "text": "J'en rappelle l'information principale, ces frappes américaines sur Cuba il y a quelques heures.",
-    "file": "88_J'en rappelle l'information principale, ces frappe.mp3",
-    "start": 570.28,
-    "end": 576.18
+    "text": "Autour de lui, les peintures s'accumulent, représentant aussi bien des animaux que des scènes de vie ou des portraits.",
+    "file": "88_Autour de lui, les peintures s'accumulent, représe.mp3",
+    "start": 545.8,
+    "end": 551.62
   },
   {
     "id": "89",
-    "text": "Donald Trump assure que l'île développait des armes dangereuses.",
-    "file": "89_Donald Trump assure que l'île développait des arme.mp3",
-    "start": 576.72,
-    "end": 579.98
+    "text": "Le thème de mes peintures est « Le Kenya à travers mes yeux ».",
+    "file": "89_Le thème de mes peintures est « Le Kenya à travers.mp3",
+    "start": 551.84,
+    "end": 556.3
   },
   {
     "id": "90",
-    "text": "Le gouvernement cubain dénonce de son côté une agression totalement injustifiée.",
-    "file": "90_Le gouvernement cubain dénonce de son côté une agr.mp3",
-    "start": 580.16,
-    "end": 585.1
+    "text": "J'ai peint tout ce qui est associé à la culture kenyane, la faune sauvage, la population, les différentes cultures et ethnies qui composent le pays.",
+    "file": "90_J'ai peint tout ce qui est associé à la culture ke.mp3",
+    "start": 556.3,
+    "end": 563.94
   },
   {
     "id": "91",
-    "text": "Si vous souhaitez encore travailler votre français, je vous renvoie vers notre site dédié françaisfacile.rfi.fr avec notamment le script du journal et des exercices pour vous entraîner.",
-    "file": "91_Si vous souhaitez encore travailler votre français.mp3",
-    "start": 585.22,
-    "end": 595.88
+    "text": "Au-delà de ce que les gens ont l'habitude de voir, à savoir les maçais et les animaux, je pense qu'il est temps pour nous, artistes, de proposer un autre récit qui dépasse ses représentations habituelles.",
+    "file": "91_Au-delà de ce que les gens ont l'habitude de voir,.mp3",
+    "start": 563.94,
+    "end": 574.82
+  },
+  {
+    "id": "92",
+    "text": "Alfred Mautica souhaite ensuite exposer ses peintures à travers le Kenya ou ailleurs.",
+    "file": "92_Alfred Mautica souhaite ensuite exposer ses peintu.mp3",
+    "start": 575.9,
+    "end": 580.32
+  },
+  {
+    "id": "93",
+    "text": "Alban Thiroane Roby, RFI.",
+    "file": "93_Alban Thiroane Roby, RFI.mp3",
+    "start": 580.84,
+    "end": 582.78
+  },
+  {
+    "id": "94",
+    "text": "C'est la fin de ce journal en français facile.",
+    "file": "94_C'est la fin de ce journal en français facile.mp3",
+    "start": 582.78,
+    "end": 585.54
+  },
+  {
+    "id": "95",
+    "text": "Vous pouvez le retrouver sur le site dédié françaisfacile.rfi.fr.",
+    "file": "95_Vous pouvez le retrouver sur le site dédié françai.mp3",
+    "start": 585.7,
+    "end": 590.78
+  },
+  {
+    "id": "96",
+    "text": "Maintenant, il est 16h10 quasiment en temps universel, 17h10 ici à Paris.",
+    "file": "96_Maintenant, il est 16h10 quasiment en temps univer.mp3",
+    "start": 591.4,
+    "end": 596.16
+  },
+  {
+    "id": "97",
+    "text": "Merci.",
+    "file": "97_Merci.mp3",
+    "start": 596.16,
+    "end": 597.16
+  },
+  {
+    "id": "98",
+    "text": "Merci.",
+    "file": "98_Merci.mp3",
+    "start": 597.16,
+    "end": 598.16
+  },
+  {
+    "id": "99",
+    "text": "Merci.",
+    "file": "99_Merci.mp3",
+    "start": 598.16,
+    "end": 599.16
+  },
+  {
+    "id": "100",
+    "text": "Merci.",
+    "file": "100_Merci.mp3",
+    "start": 599.16,
+    "end": 601.16
   }
 ]
