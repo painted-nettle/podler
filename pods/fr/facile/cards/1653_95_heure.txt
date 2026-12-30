@@ -1,0 +1,1 @@
+heure	hour, time; o'clock	noun	f	heures			95_Il est toujours bloqué à cette heure-ci.mp3	Il est toujours bloqué à cette heure-ci.	2026::12::30	heure

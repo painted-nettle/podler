@@ -1,0 +1,1 @@
+médicament	drug, medication, medicine, pharmaceutical, prescription	noun	m	médicaments			85_Je suis suivie par un psychologue et je prends des.mp3	Je suis suivie par un psychologue et je prends des médicaments pour dormir.	2026::12::30	médicaments

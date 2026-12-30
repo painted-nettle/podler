@@ -1,1 +1,0 @@
-fenêtre	window	noun	f	fenêtres			29_Il a la fenêtre ouverte, alors il s'inquiète qu'on.mp3	Il a la fenêtre ouverte, alors il s'inquiète qu'on puisse l'entendre depuis l'extérieur.	2026::12::29	fenêtre

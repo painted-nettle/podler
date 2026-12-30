@@ -1,1 +1,0 @@
-heure	hour, time; o'clock	noun	f	heures			10_Il a peint des toiles pendant plus de 250 heures c.mp3	Il a peint des toiles pendant plus de 250 heures consécutives, avec juste de très courtes pauses pour souffler.	2026::12::29	heures
