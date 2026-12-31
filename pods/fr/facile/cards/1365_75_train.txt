@@ -1,0 +1,1 @@
+train	train (rail mounted vehicle); pace; noise	noun	m	trains			75_Et vous êtes vous-même peut-être en ce moment en t.mp3	Et vous êtes vous-même peut-être en ce moment en train de préparer votre table du nouvel an.	2026::12::31	train

@@ -1,0 +1,1 @@
+temps	time (in general); weather; tense	noun	m	temps			54_Il est maintenant 16h05 en temps universel, 19h05 .mp3	Il est maintenant 16h05 en temps universel, 19h05 à Sanaa, au Yémen.	2026::12::31	temps

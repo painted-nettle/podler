@@ -1,0 +1,1 @@
+jeudi	Thursday (day of the week)	noun	m	jeudis			1_Nous sommes le jeudi 31 décembre, vous écoutez bie.mp3	Nous sommes le jeudi 31 décembre, vous écoutez bien RFI, il est 16h en temps universel, 17h à Paris.	2026::12::31	jeudi
