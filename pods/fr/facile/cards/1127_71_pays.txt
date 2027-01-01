@@ -1,0 +1,1 @@
+pays	land; region; home ground; homeland; home country; country; nation; country	noun	m	pays			71_La finule, la force intérimaire des Nations Unies .mp3	La finule, la force intérimaire des Nations Unies au Liban, commence son retrait du sud du pays.	2027::01::01	pays

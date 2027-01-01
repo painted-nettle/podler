@@ -1,793 +1,800 @@
 [
   {
     "id": "1",
-    "text": "Nous sommes le jeudi 31 décembre, vous écoutez bien RFI, il est 16h en temps universel, 17h à Paris.",
-    "file": "1_Nous sommes le jeudi 31 décembre, vous écoutez bie.mp3",
-    "start": 8.43,
-    "end": 15.67
+    "text": "Nous sommes le vendredi 1er janvier 2027.",
+    "file": "1_Nous sommes le vendredi 1er janvier 2027.mp3",
+    "start": 8.24,
+    "end": 12.32
   },
   {
     "id": "2",
-    "text": "Une partie de la planète est déjà en 2027.",
-    "file": "2_Une partie de la planète est déjà en 2027.mp3",
-    "start": 20.05,
-    "end": 25.37
+    "text": "Vous êtes sur RFI.",
+    "file": "2_Vous êtes sur RFI.mp3",
+    "start": 12.62,
+    "end": 14.06
   },
   {
     "id": "3",
-    "text": "En France, le changement d'année c'est dans quelques heures, avec avant quelques rituels, le champagne, les cotillons et les voeux du président de la République, les derniers d'Emmanuel Macron avant son départ de l'Elysée.",
-    "file": "3_En France, le changement d'année c'est dans quelqu.mp3",
-    "start": 25.55,
-    "end": 38.25
+    "text": "Il est 17h à Paris, midi pile à la Havane.",
+    "file": "3_Il est 17h à Paris, midi pile à la Havane.mp3",
+    "start": 14.28,
+    "end": 17.2
   },
   {
     "id": "4",
-    "text": "Mais le chef d'État n'a pas l'air de vouloir s'éloigner trop longtemps du pouvoir.",
-    "file": "4_Mais le chef d'État n'a pas l'air de vouloir s'élo.mp3",
-    "start": 38.25,
-    "end": 42.57
+    "text": "Le journal en français facile.",
+    "file": "4_Le journal en français facile.mp3",
+    "start": 20.27,
+    "end": 22.33
   },
   {
     "id": "5",
-    "text": "On va voir ça.",
-    "file": "5_On va voir ça.mp3",
-    "start": 42.73,
-    "end": 43.35
+    "text": "Diane Berger.",
+    "file": "5_Diane Berger.mp3",
+    "start": 23.83,
+    "end": 24.95
   },
   {
     "id": "6",
-    "text": "Une figure de l'opposition cubaine libérée.",
-    "file": "6_Une figure de l'opposition cubaine libérée.mp3",
-    "start": 44.15,
-    "end": 47.29
+    "text": "L'année 2027 commence sous le signe de l'inquiétude à Cuba, cinq jours après les frappes américaines contre le port de la Havane.",
+    "file": "6_L'année 2027 commence sous le signe de l'inquiétud.mp3",
+    "start": 25.69,
+    "end": 34.75
   },
   {
     "id": "7",
-    "text": "Mais la répression continue sur l'île.",
-    "file": "7_Mais la répression continue sur l'île.mp3",
-    "start": 47.43,
-    "end": 49.83
+    "text": "Une partie des habitants veut du changement sur l'île, mais pas d'une nouvelle attaque, témoignage dès le début de ce journal.",
+    "file": "7_Une partie des habitants veut du changement sur l'.mp3",
+    "start": 35.29,
+    "end": 42.65
   },
   {
     "id": "8",
-    "text": "Quatre jours après les frappes américaines contre le port de la Havane, une historienne cubaine va nous décrire ce qu'elle a vu.",
-    "file": "8_Quatre jours après les frappes américaines contre .mp3",
-    "start": 50.05,
-    "end": 57.53
+    "text": "La Lituanie prend la présidence du Conseil de l'Union Européenne pour les six mois qui viennent.",
+    "file": "8_La Lituanie prend la présidence du Conseil de l'Un.mp3",
+    "start": 43.47,
+    "end": 49.21
   },
   {
     "id": "9",
-    "text": "Et puis au Yémen, les Houthis se rapprochent de la ville de Taez, une ville encore sous le contrôle du gouvernement officiel.",
-    "file": "9_Et puis au Yémen, les Houthis se rapprochent de la.mp3",
-    "start": 58.09,
-    "end": 65.69
+    "text": "Le Pays-Balte compte bien insister sur le soutien à l'Ukraine après quasiment déjà cinq ans de guerre contre la Russie.",
+    "file": "9_Le Pays-Balte compte bien insister sur le soutien .mp3",
+    "start": 49.79,
+    "end": 57.83
   },
   {
     "id": "10",
-    "text": "Mais les habitants sur place sont encerclés et il manque de tout.",
-    "file": "10_Mais les habitants sur place sont encerclés et il .mp3",
-    "start": 65.69,
-    "end": 69.93
+    "text": "Et puis les trottoirs de Bruxelles vont être moins encombrés, moins chargés.",
+    "file": "10_Et puis les trottoirs de Bruxelles vont être moins.mp3",
+    "start": 58.47,
+    "end": 62.99
   },
   {
     "id": "11",
-    "text": "Le discours aura-t-il des airs d'adieu ?",
-    "file": "11_Le discours aura-t-il des airs d'adieu.mp3",
-    "start": 73.15,
-    "end": 76.29
+    "text": "La capitale belge vient en effet d'interdire les trottinettes en libre-service.",
+    "file": "11_La capitale belge vient en effet d'interdire les t.mp3",
+    "start": 62.99,
+    "end": 68.03
   },
   {
     "id": "12",
-    "text": "C'est une tradition en France.",
-    "file": "12_C'est une tradition en France.mp3",
-    "start": 76.29,
-    "end": 77.63
+    "text": "Car elles ont causé trop d'accidents ces huit dernières années.",
+    "file": "12_Car elles ont causé trop d'accidents ces huit dern.mp3",
+    "start": 68.27,
+    "end": 71.47
   },
   {
     "id": "13",
-    "text": "Le 31 décembre, le président de la République adresse à 20h ses voeux aux Français.",
-    "file": "13_Le 31 décembre, le président de la République adre.mp3",
-    "start": 77.77,
-    "end": 83.63
+    "text": "À Cuba, les voeux du Nouvel An ont un ton bien particulier cette année.",
+    "file": "13_À Cuba, les voeux du Nouvel An ont un ton bien par.mp3",
+    "start": 74.17,
+    "end": 78.83
   },
   {
     "id": "14",
-    "text": "Ce seront les derniers d'Emmanuel Macron.",
-    "file": "14_Ce seront les derniers d'Emmanuel Macron.mp3",
-    "start": 84.33,
-    "end": 86.25
+    "text": "La patrie ou la mort, écrit par exemple le président du pays, Miguel Diaz Canel.",
+    "file": "14_La patrie ou la mort, écrit par exemple le préside.mp3",
+    "start": 79.15,
+    "end": 84.65
   },
   {
     "id": "15",
-    "text": "Il va quitter l'Elysée au mois de mai, après la prochaine élection présidentielle.",
-    "file": "15_Il va quitter l'Elysée au mois de mai, après la pr.mp3",
-    "start": 86.43,
-    "end": 90.67
+    "text": "Son prédécesseur, c'est-à-dire celui qui occupait le poste avant lui, Raul Castro, appelle lui les Cubains à l'unité face aux Etats-Unis.",
+    "file": "15_Son prédécesseur, c'est-à-dire celui qui occupait .mp3",
+    "start": 85.21,
+    "end": 94.03
   },
   {
     "id": "16",
-    "text": "L'heure donc de faire le bilan pour le chef de l'État, qui pourrait bien ne pas vouloir dire adieu, mais plutôt à bientôt Valérie Gass.",
-    "file": "16_L'heure donc de faire le bilan pour le chef de l'É.mp3",
-    "start": 90.67,
-    "end": 99.15
+    "text": "Quatre jours donc après ces frappes américaines contre le port de la Havane.",
+    "file": "16_Quatre jours donc après ces frappes américaines co.mp3",
+    "start": 94.55,
+    "end": 98.73
   },
   {
     "id": "17",
-    "text": "Au moment de partir de l'Elysée, la question d'y revenir est visiblement dans la tête d'Emmanuel Macron, qui laisse planer l'hypothèse d'un retour en 2032, que certains dans son camp ont toujours vu comme une évidence.",
-    "file": "17_Au moment de partir de l'Elysée, la question d'y r.mp3",
-    "start": 99.37,
-    "end": 110.15
+    "text": "Dans les rues de la capitale, la vie quotidienne semble rester la même.",
+    "file": "17_Dans les rues de la capitale, la vie quotidienne s.mp3",
+    "start": 98.97,
+    "end": 104.07
   },
   {
     "id": "18",
-    "text": "« Je n'exclus rien », a-t-il répondu une fois récemment.",
-    "file": "18_« Je n'exclus rien », a-t-il répondu une fois réce.mp3",
-    "start": 110.15,
-    "end": 113.13
+    "text": "Mais beaucoup d'habitants sont inquiets.",
+    "file": "18_Mais beaucoup d'habitants sont inquiets.mp3",
+    "start": 104.51,
+    "end": 106.37
   },
   {
     "id": "19",
-    "text": "« Il est trop tôt pour savoir une autre fois. » À seulement 49 ans, après 10 ans de pouvoir jupitérien, comment tourner la page ?",
-    "file": "19_« Il est trop tôt pour savoir une autre fois. » À .mp3",
-    "start": 113.39,
-    "end": 120.35
+    "text": "La répression monte contre ceux qui sont contre le régime castriste.",
+    "file": "19_La répression monte contre ceux qui sont contre le.mp3",
+    "start": 106.63,
+    "end": 110.47
   },
   {
     "id": "20",
-    "text": "Le moment est singulier, reconnaît un proche.",
-    "file": "20_Le moment est singulier, reconnaît un proche.mp3",
-    "start": 120.35,
-    "end": 122.65
+    "text": "Et la crainte d'une seconde attaque est sur toutes les lèvres.",
+    "file": "20_Et la crainte d'une seconde attaque est sur toutes.mp3",
+    "start": 110.47,
+    "end": 114.51
   },
   {
     "id": "21",
-    "text": "Fin 2021, avant d'être candidat à sa réélection, il avait dit aux Français « Quelle que soit ma place, je continuerai à vous servir. » Ce soir, Emmanuel Macron donnera-t-il un indice sur le rôle qu'il entend jouer après l'Elysée ?",
-    "file": "21_Fin 2021, avant d'être candidat à sa réélection, i.mp3",
-    "start": 123.13,
-    "end": 135.29
+    "text": "C'est un reportage de Margaret Viau.",
+    "file": "21_C'est un reportage de Margaret Viau.mp3",
+    "start": 114.71,
+    "end": 116.51
   },
   {
     "id": "22",
-    "text": "Dans son entourage, on laisse planer le suspense sur ce point.",
-    "file": "22_Dans son entourage, on laisse planer le suspense s.mp3",
-    "start": 135.29,
-    "end": 138.45
+    "text": "Depuis sa maison où trônent quelques décorations de Noël, Lucrecia Hernandez passe un réveillon des plus calmes.",
+    "file": "22_Depuis sa maison où trônent quelques décorations d.mp3",
+    "start": 117.03,
+    "end": 122.93
   },
   {
     "id": "23",
-    "text": "L'avenir dont il parlera à coup sûr, c'est celui du pays, en évoquant les années, voire les décennies à venir.",
-    "file": "23_L'avenir dont il parlera à coup sûr, c'est celui d.mp3",
-    "start": 138.45,
-    "end": 144.05
+    "text": "En général, tous les Cubains le célèbrent ensemble.",
+    "file": "23_En général, tous les Cubains le célèbrent ensemble.mp3",
+    "start": 122.93,
+    "end": 126.75
   },
   {
     "id": "24",
-    "text": "Une focale longue qui lui permettra aussi de revenir sur ce qu'il a fait depuis 10 ans, son bilan, objet de critiques virulentes.",
-    "file": "24_Une focale longue qui lui permettra aussi de reven.mp3",
-    "start": 144.55,
-    "end": 151.43
+    "text": "Nous mettons de la musique, nous sommes joyeux et heureux.",
+    "file": "24_Nous mettons de la musique, nous sommes joyeux et .mp3",
+    "start": 127.19,
+    "end": 129.53
   },
   {
     "id": "25",
-    "text": "Sur la présidentielle qui risque de balayer son leg politique, ce en même temps devenu repoussoir, Emmanuel Macron devrait rester prudent, mais rappeler à ses potentiels successeurs quelques boussoles existentielles selon lui, l'Ukraine, l'Europe.",
-    "file": "25_Sur la présidentielle qui risque de balayer son le.mp3",
-    "start": 151.81,
-    "end": 165.83
+    "text": "Cette année, c'est différent.",
+    "file": "25_Cette année, c'est différent.mp3",
+    "start": 129.93,
+    "end": 131.03
   },
   {
     "id": "26",
-    "text": "À l'heure du bilan, les voeux deviennent périlleux.",
-    "file": "26_À l'heure du bilan, les voeux deviennent périlleux.mp3",
-    "start": 165.83,
-    "end": 169.03
+    "text": "Cette année, nous sommes menacés, nous avons peur.",
+    "file": "26_Cette année, nous sommes menacés, nous avons peur.mp3",
+    "start": 131.51,
+    "end": 133.55
   },
   {
     "id": "27",
-    "text": "Valérie Gass, chef du service politique de RFI.",
-    "file": "27_Valérie Gass, chef du service politique de RFI.mp3",
-    "start": 169.39,
-    "end": 173.11
+    "text": "Nous allons manger en famille car c'est la tradition.",
+    "file": "27_Nous allons manger en famille car c'est la traditi.mp3",
+    "start": 134.09,
+    "end": 135.99
   },
   {
     "id": "28",
-    "text": "Valérie qui évoquait l'Ukraine.",
-    "file": "28_Valérie qui évoquait l'Ukraine.mp3",
-    "start": 173.19,
-    "end": 174.93
+    "text": "Mais nous n'avons pas envie de mettre de la musique ni de faire la fête car nous avons vraiment très peur.",
+    "file": "28_Mais nous n'avons pas envie de mettre de la musiqu.mp3",
+    "start": 136.41,
+    "end": 141.01
   },
   {
     "id": "29",
-    "text": "Le nouvel an, à Kiev, il sera normalement une nuit de répit, de repos.",
-    "file": "29_Le nouvel an, à Kiev, il sera normalement une nuit.mp3",
-    "start": 175.51,
-    "end": 180.91
+    "text": "Nous attendons désormais une deuxième attaque.",
+    "file": "29_Nous attendons désormais une deuxième attaque.mp3",
+    "start": 141.63,
+    "end": 143.31
   },
   {
     "id": "30",
-    "text": "Une trêve de 48 heures est entrée en vigueur hier soir entre l'Ukraine et la Russie.",
-    "file": "30_Une trêve de 48 heures est entrée en vigueur hier .mp3",
-    "start": 181.45,
-    "end": 186.67
+    "text": "Notre pays est menacé et nous sommes dans la même situation.",
+    "file": "30_Notre pays est menacé et nous sommes dans la même .mp3",
+    "start": 143.31,
+    "end": 146.13
   },
   {
     "id": "31",
-    "text": "Une pause à peu près respectée, mais pas parfaitement.",
-    "file": "31_Une pause à peu près respectée, mais pas parfaitem.mp3",
-    "start": 187.25,
-    "end": 190.95
+    "text": "Nous avons peur, nous ne dormons pas.",
+    "file": "31_Nous avons peur, nous ne dormons pas.mp3",
+    "start": 146.39,
+    "end": 148.33
   },
   {
     "id": "32",
-    "text": "Le maire de la ville ukrainienne de Kharkiv dénonce des frappes de drones russes aujourd'hui.",
-    "file": "32_Le maire de la ville ukrainienne de Kharkiv dénonc.mp3",
-    "start": 190.95,
-    "end": 196.47
+    "text": "L'incertitude est très grande.",
+    "file": "32_L'incertitude est très grande.mp3",
+    "start": 148.73,
+    "end": 150.05
   },
   {
     "id": "33",
-    "text": "Un enfant a été tué.",
-    "file": "33_Un enfant a été tué.mp3",
-    "start": 196.99,
-    "end": 198.59
+    "text": "Si la situation paraît normale, il règne une certaine forme de fébrilité.",
+    "file": "33_Si la situation paraît normale, il règne une certa.mp3",
+    "start": 150.05,
+    "end": 155.53
   },
   {
     "id": "34",
-    "text": "De son côté, Moscou accuse les Ukrainiens de 420 violations de la trêve.",
-    "file": "34_De son côté, Moscou accuse les Ukrainiens de 420 v.mp3",
-    "start": 199.19,
-    "end": 205.23
+    "text": "L'anxiété de Lucrecia, qui l'empêche de dormir depuis plusieurs jours, est largement partagée.",
+    "file": "34_L'anxiété de Lucrecia, qui l'empêche de dormir dep.mp3",
+    "start": 156.07,
+    "end": 161.07
   },
   {
     "id": "35",
-    "text": "Un opposant cubain libéré, Manuel Cuesta, il avait été arrêté lundi, quelques heures après ces frappes américaines contre le port de la Havane, dans la nuit de dimanche à lundi.",
-    "file": "35_Un opposant cubain libéré, Manuel Cuesta, il avait.mp3",
-    "start": 206.23,
-    "end": 217.53
+    "text": "Oui, en apparence, tout va bien, tout est ouvert.",
+    "file": "35_Oui, en apparence, tout va bien, tout est ouvert.mp3",
+    "start": 161.93,
+    "end": 163.93
   },
   {
     "id": "36",
-    "text": "Depuis cette attaque, les autorités cubaines sont sur le qui-vive.",
-    "file": "36_Depuis cette attaque, les autorités cubaines sont .mp3",
-    "start": 217.53,
-    "end": 221.89
+    "text": "Les gens sont dans la rue, mais nous avons peur.",
+    "file": "36_Les gens sont dans la rue, mais nous avons peur.mp3",
+    "start": 164.49,
+    "end": 166.33
   },
   {
     "id": "37",
-    "text": "Elles sont nerveuses.",
-    "file": "37_Elles sont nerveuses.mp3",
-    "start": 222.01,
-    "end": 223.09
+    "text": "Nous avons peur de tout ce qui pourrait arriver.",
+    "file": "37_Nous avons peur de tout ce qui pourrait arriver.mp3",
+    "start": 166.77,
+    "end": 168.47
   },
   {
     "id": "38",
-    "text": "Alina Lopez Hernandez est historienne cubaine, installée à Matanzas, une grande ville industrielle, à une centaine de kilomètres de la capitale.",
-    "file": "38_Alina Lopez Hernandez est historienne cubaine, ins.mp3",
-    "start": 223.71,
-    "end": 231.71
+    "text": "Que lui souhaiter pour 2027 ?",
+    "file": "38_Que lui souhaiter pour 2027.mp3",
+    "start": 169.47,
+    "end": 171.45
   },
   {
     "id": "39",
-    "text": "Elle nous raconte la situation.",
-    "file": "39_Elle nous raconte la situation.mp3",
-    "start": 232.21,
-    "end": 233.85
+    "text": "Nous voulons la paix avant tout.",
+    "file": "39_Nous voulons la paix avant tout.mp3",
+    "start": 171.45,
+    "end": 173.97
   },
   {
     "id": "40",
-    "text": "C'est ce qui se passe généralement à chaque fois que les tensions entre les gouvernements cubains et américains s'intensifient.",
-    "file": "40_C'est ce qui se passe généralement à chaque fois q.mp3",
-    "start": 233.85,
-    "end": 244.83
+    "text": "Qu'il n'y ait pas de mort, qu'il y ait la paix.",
+    "file": "40_Qu'il n'y ait pas de mort, qu'il y ait la paix.mp3",
+    "start": 174.35,
+    "end": 176.53
   },
   {
     "id": "41",
-    "text": "La répression s'accentue.",
-    "file": "41_La répression s'accentue.mp3",
-    "start": 245.15,
-    "end": 246.43
+    "text": "Mais il faut qu'il y ait un changement.",
+    "file": "41_Mais il faut qu'il y ait un changement.mp3",
+    "start": 176.97,
+    "end": 178.33
   },
   {
     "id": "42",
-    "text": "Je sais que plusieurs personnes ont été arrêtées.",
-    "file": "42_Je sais que plusieurs personnes ont été arrêtées.mp3",
-    "start": 246.83,
-    "end": 248.89
+    "text": "Un changement dans mon pays.",
+    "file": "42_Un changement dans mon pays.mp3",
+    "start": 178.75,
+    "end": 179.75
   },
   {
     "id": "43",
-    "text": "Le 28 décembre, le jour des frappes américaines, des policiers se trouvaient aux abords de chez moi.",
-    "file": "43_Le 28 décembre, le jour des frappes américaines, d.mp3",
-    "start": 249.49,
-    "end": 254.19
+    "text": "Car nous allons mal.",
+    "file": "43_Car nous allons mal.mp3",
+    "start": 179.75,
+    "end": 180.81
   },
   {
     "id": "44",
-    "text": "Et depuis ce moment-là, il y a quelque chose de très singulier.",
-    "file": "44_Et depuis ce moment-là, il y a quelque chose de tr.mp3",
-    "start": 254.51,
-    "end": 257.69
+    "text": "Nous allons vraiment mal.",
+    "file": "44_Nous allons vraiment mal.mp3",
+    "start": 181.17,
+    "end": 182.25
   },
   {
     "id": "45",
-    "text": "On voit des policiers équipés d'armes longues, de fusils dans les rues et sur les avenues, et non pas à l'intérieur d'une caserne.",
-    "file": "45_On voit des policiers équipés d'armes longues, de .mp3",
-    "start": 257.69,
-    "end": 264.47
+    "text": "Cuba est devenue une prison.",
+    "file": "45_Cuba est devenue une prison.mp3",
+    "start": 182.83,
+    "end": 183.77
   },
   {
     "id": "46",
-    "text": "C'est quelque chose d'inhabituel à Cuba.",
-    "file": "46_C'est quelque chose d'inhabituel à Cuba.mp3",
-    "start": 264.63,
-    "end": 266.33
+    "text": "On s'arrombe le terreau.",
+    "file": "46_On s'arrombe le terreau.mp3",
+    "start": 183.77,
+    "end": 184.57
   },
   {
     "id": "47",
-    "text": "Normalement, les policiers portent leur arme de service, c'est-à-dire un pistolet.",
-    "file": "47_Normalement, les policiers portent leur arme de se.mp3",
-    "start": 267.11,
-    "end": 271.05
+    "text": "On a grâce à lui.",
+    "file": "47_On a grâce à lui.mp3",
+    "start": 184.73,
+    "end": 185.61
   },
   {
     "id": "48",
-    "text": "C'est une menace évidente.",
-    "file": "48_C'est une menace évidente.mp3",
-    "start": 271.25,
-    "end": 272.65
+    "text": "Mais Lucrecia doute qu'une intervention américaine provoque ce changement, tant les plans de Donald Trump demeurent flous.",
+    "file": "48_Mais Lucrecia doute qu'une intervention américaine.mp3",
+    "start": 185.83,
+    "end": 191.65
   },
   {
     "id": "49",
-    "text": "Il ne s'agit pas d'une menace liée à une intervention d'un pays étranger, mais d'une menace qui pèse sur les citoyens de votre propre pays.",
-    "file": "49_Il ne s'agit pas d'une menace liée à une intervent.mp3",
-    "start": 273.15,
-    "end": 280.67
+    "text": "Margaret Viau, la Havana RFI.",
+    "file": "49_Margaret Viau, la Havana RFI.mp3",
+    "start": 192.13,
+    "end": 194.15
   },
   {
     "id": "50",
-    "text": "Alina Lopez-Hernandez, historienne cubaine, elle répondait à Ubaldo Bravo de la rédaction en langue espagnole de RFI.",
-    "file": "50_Alina Lopez-Hernandez, historienne cubaine, elle r.mp3",
-    "start": 280.67,
-    "end": 293.23
+    "text": "Toujours concernant la situation à Cuba, un responsable militaire l'a reconnue.",
+    "file": "50_Toujours concernant la situation à Cuba, un respon.mp3",
+    "start": 194.75,
+    "end": 199.61
   },
   {
     "id": "51",
-    "text": "On reste dans la mer des Caraïbes, avec l'envoi de plus de 300 militaires ivoiriens en Haïti.",
-    "file": "51_On reste dans la mer des Caraïbes, avec l'envoi de.mp3",
-    "start": 293.87,
-    "end": 299.99
+    "text": "Il y a quelques minutes, des drones étaient bien fabriqués sur le site bombardé par les Etats-Unis.",
+    "file": "51_Il y a quelques minutes, des drones étaient bien f.mp3",
+    "start": 199.71,
+    "end": 204.57
   },
   {
     "id": "52",
-    "text": "Ils sont arrivés tout à l'heure pour renforcer la force de répression des gangs des Nations Unies.",
-    "file": "52_Ils sont arrivés tout à l'heure pour renforcer la .mp3",
-    "start": 300.63,
-    "end": 306.35
+    "text": "Des drones à usage défensif, dit cette même source.",
+    "file": "52_Des drones à usage défensif, dit cette même source.mp3",
+    "start": 204.57,
+    "end": 208.67
   },
   {
     "id": "53",
-    "text": "Vous écoutez toujours RFI.",
-    "file": "53_Vous écoutez toujours RFI.mp3",
-    "start": 306.93,
-    "end": 311.39
+    "text": "De son côté, l'Iran dit n'avoir fourni aucune aide militaire à Cuba.",
+    "file": "53_De son côté, l'Iran dit n'avoir fourni aucune aide.mp3",
+    "start": 209.29,
+    "end": 213.95
   },
   {
     "id": "54",
-    "text": "Il est maintenant 16h05 en temps universel, 19h05 à Sanaa, au Yémen.",
-    "file": "54_Il est maintenant 16h05 en temps universel, 19h05 .mp3",
-    "start": 311.39,
-    "end": 316.75
+    "text": "C'est pourtant ce qu'avançaient les Etats-Unis cette semaine pour justifier l'attaque.",
+    "file": "54_C'est pourtant ce qu'avançaient les Etats-Unis cet.mp3",
+    "start": 214.63,
+    "end": 218.89
   },
   {
     "id": "55",
-    "text": "Les combats continuent entre les forces gouvernementales soutenues par l'Arabie saoudite et en face, les Houthis, alliés de l'Iran.",
-    "file": "55_Les combats continuent entre les forces gouverneme.mp3",
-    "start": 317.31,
-    "end": 325.71
+    "text": "Nouvel an triste en Ukraine.",
+    "file": "55_Nouvel an triste en Ukraine.mp3",
+    "start": 219.85,
+    "end": 221.87
   },
   {
     "id": "56",
-    "text": "Au cœur du conflit ces dernières semaines, la ville de Taez, elle est sous le contrôle des forces loyales au gouvernement, mais elle est encerclée par le mouvement rebelle.",
-    "file": "56_Au cœur du conflit ces dernières semaines, la vill.mp3",
-    "start": 326.31,
-    "end": 336.03
+    "text": "La trêve de 48 heures se termine ce soir.",
+    "file": "56_La trêve de 48 heures se termine ce soir.mp3",
+    "start": 221.87,
+    "end": 224.79
   },
   {
     "id": "57",
-    "text": "Guilhem Deltey, le groupe, resserre de plus en plus son étau sur la ville.",
-    "file": "57_Guilhem Deltey, le groupe, resserre de plus en plu.mp3",
-    "start": 336.51,
-    "end": 341.11
+    "text": "Et elle a été plus que fragile.",
+    "file": "57_Et elle a été plus que fragile.mp3",
+    "start": 225.29,
+    "end": 227.37
   },
   {
     "id": "58",
-    "text": "C'est-à-dire qu'il augmente la pression.",
-    "file": "58_C'est-à-dire qu'il augmente la pression.mp3",
-    "start": 341.39,
-    "end": 342.95
+    "text": "Même s'il n'y a pas eu de bombardement massif, Kiev et Moscou ont chacun accusé l'autre d'avoir violé à des milliers de reprises ce cesse-le-feu.",
+    "file": "58_Même s'il n'y a pas eu de bombardement massif, Kie.mp3",
+    "start": 227.59,
+    "end": 236.73
   },
   {
     "id": "59",
-    "text": "Depuis le mois d'octobre, les Houthis se rapprochent petit à petit de Taez.",
-    "file": "59_Depuis le mois d'octobre, les Houthis se rapproche.mp3",
-    "start": 343.31,
-    "end": 347.17
+    "text": "Les attaques russes ont tué au moins six personnes côté ukrainien, selon Kiev.",
+    "file": "59_Les attaques russes ont tué au moins six personnes.mp3",
+    "start": 237.27,
+    "end": 242.01
   },
   {
     "id": "60",
-    "text": "Ils ont d'abord coupé la seule route qui reliait la ville à Aden et aux zones encore contrôlées par le gouvernement.",
-    "file": "60_Ils ont d'abord coupé la seule route qui reliait l.mp3",
-    "start": 347.29,
-    "end": 351.99
+    "text": "L'Ukraine au cœur des préoccupations de la Lituanie.",
+    "file": "60_L'Ukraine au cœur des préoccupations de la Lituani.mp3",
+    "start": 242.79,
+    "end": 246.29
   },
   {
     "id": "61",
-    "text": "Puis ils ont avancé jusqu'à prendre la semaine dernière le mont à la Rousse, le plus haut sommet surplombant la ville, leur offrant un avantage stratégique.",
-    "file": "61_Puis ils ont avancé jusqu'à prendre la semaine der.mp3",
-    "start": 352.45,
-    "end": 360.29
+    "text": "Le petit pays balte prend pour six mois la présidence du Conseil de l'Union européenne, l'institution qui représente les gouvernements des 27 Etats membres, avec un focus particulier sur les questions de sécurité.",
+    "file": "61_Le petit pays balte prend pour six mois la préside.mp3",
+    "start": 246.29,
+    "end": 260.43
   },
   {
     "id": "62",
-    "text": "Désormais, le groupe rebelle est aux portes ouest et est de l'agglomération.",
-    "file": "62_Désormais, le groupe rebelle est aux portes ouest .mp3",
-    "start": 360.29,
-    "end": 364.49
+    "text": "Alors, des élections majeures sont prévues en Europe en 2027, des élections qui pourraient faire venir au pouvoir, dans certains pays, des dirigeants opposés au soutien européen à Kiev.",
+    "file": "62_Alors, des élections majeures sont prévues en Euro.mp3",
+    "start": 261.13,
+    "end": 271.59
   },
   {
     "id": "63",
-    "text": "Cette semaine, les Houthis ont revendiqué un autre fait de guerre notable, la mort dans une frappe de Hamdi Choukri.",
-    "file": "63_Cette semaine, les Houthis ont revendiqué un autre.mp3",
-    "start": 365.11,
-    "end": 370.45
+    "text": "Les Lituaniens vont donc avoir un rôle majeur à jouer, explique Céline Bayou, spécialiste de la région baltique et chercheuse associée au Centre de recherche Europe Eurasie de l'INALCO.",
+    "file": "63_Les Lituaniens vont donc avoir un rôle majeur à jo.mp3",
+    "start": 271.59,
+    "end": 283.05
   },
   {
     "id": "64",
-    "text": "Elle a été confirmée par le gouvernement.",
-    "file": "64_Elle a été confirmée par le gouvernement.mp3",
-    "start": 370.89,
-    "end": 372.55
+    "text": "Ils vont faire entendre leur voix, en fait, et leurs arguments, de la façon la plus rationnelle et dépassionnée possible, parce que vous avez une responsabilité politique aussi, en tant qu'assurant la présidence du Conseil de l'UE, et avec un aspect très factuel.",
+    "file": "64_Ils vont faire entendre leur voix, en fait, et leu.mp3",
+    "start": 283.45,
+    "end": 300.27
   },
   {
     "id": "65",
-    "text": "Hamdi Choukri était un général de division, commandant les opérations à Taez, mais aussi dans les gouvernorats voisins et jusqu'à la stratégique région du détroit de Bab el-Mandeb.",
-    "file": "65_Hamdi Choukri était un général de division, comman.mp3",
-    "start": 372.99,
-    "end": 382.57
+    "text": "Et donc, je pense qu'ils sont particulièrement bien placés, en fait, pour avancer tous ces arguments et essayer de convaincre ceux qui le seraient moins, ou en tout cas mettre ce débat à l'ordre du jour.",
+    "file": "65_Et donc, je pense qu'ils sont particulièrement bie.mp3",
+    "start": 300.27,
+    "end": 310.49
   },
   {
     "id": "66",
-    "text": "Taez compte aujourd'hui une population estimée à un million d'habitants qui font face à une pénurie d'eau, de nourriture, d'essence et de médicaments.",
-    "file": "66_Taez compte aujourd'hui une population estimée à u.mp3",
-    "start": 382.95,
-    "end": 389.95
+    "text": "Et le fait qu'ils aient mis vraiment dans leur priorité cette histoire d'une Europe sûre et résiliente, avec toute cette question de sécurité-défense, et en effet protection des infrastructures, en particulier énergétiques, mais aussi de transport, parce qu'ils sont particulièrement concernés par toutes ces actions hybrides de la Russie, ça va permettre de mettre ces sujets à l'agenda et de surtout pas les ignorer, en fait.",
+    "file": "66_Et le fait qu'ils aient mis vraiment dans leur pri.mp3",
+    "start": 310.59,
+    "end": 330.61
   },
   {
     "id": "67",
-    "text": "Ce mardi, la Croix-Rouge a pu faire entrer des fournitures médicales dans la ville assiégée.",
-    "file": "67_Ce mardi, la Croix-Rouge a pu faire entrer des fou.mp3",
-    "start": 390.41,
-    "end": 394.41
+    "text": "Et c'est pour ça que cette présidence, elle est importante, je pense, dans les choses qui vont être discutées et qui vont être...",
+    "file": "67_Et c'est pour ça que cette présidence, elle est im.mp3",
+    "start": 330.97,
+    "end": 337.07
   },
   {
     "id": "68",
-    "text": "Il n'arrive qu'un convoi par mois.",
-    "file": "68_Il n'arrive qu'un convoi par mois.mp3",
-    "start": 394.85,
-    "end": 396.47
+    "text": "On pourra pas les mettre sous le tapis.",
+    "file": "68_On pourra pas les mettre sous le tapis.mp3",
+    "start": 337.79,
+    "end": 339.11
   },
   {
     "id": "69",
-    "text": "Et selon un responsable du gouverneurat, ces fournitures livrées ne correspondent qu'à 10% des besoins des structures sanitaires.",
-    "file": "69_Et selon un responsable du gouverneurat, ces fourn.mp3",
-    "start": 396.81,
-    "end": 403.25
+    "text": "Le rôle de la Lituanie dans les six mois qui viennent, expliqué par la chercheuse Céline Bayou, elle répondait aux questions d'Alice Froussard.",
+    "file": "69_Le rôle de la Lituanie dans les six mois qui vienn.mp3",
+    "start": 339.11,
+    "end": 347.59
   },
   {
     "id": "70",
-    "text": "L'autre conflit majeur de la région, c'était évidemment celui entre l'Iran et les Etats-Unis.",
-    "file": "70_L'autre conflit majeur de la région, c'était évide.mp3",
-    "start": 403.91,
-    "end": 409.01
+    "text": "C'est l'un des grands changements de ce 1er janvier.",
+    "file": "70_C'est l'un des grands changements de ce 1er janvie.mp3",
+    "start": 348.33,
+    "end": 350.99
   },
   {
     "id": "71",
-    "text": "D'après plusieurs médias américains, Donald Trump envisage une nouvelle série de frappes contre l'Iran.",
-    "file": "71_D'après plusieurs médias américains, Donald Trump .mp3",
-    "start": 409.67,
-    "end": 415.29
+    "text": "La finule, la force intérimaire des Nations Unies au Liban, commence son retrait du sud du pays.",
+    "file": "71_La finule, la force intérimaire des Nations Unies .mp3",
+    "start": 351.23,
+    "end": 357.09
   },
   {
     "id": "72",
-    "text": "Téhéran, de son côté, se dit prêt à réagir en cas de reprise des bombardements.",
-    "file": "72_Téhéran, de son côté, se dit prêt à réagir en cas .mp3",
-    "start": 415.29,
-    "end": 420.41
+    "text": "Les casques bleus s'en vont.",
+    "file": "72_Les casques bleus s'en vont.mp3",
+    "start": 357.65,
+    "end": 358.73
   },
   {
     "id": "73",
-    "text": "Il est maintenant plus de minuit à Pékin.",
-    "file": "73_Il est maintenant plus de minuit à Pékin.mp3",
-    "start": 421.21,
-    "end": 423.59
+    "text": "De manière progressive, le processus doit s'arrêter à la fin de l'année 2027.",
+    "file": "73_De manière progressive, le processus doit s'arrête.mp3",
+    "start": 358.97,
+    "end": 363.93
   },
   {
     "id": "74",
-    "text": "Une partie du globe est déjà en 2027.",
-    "file": "74_Une partie du globe est déjà en 2027.mp3",
-    "start": 423.75,
-    "end": 426.27
+    "text": "Plus au sud dans la région, les tirs et les bombardements israéliens continuent à Gaza, malgré le cessez-le-feu et malgré le changement récent de gouvernement en Israël.",
+    "file": "74_Plus au sud dans la région, les tirs et les bombar.mp3",
+    "start": 363.93,
+    "end": 375.47
   },
   {
     "id": "75",
-    "text": "Et vous êtes vous-même peut-être en ce moment en train de préparer votre table du nouvel an.",
-    "file": "75_Et vous êtes vous-même peut-être en ce moment en t.mp3",
-    "start": 426.79,
-    "end": 431.79
+    "text": "15 habitants de l'enclave palestinienne ont été tués ce vendredi, parmi eux deux enfants.",
+    "file": "75_15 habitants de l'enclave palestinienne ont été tu.mp3",
+    "start": 376.11,
+    "end": 381.45
   },
   {
     "id": "76",
-    "text": "Alors chacun ses traditions culinaires.",
-    "file": "76_Alors chacun ses traditions culinaires.mp3",
-    "start": 432.37,
-    "end": 434.79
+    "text": "L'armée israélienne dit avoir visé des terroristes sans donner plus de précision.",
+    "file": "76_L'armée israélienne dit avoir visé des terroristes.mp3",
+    "start": 382.05,
+    "end": 387.11
   },
   {
     "id": "77",
-    "text": "Au Portugal, la star des menus d'habitude, c'est la morue.",
-    "file": "77_Au Portugal, la star des menus d'habitude, c'est l.mp3",
-    "start": 435.19,
-    "end": 438.23
+    "text": "Jour de recueillement à Cran-Montana, cette station de ski suisse où un incendie avait fait 41 morts l'an dernier dans un bar lors du Nouvel An.",
+    "file": "77_Jour de recueillement à Cran-Montana, cette statio.mp3",
+    "start": 388.09,
+    "end": 396.57
   },
   {
     "id": "78",
-    "text": "Un poisson bon marché, pas cher, que les Portugais aux revenus modestes font simplement bouillir avec du chou et des pommes de terre.",
-    "file": "78_Un poisson bon marché, pas cher, que les Portugais.mp3",
-    "start": 438.43,
-    "end": 445.99
+    "text": "Une cérémonie a en effet eu lieu ce matin avec notamment le président suisse.",
+    "file": "78_Une cérémonie a en effet eu lieu ce matin avec not.mp3",
+    "start": 397.11,
+    "end": 401.55
   },
   {
     "id": "79",
-    "text": "Sauf qu'aujourd'hui, c'est devenu un luxe.",
-    "file": "79_Sauf qu'aujourd'hui, c'est devenu un luxe.mp3",
-    "start": 446.67,
-    "end": 448.73
+    "text": "Il s'est adressé aux proches des victimes.",
+    "file": "79_Il s'est adressé aux proches des victimes.mp3",
+    "start": 401.71,
+    "end": 403.69
   },
   {
     "id": "80",
-    "text": "La morue est 30% plus chère que l'an dernier.",
-    "file": "80_La morue est 30% plus chère que l'an dernier.mp3",
-    "start": 448.85,
-    "end": 451.69
+    "text": "Je le cite, « Vous avez droit à la vérité et à la justice ».",
+    "file": "80_Je le cite, « Vous avez droit à la vérité et à la .mp3",
+    "start": 403.81,
+    "end": 408.49
   },
   {
     "id": "81",
-    "text": "Un coup dur à quelques heures du réveillon, c'est un reportage de Marilyn Darcy.",
-    "file": "81_Un coup dur à quelques heures du réveillon, c'est .mp3",
-    "start": 452.29,
-    "end": 456.29
+    "text": "L'enquête est toujours en cours et d'après les premiers éléments déjà connus, le feu a été déclenché par les étincelles de grandes bougies qui ont enflammé la mousse qui était accrochée au plafond du sous-sol de ce bar.",
+    "file": "81_L'enquête est toujours en cours et d'après les pre.mp3",
+    "start": 408.49,
+    "end": 421.63
   },
   {
     "id": "82",
-    "text": "La découpe du poisson va bon train dans le supermarché de Grassa.",
-    "file": "82_La découpe du poisson va bon train dans le superma.mp3",
-    "start": 456.29,
-    "end": 462.0
+    "text": "Qui dit bonne année, dit bonne résolution.",
+    "file": "82_Qui dit bonne année, dit bonne résolution.mp3",
+    "start": 422.73,
+    "end": 425.05
   },
   {
     "id": "83",
-    "text": "Mais pas de morue pour Carlos.",
-    "file": "83_Mais pas de morue pour Carlos.mp3",
-    "start": 462.46,
-    "end": 463.9
+    "text": "À Bruxelles, c'est celle de la ville, c'est d'enlever des rues, les trottinettes en libre-service.",
+    "file": "83_À Bruxelles, c'est celle de la ville, c'est d'enle.mp3",
+    "start": 425.35,
+    "end": 430.89
   },
   {
     "id": "84",
-    "text": "Elle est trop chère.",
-    "file": "84_Elle est trop chère.mp3",
-    "start": 464.14,
-    "end": 464.82
+    "text": "Comme Paris, Madrid ou Prague, la capitale belge a en effet décidé de bannir, de chasser ces engins électriques qu'on pouvait louer pour des trajets courts.",
+    "file": "84_Comme Paris, Madrid ou Prague, la capitale belge a.mp3",
+    "start": 431.57,
+    "end": 441.73
   },
   {
     "id": "85",
-    "text": "26, presque 27 euros le kilo.",
-    "file": "85_26, presque 27 euros le kilo.mp3",
-    "start": 466.98,
-    "end": 469.1
+    "text": "Question de sécurité, c'est un reportage de Jean-Jacques Hery.",
+    "file": "85_Question de sécurité, c'est un reportage de Jean-J.mp3",
+    "start": 442.33,
+    "end": 445.65
   },
   {
     "id": "86",
-    "text": "C'était moitié moins l'an dernier.",
-    "file": "86_C'était moitié moins l'an dernier.mp3",
-    "start": 469.28,
-    "end": 470.74
+    "text": "Ça dépanne vraiment bien.",
+    "file": "86_Ça dépanne vraiment bien.mp3",
+    "start": 445.65,
+    "end": 448.95
   },
   {
     "id": "87",
-    "text": "J'en ai mangé à Noël car j'en avais trouvé en promotion début décembre à 16 euros le kilo.",
-    "file": "87_J'en ai mangé à Noël car j'en avais trouvé en prom.mp3",
-    "start": 471.24,
-    "end": 475.42
+    "text": "J'étais un jour à Bruxelles, il y avait grève de bus et ça m'a été bien utile à ce moment-là.",
+    "file": "87_J'étais un jour à Bruxelles, il y avait grève de b.mp3",
+    "start": 449.23,
+    "end": 453.49
   },
   {
     "id": "88",
-    "text": "C'est une somme.",
-    "file": "88_C'est une somme.mp3",
-    "start": 475.42,
-    "end": 476.48
+    "text": "En 8 ans, la trottinette avait su trouver ses utilisateurs et si Mathieu regrette leur disparition, il reconnaît aussi que c'était un peu le Far West.",
+    "file": "88_En 8 ans, la trottinette avait su trouver ses util.mp3",
+    "start": 453.55,
+    "end": 461.39
   },
   {
     "id": "89",
-    "text": "Alvaro et Olga, qui sortent d'une boutique spécialisée du centre de Lisbonne, n'ont finalement pas acheté de morue.",
-    "file": "89_Alvaro et Olga, qui sortent d'une boutique spécial.mp3",
-    "start": 479.8,
-    "end": 485.76
+    "text": "Il y a beaucoup aussi de personnes qui ne font pas attention aux codes de la route.",
+    "file": "89_Il y a beaucoup aussi de personnes qui ne font pas.mp3",
+    "start": 461.57,
+    "end": 464.29
   },
   {
     "id": "90",
-    "text": "Les 30% de plus que l'an dernier au kilo laissent Alvaro perplexe.",
-    "file": "90_Les 30% de plus que l'an dernier au kilo laissent .mp3",
-    "start": 486.06,
-    "end": 490.5
+    "text": "Il faut faire gaffe avec ce genre d'engin.",
+    "file": "90_Il faut faire gaffe avec ce genre d'engin.mp3",
+    "start": 464.51,
+    "end": 465.95
   },
   {
     "id": "91",
-    "text": "Il n'y a pas une seule famille qui peut se passer de la morue ici.",
-    "file": "91_Il n'y a pas une seule famille qui peut se passer .mp3",
-    "start": 493.18,
-    "end": 496.1
+    "text": "C'est essentiellement pour des raisons de sécurité que les licences des opérateurs n'ont pas été renouvelées.",
+    "file": "91_C'est essentiellement pour des raisons de sécurité.mp3",
+    "start": 466.05,
+    "end": 470.59
   },
   {
     "id": "92",
-    "text": "Tout le monde en mange.",
-    "file": "92_Tout le monde en mange.mp3",
-    "start": 496.36,
-    "end": 497.14
+    "text": "en 8 ans, des milliers d'accidents et une dizaine de morts au moins.",
+    "file": "92_en 8 ans, des milliers d'accidents et une dizaine .mp3",
+    "start": 470.59,
+    "end": 474.81
   },
   {
     "id": "93",
-    "text": "C'est à la mode.",
-    "file": "93_C'est à la mode.mp3",
-    "start": 497.32,
-    "end": 497.98
+    "text": "Alors aux urgences de l'hôpital Saint-Pierre, personne ne pleurera la disparition des trottinettes partagées.",
+    "file": "93_Alors aux urgences de l'hôpital Saint-Pierre, pers.mp3",
+    "start": 474.99,
+    "end": 480.15
   },
   {
     "id": "94",
-    "text": "Ils savent très bien qu'on va en acheter malgré l'augmentation de 30%.",
-    "file": "94_Ils savent très bien qu'on va en acheter malgré l'.mp3",
-    "start": 498.52,
-    "end": 501.86
+    "text": "Ça nous fera un peu de travail en moins.",
+    "file": "94_Ça nous fera un peu de travail en moins.mp3",
+    "start": 480.25,
+    "end": 481.53
   },
   {
     "id": "95",
-    "text": "Pour Olga, la chertie du poisson est choquante.",
-    "file": "95_Pour Olga, la chertie du poisson est choquante.mp3",
-    "start": 501.86,
-    "end": 508.38
+    "text": "Marie-Astrid de Villefagne est médecin urgentiste.",
+    "file": "95_Marie-Astrid de Villefagne est médecin urgentiste.mp3",
+    "start": 481.67,
+    "end": 483.97
   },
   {
     "id": "96",
-    "text": "C'est devenu un produit de luxe.",
-    "file": "96_C'est devenu un produit de luxe.mp3",
-    "start": 509.72,
-    "end": 511.58
+    "text": "Elle ne compte plus les traumatisés graves victimes d'accidents, le plus souvent sans casque sur les trottinettes partagées.",
+    "file": "96_Elle ne compte plus les traumatisés graves victime.mp3",
+    "start": 484.05,
+    "end": 490.11
   },
   {
     "id": "97",
-    "text": "Il faut faire des économies pour pouvoir avoir des fêtes normales dans la tradition d'une vie entière pour mettre de la morue sur la table.",
-    "file": "97_Il faut faire des économies pour pouvoir avoir des.mp3",
-    "start": 511.7,
-    "end": 519.4
+    "text": "Je pense à une personne qui tombe toute seule à vive allure et on a l'impression physiquement qu'il n'a aucun os cassé mais il répète tout le temps la même chose.",
+    "file": "97_Je pense à une personne qui tombe toute seule à vi.mp3",
+    "start": 490.19,
+    "end": 498.49
   },
   {
     "id": "98",
-    "text": "Incompréhensible.",
-    "file": "98_Incompréhensible.mp3",
-    "start": 520.1,
-    "end": 520.54
+    "text": "Il a une hémorragie cérébrale.",
+    "file": "98_Il a une hémorragie cérébrale.mp3",
+    "start": 498.93,
+    "end": 500.31
   },
   {
     "id": "99",
-    "text": "La morue qui vient du nord de l'Europe est soumise à des quotas de pêche.",
-    "file": "99_La morue qui vient du nord de l'Europe est soumise.mp3",
-    "start": 521.54,
-    "end": 525.06
+    "text": "Du côté des opérateurs, on estime avoir fait des efforts pour la sécurité.",
+    "file": "99_Du côté des opérateurs, on estime avoir fait des e.mp3",
+    "start": 500.31,
+    "end": 503.75
   },
   {
     "id": "100",
-    "text": "S'ajoutent les restrictions douanières à la Russie et le prix des combustibles pour les morutiers.",
-    "file": "100_S'ajoutent les restrictions douanières à la Russie.mp3",
-    "start": 525.26,
-    "end": 530.42
+    "text": "Guillaume Burlan est le porte-parole de Bolt Belgique.",
+    "file": "100_Guillaume Burlan est le porte-parole de Bolt Belgi.mp3",
+    "start": 504.35,
+    "end": 506.97
   },
   {
     "id": "101",
-    "text": "Enfin, ce sera peut-être l'une des grandes menaces de 2027.",
-    "file": "101_Enfin, ce sera peut-être l'une des grandes menaces.mp3",
-    "start": 530.42,
-    "end": 537.54
+    "text": "La société vient de retirer ses 4000 engins de la région bruxelloise.",
+    "file": "101_La société vient de retirer ses 4000 engins de la .mp3",
+    "start": 507.31,
+    "end": 510.77
   },
   {
     "id": "102",
-    "text": "Les cyberattaques continuent de se multiplier en Europe.",
-    "file": "102_Les cyberattaques continuent de se multiplier en E.mp3",
-    "start": 538.1,
-    "end": 542.06
+    "text": "Notamment un test pour prévenir la conduite sous effet de l'alcool, une détection de la conduite à deux.",
+    "file": "102_Notamment un test pour prévenir la conduite sous e.mp3",
+    "start": 510.87,
+    "end": 517.03
   },
   {
     "id": "103",
-    "text": "On l'a pris il y a quelques minutes en France.",
-    "file": "103_On l'a pris il y a quelques minutes en France.mp3",
-    "start": 542.22,
-    "end": 544.26
+    "text": "On regrette un peu cette décision mais on continuera à proposer le meilleur service qui soit avec nos vélos.",
+    "file": "103_On regrette un peu cette décision mais on continue.mp3",
+    "start": 517.55,
+    "end": 524.35
   },
   {
     "id": "104",
-    "text": "Le site qui gère les papiers d'identité a dû être suspendu, mis en pause après un vol de données.",
-    "file": "104_Le site qui gère les papiers d'identité a dû être .mp3",
-    "start": 544.76,
-    "end": 551.74
+    "text": "Car à Paris et à Prague, après l'interdiction des trottinettes en libre-service, c'est bien vers les vélos électriques partagés que les usagers se sont tournés.",
+    "file": "104_Car à Paris et à Prague, après l'interdiction des .mp3",
+    "start": 524.41,
+    "end": 532.09
   },
   {
     "id": "105",
-    "text": "Un peu plus tôt, c'est celui de Parcoursup, la plateforme d'accès à l'enseignement supérieur qui a été piratée.",
-    "file": "105_Un peu plus tôt, c'est celui de Parcoursup, la pla.mp3",
-    "start": 552.3,
-    "end": 558.66
+    "text": "Jean-Jacques Éry, Bruxelles, RFI.",
+    "file": "105_Jean-Jacques Éry, Bruxelles, RFI.mp3",
+    "start": 532.31,
+    "end": 534.53
   },
   {
     "id": "106",
-    "text": "D'après le ministère de l'enseignement supérieur, les données des candidats et du personnel ne sont pas concernées.",
-    "file": "106_D'après le ministère de l'enseignement supérieur, .mp3",
-    "start": 558.66,
-    "end": 564.3
+    "text": "Enfin, ce début de l'année est perturbé par la tempête Éric en France et en Angleterre.",
+    "file": "106_Enfin, ce début de l'année est perturbé par la tem.mp3",
+    "start": 535.03,
+    "end": 540.81
   },
   {
     "id": "107",
-    "text": "Elles n'ont pas fuité.",
-    "file": "107_Elles n'ont pas fuité.mp3",
-    "start": 564.38,
-    "end": 565.12
+    "text": "Elle provoque des vents violents et des pluies intenses.",
+    "file": "107_Elle provoque des vents violents et des pluies int.mp3",
+    "start": 541.35,
+    "end": 544.99
   },
   {
     "id": "108",
-    "text": "Par sécurité, le gouvernement a aussi mis en pause le site des impôts et celui qui gère les permis de conduire.",
-    "file": "108_Par sécurité, le gouvernement a aussi mis en pause.mp3",
-    "start": 565.78,
-    "end": 572.4
+    "text": "En France, 400 000 foyers sont privés d'électricité à cause de cette tempête, en particulier dans le nord du pays.",
+    "file": "108_En France, 400 000 foyers sont privés d'électricit.mp3",
+    "start": 545.79,
+    "end": 552.71
   },
   {
     "id": "109",
-    "text": "C'est la fin de ce journal en français facile.",
-    "file": "109_C'est la fin de ce journal en français facile.mp3",
-    "start": 572.6,
-    "end": 574.44
+    "text": "Le trafic ferroviaire, la circulation des trains est également très perturbée.",
+    "file": "109_Le trafic ferroviaire, la circulation des trains e.mp3",
+    "start": 552.71,
+    "end": 557.81
   },
   {
     "id": "110",
-    "text": "Si vous voulez continuer à travailler votre français, je vous invite à vous rendre sur notre site dédié françaisfacile.rfi.fr.",
-    "file": "110_Si vous voulez continuer à travailler votre frança.mp3",
-    "start": 574.44,
-    "end": 582.08
+    "text": "Et deux départements du sud-ouest, la Gironde et les Landes, sont placés en vigilance rouge pour des risques d'inondations provoqués par les pluies très importantes qui ont lieu avec cette tempête.",
+    "file": "110_Et deux départements du sud-ouest, la Gironde et l.mp3",
+    "start": 558.53,
+    "end": 571.07
   },
   {
     "id": "111",
-    "text": "Vous allez y retrouver toute une série d'exercices le tour du monde de l'actualité pour tous les niveaux, de quoi réviser à partir des grands moments de l'année 2027.",
-    "file": "111_Vous allez y retrouver toute une série d'exercices.mp3",
-    "start": 582.5,
-    "end": 591.36
+    "text": "C'est la fin de ce journal en français facile, le premier de l'année 2027.",
+    "file": "111_C'est la fin de ce journal en français facile, le .mp3",
+    "start": 571.83,
+    "end": 576.65
   },
   {
     "id": "112",
-    "text": "Et moi, il me reste juste le temps de vous souhaiter une très, très belle année 2027.",
-    "file": "112_Et moi, il me reste juste le temps de vous souhait.mp3",
-    "start": 591.5,
-    "end": 595.82
+    "text": "Encore une fois, bonne année.",
+    "file": "112_Encore une fois, bonne année.mp3",
+    "start": 577.23,
+    "end": 578.87
   },
   {
     "id": "113",
-    "text": "Sous-titrage Société Radio-Canada",
-    "file": "113_Sous-titrage Société Radio-Canada.mp3",
-    "start": 595.82,
-    "end": 625.8
+    "text": "J'espère qu'elle sera belle.",
+    "file": "113_J'espère qu'elle sera belle.mp3",
+    "start": 578.99,
+    "end": 580.19
+  },
+  {
+    "id": "114",
+    "text": "Si vous voulez continuer à travailler votre français, rendez-vous sur notre site dédié francaisfacile.rfi.fr Et puis lundi prochain, à cette heure-ci, vous retrouverez derrière le micro Adrien Delgrange, de retour pour vous informer.",
+    "file": "114_Si vous voulez continuer à travailler votre frança.mp3",
+    "start": 580.19,
+    "end": 593.47
   }
 ]

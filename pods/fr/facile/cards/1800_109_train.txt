@@ -1,0 +1,1 @@
+train	train (rail mounted vehicle); pace; noise	noun	m	trains			109_Le trafic ferroviaire, la circulation des trains e.mp3	Le trafic ferroviaire, la circulation des trains est également très perturbée.	2027::01::01	trains

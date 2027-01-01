@@ -1,0 +1,1 @@
+région	region; area; a political subdivision of France and some other Francophone countries, bigger than a département	noun	f	régions			101_La société vient de retirer ses 4000 engins de la .mp3	La société vient de retirer ses 4000 engins de la région bruxelloise.	2027::01::01	région

@@ -1,0 +1,1 @@
+jour	day; daylight, light; opening, aperture	noun	m	jours			87_J'étais un jour à Bruxelles, il y avait grève de b.mp3	J'étais un jour à Bruxelles, il y avait grève de bus et ça m'a été bien utile à ce moment-là.	2027::01::01	jour
